@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Other drumsep tools · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="drumsep/other-tools">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details open><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node active" href="../../drumsep/other-tools/" aria-current="page">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../drumsep/">Drumsep</a> <span class="sep">/</span> <span class="cur">Other drumsep tools</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="other-drumsep-tools">Other drumsep tools</h1>
+<h2 id="older-drumsep-by-inagoy">Older <a href="https://github.com/inagoy/drumsep" target="_blank" rel="noopener">drumsep</a> by Inagoy</h2>
+<p>Demucs 3 model. Just remember to use drums in one stem (e.g. with demucs_ft) from already good sounding instrumental or ensemble on MVSEP or MDX23 v. 2.4 Colab first, as use it as input (both are better for instrumental in most cases than just Demucs 4 - you can use various settings for ensembles to get better instrumentals, the better drums, the better results from drumsep)</p>
+<ul class="dash">
+<li><a href="https://colab.research.google.com/drive/1wws3Qm3I1HfMr-3gAyW6lYzUHXG_kuyz?usp=sharing" target="_blank" rel="noopener">Fixed Colab</a></li>
+<li>or <a href="https://colab.research.google.com/github/kubinka0505/colab-notebooks/blob/master/Notebooks/AI/Audio/Separate/Drumsep.ipynb" target="_blank" rel="noopener">Kubinka Colab</a> (you can provide direct links there)</li>
+<li>Available on MVSEP.com (but you can use more intensive parameters in Colab for a bit better quality)</li>
+</ul>
+<p>(Use these solutions instead of GitHub Colab as the model's GDrive link from OG GitHub Colab is currently deleted, so drumsep won’t work correctly, unless you replace GDrive link with model to the .th model reupload:</p>
+<p><a href="https://drive.google.com/file/d/1S79T3XlPFosbhXgVO8h3GeBJSu43Sk-O/view" target="_blank" rel="noopener">https://drive.google.com/file/d/1S79T3XlPFosbhXgVO8h3GeBJSu43Sk-O/view</a>)</p>
+<ul class="dash">
+<li>Windows installation - execute the following:</li>
+</ul>
+<p>demucs --repo "PATH_TO_DrumSep_MODEL_FOLDER" -n modelo_final "INPUT_FILE_PATH" -o "OUTPUT_FOLDER_PATH"</p>
+<ul class="dash">
+<li>You can also use drumsep in UVR 5 GUI</li>
+</ul>
+<p>(so beside using fixed Colab or in CML):</p>
+<p>Go to UVR settings and open application directory.</p>
+<p>Find the folder "models" and go to "demucs models" then "v3_v4"</p>
+<p>Copy and paste both the <a href="https://drive.google.com/file/d/1S79T3XlPFosbhXgVO8h3GeBJSu43Sk-O/view" target="_blank" rel="noopener">.th</a> and <a href="https://drive.google.com/file/d/1LJ_C4h-hXAJEMaP7lbPTpcrVH-i_VKjm/view?usp=drivesdk" target="_blank" rel="noopener">.yaml</a> files, and it's good to go.</p>
+<p>Be aware that stems will be labelled wrong in the GUI using drumsep.</p>
+<p>It's much more sensitive to shifts than overlap, where above 0.6-0.7 it can become placebo. Consider testing it with shifts 20.</p>
+<p>But some people find using shifts 10 and overlap 0.99 better than shifts 20 and overlap 0.75.</p>
+<p>Just be aware, that if you’re willing to wait, you can further increase shifts to 20 if you want the best of both worlds.</p>
+<p>Also, consider testing it with -6 semitones e.g. in UVR 5.6/+, or with 31183Hz sample rate with changed (decreased) tempo and pitch.</p>
+<p>-12 semitones from 44100Hz is 22050 and should be rather less usable in most cases, the same for tempo preservation, it should be off.</p>
+<p>Be aware that sometimes it can “consistently put hi hats in snare stem” and can contain some artefacts, and results might not null with the source.</p>
+<p>“From what I've tested (on drums already extracted with demucs4_ft from a live band recording from the output of the soundboard... so shitty sounding!), It is quite good at separating cymbals from shells, and kick from snare, but there are parts of kick or snare sounds that can go into the toms stem (...it's easy to fix manually in a DAW)”</p>
+<p>"Ok I did test it.</p>
+<ul class="dash">
+<li>You're right, Drumsep is good if shifts are applied, this makes a HUGE difference, first time i did test it with 0 or 1 shift and results were meh.  Shifts (from about 5/6/10 depending on source) clean it nicely.</li>
+</ul>
+<p>Minuses: only 4 outputs. Not enough for a lot of drumtracks (but hey you can Regroove results, and this is what i will be doing probably from now) - It takes a long time with a lot of shifts, - it doesnt null with original tracks</p>
+<ul class="dash">
+<li>Regroove allows me more separations, especially when used multiple times, so as a producer it allows me to remove parts of kicks, parts of snares etc, noises etc. More deep control. Plus it nulls easily (it always adds the same space in front) so I can work more transparently.</li>
+</ul>
+<p>But you're right, I will use drumsep in the Colab with a lot of shifts as a starting point in most cases now."</p>
+<p>"It's trained with 7 hours of drum tracks that I made using sample-based drum software like Adictive Drums, trying to get as many different-sounding drums as I could. As everything was controlled with MIDI, I could export the isolated bodies: kick, snare, toms (all on one track), and cymbals (including hi-hat). So every dataset example is composed of kick, snare, toms, cymbals, and the mixture (the sum of all of them)." - said the author - Inagoy</p>
+<p>From paid solutions for separating drums' sections there is mainly a paid <a href="#factorsynth">FactorSynth</a> and other alternatives are more problematic or less perfect.</p>
+<p>Use free zero shot for separating single other instruments from e.g. others stem from Demucs or GSEP.</p>
+<h2 id="moisesai-drumsep">Moises.ai drumsep</h2>
+<p>(only for Pro)</p>
+<ul class="dash">
+<li>Kick, snare, toms, hi-hat, cymbals, other</li>
+</ul>
+<p>It’s not well documented on their promotional materials, but the option is available after dragging your input file on the site, and then under drums button.</p>
+<h2 id="factorsynth">FactorSynth</h2>
+<p>Since version 3 available in a form of plugin for most DAWs. Demo runs for 20 minutes at a time. Exporting and component editing are disabled.</p>
+<p>Also, not for separating drums from a full mix, but for separating your already separated drums into further layers like kick, snare, transients, cymbals, etc. from Demucs or GSEP (the latter usually has better shakers and at least hi-hats when they're in fast tempo).</p>
+<p>It works the same way as Regroover VST (which may have some problems with creating a trial account).</p>
+<p>It’s comparable or better quality (both better than zero shot for at least drums).</p>
+<p>“Factorsynth has more granularity, but drumsep is easier to work with and gets less confused between toms and kicks.”</p>
+<p>There’s a freeware prototype 0.4-0.1 versions from 2017 for Mac available to download:</p>
+<p><a href="https://www.jjburred.com/software/factorsynth/proto.html" target="_blank" rel="noopener">https://www.jjburred.com/software/factorsynth/proto.html</a></p>
+<h2 id="regroover">Regroover</h2>
+<p>Regroover is only for 30 seconds chunks, and they require manual align due to phasing issues - additional silence is added in the beginning and ending.</p>
+<p>“Get your 30-second drum clip, then drag and drop it into Regroover.</p>
+<p>Make sure to de-select the Sync option, as it will time stretch it by default.</p>
+<p>On the right-hand side, I recommend changing the split to 6 layers instead of 4, simply for flexibility.</p>
+<p>Once it has processed that, you can choose export -&gt; layers."</p>
+<p>There was a report that probably newer versions might not be feasible for this task anymore.</p>
+<p>In other words:</p>
+<p>It’s much more hassle to use it than drumsep, but it’s very good “if you need particular sound and not about pattern etc.</p>
+<p>1. separate drums from whole track (demucs)</p>
+<p>2. Cut drum track into max 30 second cuts [regroover limits] and ideally   cut right on transient, some space before kick helps,</p>
+<p>2. You use regroover for the first time and for example try to separate to 4 tracks, just so overall separation.</p>
+<p>3. Those separation sums exactly to that is given, sometimes it just need to be realigned few ms.</p>
+<p>4. And if for example kick still has some not needed parts, you just regroove it once again.</p>
+<p>If are looking overall fast and for patterns, drumsep. Regroover for painfull but precise job. Also in most cases hihats are trash, but snare's and kicks you often can find perfetclu usable ones. I'm not sure about metal but overall.”</p>
+<h2 id="larsnet">LarsNet</h2>
+<p>Adden on MVSep. <a href="https://github.com/jarredou/larsnet-colab" target="_blank" rel="noopener">Colab</a>. Source: <a href="https://github.com/polimi-ispl/larsnet" target="_blank" rel="noopener">https://github.com/polimi-ispl/larsnet</a></p>
+<p>It separates previously separated drums into 5 stems: kick, snare, cymbals, toms, hihat.</p>
+<p>It’s worse than Drumsep as it uses Spleeter-like architecture, but “at least they have an extra output, so they separate hihats and cymbals.”. Colab</p>
+<p>“Baseline models don't seem better quality than drumsep, but the provided checkpoints are trained with oly 22 epochs, it doesn't seem much. (and STEMGMD dataset was limited by the only 10 drumkits), so it could probably be better with better dataset &amp; training”</p>
+<p>Similar situation as with Drumsep - you should provide drums separated from e.g. Demucs model.</p>
+<p>There’s also Zynaptiq Unmix Drums, but it’s not exactly a separation tool, but to “Boost Or Attenuate Drums In Mixed Music”.</p>
+<ul class="dash">
+<li>For only kick and hi hat separation now free -</li>
+</ul>
+<h2 id="virtualdj-2023stems-20-kick-hi-hat">VirtualDJ 2023/Stems 2.0 (kick, hi-hat)</h2>
+<p>Probably using drums from Demucs 4 or GSEP first, will give better results but, it's not perfect. In many cases it may leave bleeding of snare a little bit, in both hi-hat and kick track. Sadly it sometimes confuses these elements of a mix.</p>
+<p>"If you are not using it professionally, and do not use any professional equipment like a DJ controller, or a DJ mixer, then VirtualDJ is (now) FREE".</p>
+<h2 id="ripx-deepaudio-6-stems-piano-guitar">RipX DeepAudio (-||-) (6 stems [piano, guitar])</h2>
+<p>Popular tool. Decent results for specific drums' sections separation (but as for vocal/instrumental/4 stems separation, all the tools mentioned in at the very top of the document outperforms RipX, so use it only for specific drums’ section separation only, at best using Demucs 4 or GSEP for drums stem).</p>
+<p>"It can separate a file into a buncha things into a lot more types of instruments than just the basic 4 stems (with varying degrees of success ofc).</p>
+<p>It’s basically UVR but with their custom models + SFX single stem</p>
+<p>It's good for guitar, but not in all cases (possibly Demucs for 4 stems).</p>
+<ul class="dash">
+<li>Hit 'n' Mix RipX DAW Pro 7 released. For GPU acceleration, min. requirement is 8GB VRAM and 10XX card or newer (mentioned by the official document are: 1070, 1080, 2070, 2080, 3070, 3080, 3090, 40XX). Additionally, for GPU acceleration to work, exactly Nvidia CUDA Toolkit v.11.0 is necessary. Occasionally during transition from some older versions, separation quality of harmonies can increase. Separation time with GPU acceleration can decrease from even 40 minutes on CPU to 2 minutes on decent GPU.</li>
+</ul>
+<p>They say it uses Demucs.</p>
+<p>We have reports about crashes, at least on certain audio files. There are various RipX versions uploaded on archive.org, maybe one will work, but some keys work only on versions from 2 and up.</p>
+<h2 id="spectralayers-10">Spectralayers 10</h2>
+<p>Received an update of an AI, and they no longer use Spleeter, but Demucs 4 (6s), and they now also good kick, snare, cymbals separation too. Good opinions so far. Compared to drumsep sometimes it's better, sometimes it's not. Versus MDX23 Colab V2, instrumentals sometimes sound much worse, so rather don’t bother for instrumentals.</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../drumsep/models/"><small>Previous</small>Drumsep models</a><a class="next" href="../../sources/"><small>Next</small>Getting good source audio</a></nav>
+      </div>
+      <aside class="toc" id="toc"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#older-drumsep-by-inagoy">Older drumsep by Inagoy</a></li><li class="l2"><a href="#moisesai-drumsep">Moises.ai drumsep</a></li><li class="l2"><a href="#factorsynth">FactorSynth</a></li><li class="l2"><a href="#regroover">Regroover</a></li><li class="l2"><a href="#larsnet">LarsNet</a></li><li class="l2"><a href="#virtualdj-2023stems-20-kick-hi-hat">VirtualDJ 2023/Stems 2.0 (kick, hi-hat)</a></li><li class="l2"><a href="#ripx-deepaudio-6-stems-piano-guitar">RipX DeepAudio (-||-) (6 stems [piano, guitar])</a></li><li class="l2"><a href="#spectralayers-10">Spectralayers 10</a></li></ul></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

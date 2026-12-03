@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dolby Atmos ripping · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="sources/dolby-atmos">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details open><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node active" href="../../sources/dolby-atmos/" aria-current="page">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../sources/">Getting good source audio</a> <span class="sep">/</span> <span class="cur">Dolby Atmos ripping</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="dolby-atmos-ripping">Dolby Atmos ripping</h1>
+<p>“Streamed Dolby Atmos is eac (5.1 Surround) and JOC (Joint Object coding) it's a hybrid file of channels and objects that decodes the 5.1 + joc to whatever your speakers are from 2.0 up to 9.1.6.</p>
+<p>It's not a multitrack, although clearly what some mixers do is put all the vocal in the center channel, so effectively you have an a cappella in center and then the instrumental in everything else, but many labels forbid engineers doing it and have policies that they must mix other sounds into center, so people don't rip the a cappella.</p>
+<p>[“apparently Logic Pro does it automatically as well” isling, src: ScrepTure]</p>
+<p>YouTube only supports FOA Ambisonics as spatial audio, but you can encode Dolby Atmos to Ambisonics. [by e.g. <a href="https://www.mach1.tech/" target="_blank" rel="noopener">https://www.mach1.tech/</a>]</p>
+<p>Apple Music has a larger amount [of Atmos songs] because Apple Pay the labels for exclusive Atmos deals.” ~Sam Hocking</p>
+<p>Tidal only supports 5.1 or maybe 5.1.4, and Apple Music at least up to 7.1.4 (9.1.6 support could have been dropped since macOS Sonoma, not sure “On latest MacOS you do now have the ability to decode directly to 7.1.4 pcm realtime from Apple Music.”).</p>
+<p>“I tried using channels from an Atmos mix to get better instrumentals and very surprisingly it sounds a lot worse</p>
+<p>I rendered it into 7.1 and upmixed the channels into 3 separate stereo tracks, and processed each using unwa's v1e+</p>
+<p>It ended up sounding more muddy than using a lossless stereo mix” - santilli_</p>
+<p>“sometimes rendering into 9.1.6 is good for some instruments yet everyone says it’s really unnecessary</p>
+<p>which is kinda true</p>
+<p>like the 1-2 channel for 9.1.6 dolby is insanely clean on the songs i’ve tried but some other stems sound a bit ehh” - Isling</p>
+<p><a href="https://am-dl.pages.dev/" target="_blank" rel="noopener">am-dl.pages.dev</a> (it downloads Atmos from Apple Music using many donor accounts; allegedly downloading whole albums might start downloading lossy. By default it always downloads in lossy AAC (m4a). When you place “-alac” before your link to Apple Music, it downloads losslessly in ALAC [in m4a container]; the same goes to Atmos - just place “-atmos” before your link. E.g.:<br>-alac <a href="https://music.apple.com/lt/song/tone-deaf/1545457716" target="_blank" rel="noopener">https://music.apple.com/lt/song/tone-deaf/1545457716</a></p>
+<p>Be aware that it can stop for a minute or two on “Preparing”, but then it initializes normally).</p>
+<p><em>Rippers</em><br><em>(for valid subscriptions)</em></p>
+<h2 id="from-tidal-with-orpheusdltidal-installed-over-orpheusdl-max-514"><strong>from Tidal (with </strong><a href="https://github.com/Dniel97/orpheusdl-tidal" target="_blank" rel="noopener"><strong>orpheus_dl_tidal</strong></a><strong> installed over </strong><a href="https://github.com/OrfiTeam/OrpheusDL" target="_blank" rel="noopener"><strong>orpheusDL</strong></a><strong>; max 5.1[.4?])</strong></h2>
+<p>Downloads <a href="https://tidal.com/browse/track/280733977" target="_blank" rel="noopener">Atmos</a> and <a href="https://tidal.com/browse/track/200566143" target="_blank" rel="noopener">high resolution</a> files bigger than 24/48.</p>
+<p>It’s only CLI app (valid <a href="../../sources/tidal/">subscription</a> is still required).</p>
+<p>A bit convoluted installation.</p>
+<p>If you have problem with using git in the Windows command line, use <a href="https://drive.google.com/file/d/1V6ZwVgzYXjqc4QH9BGRoBqFZE-ZPNO16/view?usp=sharing" target="_blank" rel="noopener">this</a> ready OrpheusDL package (works for 30.04.24, later it can get outdated; it already has Tidal settings and Atmos enabled) after you install python-3.9.13 or newer (works currently also on python-3.12.3-amd64).</p>
+<p>Or else, to install manually following GH instructions, to fix git issue, execute:</p>
+<p>pip install gitpython</p>
+<p>and/or install git from <a href="https://git-scm.com/download/win" target="_blank" rel="noopener">here</a></p>
+<p>(one or both of these should fix using git in CML when pip install git cannot find supported distribution and git command is not recognized).</p>
+<p>Once Python and the OrpheusDL package is correctly installed, CML usage is:</p>
+<p>orpheus <a href="https://tidal.com/browse/track/280733977" target="_blank" rel="noopener">https://tidal.com/browse/track/280733977</a></p>
+<p>You can place it as a parameter for shortcut to orpheus.py on your desktop in Target (PPM on shortcut).</p>
+<p>E.g. "C:\Program Files\OrpheusDL\orpheus.py" <a href="https://tidal.com/browse/track/280733977" target="_blank" rel="noopener">https://tidal.com/browse/track/280733977</a></p>
+<p>Or else, press Win+R&gt;cmd.exe, and if you’re currently not at the same partition as Orpheus (e.g. C:\) press e.g.</p>
+<p>d:\</p>
+<p>and seek to the folder you have Orpheus installed, e.g.</p>
+<p>cd D:\Program Files\OrpheusDL\</p>
+<p>then execute</p>
+<p>orpheus <a href="https://tidal.com/browse/track/280733977" target="_blank" rel="noopener">https://tidal.com/browse/track/280733977</a></p>
+<p>Always delete “?u” at the end of the link copied from Tidal, or it won’t work.</p>
+<p>Once you execute the command, it will ask you for login method (I tested the first one - TV) - now it will redirect to your browser to authorize.</p>
+<p>Downloaded files are located in OrpheusDL\downloads folder</p>
+<p><em>spatial_codecs</em> flag is enabled by default and supports Dolby Atmos and 360 Reality Audio.</p>
+<p>"Some of the 360 stuff is impossible to split right now. Not sure what is going on. Maybe some type of new encryption. I have the MP4 to David Bowie Heroes 22 channels, and it's a brick, useless…"</p>
+<p>The output of downloaded Atmos files is m4a encoded in E-AC-3 JOC (Enhanced AC-3 with Joint Object) -  Dolby Digital Plus with Dolby Atmos and possibly AC-4, and FLAC for hi-res</p>
+<p>Downloaded hi-res and Atmos files can be played in e.g. MPC-HC or VLC Media Player, but will fail on some old players like Foobar2000 1.3 and 1.6.</p>
+<h2 id="from-tidal-with-httpsgithubcomexislowtidal-dl-ng"><strong>from Tidal (with </strong><a href="https://github.com/exislow/tidal-dl-ng" target="_blank" rel="noopener"><strong>https://github.com/exislow/tidal-dl-ng</strong></a><strong>)</strong></h2>
+<ul class="dash">
+<li><em>from Apple Music (Android, max 7.1.4)</em></li>
+</ul>
+<p><a href="https://github.com/adoalin/apple-music-alac-downloader" target="_blank" rel="noopener">https://github.com/adoalin/apple-music-alac-downloader</a></p>
+<p>Installation tutorial:<br><a href="https://www.youtube.com/watch?v=blazHnCh6jQ" target="_blank" rel="noopener">https://www.youtube.com/watch?v=blazHnCh6jQ</a></p>
+<p>“Pre-Requisites:</p>
+<p>x86_64 bit device (Intel/AMD Only)</p>
+<p>Install Python: <a href="https://www.python.org/" target="_blank" rel="noopener">https://www.python.org/</a></p>
+<p>Install Go: <a href="https://go.dev/doc/install" target="_blank" rel="noopener">https://go.dev/doc/install</a></p>
+<p>Install Android Platform Tools: <a href="https://developer.android.com/tools/releases/platform-tools" target="_blank" rel="noopener">https://developer.android.com/tools/releases/platform-tools</a></p>
+<p>and set it to environment variables / path</p>
+<p>Download and extract Frida Server - <a href="https://github.com/frida/frida/releases/download/16.2.1/frida-server-16.2.1-android-x86_64.xz" target="_blank" rel="noopener">https://github.com/frida/frida/releases/download/16.2.1/frida-server-16.2.1-android-x86_64.xz</a></p>
+<p>Download Apple Music ALAC Downloader - <a href="https://github.com/adoalin/apple-music-alac-downloader" target="_blank" rel="noopener">https://github.com/adoalin/apple-music-alac-downloader</a></p>
+<p>Extract content to any folder.</p>
+<p>1)</p>
+<p>Install Android Studio</p>
+<p>Create a virtual device on Android Studio with an image that doesn't have Google APIs.</p>
+<p>2)</p>
+<p>Install SAI - <a href="https://github.com/Aefyr/SAI" target="_blank" rel="noopener">https://github.com/Aefyr/SAI</a></p>
+<p>Install Apple Music 3.6.0 beta 4 - <a href="https://www.apkmirror.com/apk/apple/apple-music/apple-music-3-6-0-beta-release/apple-music-3-6-0-beta-4-android-apk-download/" target="_blank" rel="noopener">https://www.apkmirror.com/apk/apple/apple-music/apple-music-3-6-0-beta-release/apple-music-3-6-0-beta-4-android-apk-download/</a></p>
+<p>Launch Apple Music and sign in to your account. Subscription required.</p>
+<p>3)</p>
+<p>Open Terminal</p>
+<p>adb forward tcp:10020 tcp:10020</p>
+<p>if u get a msg that there are more than 1 emulator/devices running, seek up NTKDaemonService in task manager/services and stop it</p>
+<p>adb root</p>
+<p>cd frida-server-16.2.1-android-x86_64</p>
+<p>adb push frida-server-16.2.1-android-x86_64 /data/local/tmp/</p>
+<p>adb shell "chmod 755 /data/local/tmp/frida-server-16.2.1-android-x86_64"</p>
+<p>adb shell "/data/local/tmp/frida-server-16.2.1-android-x86_64 &amp;"</p>
+<p>The steps above place Frida-server on your Android device and starts the Frida-server.</p>
+<p>4)</p>
+<p>Open a new Terminal window</p>
+<p>Change directory to Apple Music ALAC Downloader folder location</p>
+<p>pip install frida-tools</p>
+<p>frida -U -l agent.js -f com.apple.android.music</p>
+<p>5)</p>
+<p>Open a new Terminal window</p>
+<p>Change directory to Apple Music ALAC Downloader folder location</p>
+<p>Start downloading some albums:</p>
+<p>go run main.go <a href="https://music.apple.com/us/album/beautiful-things-single/1724488123" target="_blank" rel="noopener">https://music.apple.com/us/album/beautiful-things-single/1724488123</a></p>
+<p>go run main_atmos.go "<a href="https://music.apple.com/hk/album/周杰倫地表最強世界巡迴演唱會/1721464851" target="_blank" rel="noopener">https://music.apple.com/hk/album/周杰倫地表最強世界巡迴演唱會/1721464851</a>"</p>
+<ul class="dash">
+<li><em>from Apple Music (alternative tool)</em></li>
+</ul>
+<p><a href="https://rentry.co/AppleMusicDecrypt" target="_blank" rel="noopener">https://rentry.co/AppleMusicDecrypt</a></p>
+<p>(after March 5, 2025 get WSA from here:</p>
+<p><a href="https://github.com/MustardChef/WSABuilds" target="_blank" rel="noopener">https://github.com/MustardChef/WSABuilds</a>)</p>
+<p><em>from Apple Music (MacOS, virtual soundcard recording)</em></p>
+<p>(Guide by Mikeyyyyy/K-Kop Filters, <a href="https://discord.com/channels/708579735583588363/708579735583588366/992461132755369984" target="_blank" rel="noopener">source</a>)</p>
+<p>You will need a Mac to do this, this will only work for MacOS, you will need an Apple Music subscription, "Blackhole 16ch" and any DAW of your choice I prefer FL Studio (can be also Audacity),</p>
+<p>Step 1. Install Blackhole Audio driver (search for it in Google)</p>
+<p>Step 2. Download the song you want in Dolby Atmos (if you don't know how to do it, go to settings in Apple Music then to general then toggle download Dolby Atmos)</p>
+<p>Step 3. Go to your desired DAW and in your mixed select input, and it will show your 16 outputs select 1, (Mono) for the first mixer, then number 2 mixer do the same but 2 and so on until you reached 6</p>
+<p>Step 4. Hit record and play the track in Dolby, and you're done!</p>
+<p><a href="https://sharemania.us/threads/tutorial-how-to-rip-apple-musics-dolby-atmos-channels-7-1-4.209629/?__cf_chl_tk=e.AYlwMiV9oW5skYALD286x_IM5QgjDS0GaB_FxH610-1682477648-0-gaNycGzNDFA" target="_blank" rel="noopener">Similar</a> tutorial based on Blackhole and Audacity on Mac (open the link in incognito in case of infinite captcha)</p>
+<p><em>Decoding</em></p>
+<p>“On the latest MacOS you now have the ability to decode directly to 7.1.4 PCM realtime from Apple Music. If you use a loopback virtual audio driver you can record the 12 channels. Depending on how the song was mixed might mean the C channel has even clearer vocals.</p>
+<p>Probably worth mentioning Dolby Atmos is delivered as dd+ (Dolby Digital 5.1 Surround downmix) but JOC allows it to be decoded up to 9.1.6 16 channels. To do that you need either an AVR or Dolby Reference Player or Cavern/Cavernize.” Sam Hocking</p>
+<p>All Dolby Atmos is encoded, so to play it, basically it has to be decoded to audio playback through a Dolby licensed decoder. There are ways to decode, though. Easiest is to use Cavern.</p>
+<p><a href="https://cavern.sbence.hu/cavern/" target="_blank" rel="noopener">https://cavern.sbence.hu/cavern/</a></p>
+<p>Atmos is a lossy format. 768kbps across 6 channels so not the highest resolution, but to decode to multichannel .wav just download cavern and put your dd+joc file through Cavernize. Streamed Atmos [is lossy]. TrueHD Atmos isn't. Atmos Music is only distributed lossy, though.</p>
+<p>Atmos files downloaded from Tidal with OrpheusDL are simply FLACs in m4a container, and can be read by MPC-HC, VLC, and Foobar 2.x.</p>
+<p>You won't be able to do the same on Windows with <a href="https://www.nerds.de/en/loopbeaudio.html" target="_blank" rel="noopener">LoopBeAudio</a> instead (paid, but trial works for every 60 minutes after boot) because Apple Music on Windows (including the one in MS Store) doesn't provide Dolby Atmos (7.3.1) files at all (only stereo hi-res lossless) no matter what virtual soundcard you use, so you'll need Hackintosh or VMware.</p>
+<p>"Vmware kinda lag</p>
+<p>and find own seri to fix login apple services"</p>
+<ul class="dash">
+<li><a href="https://github.com/ittiam-systems/libmpegh" target="_blank" rel="noopener">ittiam-systems/libmpegh: MPEG-H 3D Audio Low Complexity Profile Decoder</a></li>
+</ul>
+<p>Using this program, you can extract the 12 channels of the Dolby Atmos tracks.</p>
+<p>“MPEG-H is essentially Sony360, just Sony360 licenced decoders needed. Fraunhofer allow it to be used for free, though.</p>
+<p>ia_mpeghd_testbench.exe -ifile:"FILENAME.mhm" -ofile:track1.wav</p>
+<p>or:</p>
+<p>ia_mpeghd_testbench.exe -ifile:"input file name.m4a" -ofile:"output file name.wav" -cicp:13</p>
+<p>“renders to 22.2 as well”</p>
+<p><a href="https://mpegh.lze-innovation.de/#LZE" target="_blank" rel="noopener">https://mpegh.lze-innovation.de/#LZE</a></p>
+<p>But seems like you need to write them some message.</p>
+<p>Above it tells it's for professionals, but try your luck:</p>
+<p><a href="https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html?source=post_page---------------------------" target="_blank" rel="noopener">https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html?source=post_page</a></p>
+<p>You should also have a success with extracting stems with MMH Atmos Helper “includes a MPEG-H decoder built-in apparently”</p>
+<p>360RA/MPEG-H 3D online decoder by run4r.ses/r4r</p>
+<p><a href="https://run4r-ses.github.io/mpeghdeconline/" target="_blank" rel="noopener">https://run4r-ses.github.io/mpeghdeconline/</a></p>
+<p>“It uses WASM and the libmpegh testbench* to decode files. However, that means that it uses MEMFS, which can lead to the decoder using up to 1.5GB for a 22.2 file so make sure you have plenty of RAM for the decoder to use.</p>
+<p>if you don't like that RAM limitation (for mobile devices etc.) you can download builds of the testbench from <a href="https://run4r-ses.github.io/libmpegh_builder/" target="_blank" rel="noopener">https://run4r-ses.github.io/libmpegh_builder/</a> (includes Android builds which you can run through terminal emulators) although the web decoder shouuulddd be fine for most devices (except iOS, it mostly crashes on it)</p>
+<p>* The original libmpegh testbench is made by Ittiam Systems, so all credits to them! Their licenses are linked in both websites”</p>
+<p>Isling: “do you happen to know what all of the names of the channels are?</p>
+<p>For the 22.2 layout for example, i have no idea what the channels/speakers are called, i see you have the acronyms for it though”</p>
+<p>A: <a href="https://en.wikipedia.org/wiki/22.2_surround_sound#Channels" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/22.2_surround_sound#Channels</a></p>
+<p>Isling: “Great site too, it has customisability too, the one by ITTIAM doesn't seem to keep the surround sound effect so i'll try this one out.<br>Like, when i decode the 360ra files they lose their surround sound, and they don't sound as good in DAWs compared to if i was playing them with amazon music for example</p>
+<p>they just sound like stereo mixes without mastering, i want them to still have that cool effect”</p>
+<p>R: “Well, if you decode to stereo then it might sound worse than Amazon Music because the binaural renderer that ittiam uses is very basic, and you will get the same result with this too. if you want a "custom surround sound" then you'll probably have to render to something like 22.2, use your own HRTF model etcetera etcetera which is what I imagine Amazon Music does.”</p>
+<hr>
+<p>On the side, “The process of making Atmos [<em>from the engineer standpoint</em>] is:</p>
+<p>DAW &gt; 128 channel ADM_BWF &gt; 7.1.4 &gt;5.1(joc). So basically those 128 channels are encoded to 6, but the object audio is still known where it should exist in the space and pulls that audio out of the 5.1 channels to make up to 9.1.6 (max supported for music)”</p>
+<p>And authoring for Atmos is not available on Windows but:</p>
+<p>“Traditionally it's not been unless you ordered a DELL from Dolby configured to use as a Rendering machine, but today both Dolby Atmos Renderer, DAWs like Cubase and Nuendo and 3rd party VST exist to do it on Windows now. I use Fiedler Atmos Composer on a stereo DAW called Bitwig to build demix projects for Atmos engineers to then master to Atmos from Stereo (sometimes all they have left to work with as multitrack tapes lost/destroyed/politics/easier)” ~Sam Hocking</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../sources/tidal/"><small>Previous</small>Tidal subscriptions and rippers</a><a class="next" href="../../sources/360-reality-audio/"><small>Next</small>360 Reality Audio FAQ</a></nav>
+      </div>
+      <aside class="toc" id="toc"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#from-tidal-with-orpheusdltidal-installed-over-orpheusdl-max-514">from Tidal (with orpheus_dl_tidal installed over orpheusDL; max 5.1[.4?])</a></li><li class="l2"><a href="#from-tidal-with-httpsgithubcomexislowtidal-dl-ng">from Tidal (with https://github.com/exislow/tidal-dl-ng)</a></li></ul></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

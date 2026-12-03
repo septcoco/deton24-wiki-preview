@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Karaoke ensembles and chains · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="best-models/karaoke-ensembles">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details open><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node active" href="../../best-models/karaoke-ensembles/" aria-current="page">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../best-models/">Best models</a> <span class="sep">/</span> <span class="cur">Karaoke ensembles and chains</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="karaoke-ensembles-and-chains">Karaoke ensembles and chains</h1>
+<p>(MVSep-exclusive models and paywalled)</p>
+<ul class="dash">
+<li>BS Roformer 124 bands by MVSep Team + BS Roformer 124 bands high fullness by becruily (Max FFT/Spec)</li>
+<li>Becruily 124 fullness phase fixed + Karaoke MVSep Team (Max FFT): <a href="https://mvsep.com/presets?hash=eR69hwVtSsAdBtO8" target="_blank" rel="noopener">https://mvsep.com/presets?hash=eR69hwVtSsAdBtO8</a></li>
+<li>Becruily 124 fullness phase fixed + Karaoke Frazer/becruily (Max FFT): <a href="https://mvsep.com/presets?hash=s78ySK0F4fQ9GfuK" target="_blank" rel="noopener">https://mvsep.com/presets?hash=s78ySK0F4fQ9GfuK</a></li>
+</ul>
+<p>(free/open ensembles)</p>
+<p>#1 BS frazer/becruily kar + Mel Inst_GaboxFv9 (Max Spec)</p>
+<p>#2 BS frazer/becruily kar + Mel deux (Max Spec)</p>
+<p>#3 BS anvuew kar + Mel Inst_GaboxFv9 (Max Spec)</p>
+<p>#4 BS anvuew kar + Mel deux (Max Spec)</p>
+<p>FV9 Max Spec can be ensembled with all Karaoke models on <a href="https://nextgen.uvronline.app/" target="_blank" rel="noopener">nextgen.uvronline.app</a>.</p>
+<p>“Both free users and paid users can use it.” - squiddagod (<a href="../../uvr/manual-ensemble/">more</a>)</p>
+<p>Or you can use paid presets feature on MVSEP.</p>
+<p><em>Other single models</em></p>
+<ul class="dash">
+<li>MVSep MelBand Karaoke (lead/back vocals) SCNet XL IHF by becruily (SDR: 9.53)</li>
+</ul>
+<p>Worse SDR than the top performing Roformers, but works best in busy mix scenarios, and when Mel-Roformer models fail. Generally bleedier arch. To fix the bleed in the back-instrum stem, use “Extract vocals first”, but “I noticed a pattern that if you hear the lead vocals in the back-instrum track already (SCNet bleed), don't try to use Extract vocals first because there will be even more lead vocal bleed” - dca (iirc it uses the biggest SDR BS-Roformer vocal model as preprocessor).</p>
+<p>“Separates lead vocals better than Mel-Roformer karaoke becruily. It's not perfectly clean, sometimes a bit of the backing vocals slips through, but for now, SCNet karaoke model [is] still the most reliable for lead vocals separation (imo)” - neoculture</p>
+<p>(it was written probably before Frazer and anvuew models)</p>
+<p>Is it good?</p>
+<p>“If you ask me - yes. In some cases it might sound more natural for the BGVs because by design it will keep a small amount of lead leftover on top of the BGV which perceptually sounds much smoother/nicer than the muddy Roformer models. Also sometimes just understands BGVs better, but that model might be undertrained. Could be more useful for BVE than karaoke, but who knows.” - Becruily (March 2026)</p>
+<ul class="dash">
+<li>(x-minus/uvronline) Lead and Backing vocal separator (in “Extract Backing vocals&gt;Mel-Roformer Lead/Back)</li>
+</ul>
+<p><del>It uses big beta 5e model as preprocessor for becruily Mel Karaoke model </del></p>
+<p>“In fact, the <del>big beta 5e</del> Deux model is run after becruily Mel Karaoke” - Aufr33, Gabox (so you don’t need the additional step to use this separator), plus it also allows controlling option for lead vocal panning like for BVE v2 (It’s to “to "tell" the AI ​​where the main vocals are located (how they are mixed)”. “Doesn't even need Lead vocal panning a lot of the time, [the] ability to recognize what is LV and what is BV [is] impressive” - dca).</p>
+<p>“The new separator is available in the free version, however, due to its resource intensity, only the first minute of the song will be processed.” if you don’t have a premium.</p>
+<p>The difference from using single becruily Kar model is that, here, “you get the third track, backing vocals.”.</p>
+<ul class="dash">
+<li>Becruily: “Probably too resource-intensive, but you could try adding demudders to each step</li>
+</ul>
+<p>1) Karaoke model + demudding</p>
+<p>2) Separate vocals of BGV + demudidng</p>
+<p>But not sure how much noise this will bring</p>
+<p>(Or even a 50:50 ensemble with BVE OG)”</p>
+<ul class="dash">
+<li>Mel-Roformer Karaoke by becruily <a href="https://huggingface.co/becruily/mel-band-roformer-karaoke/tree/main" target="_blank" rel="noopener">model file</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | MVSEP | x-minus</li>
+</ul>
+<p>(back/main vox/instrumental - 3 stems)</p>
+<p>Use voc_fv4 vocal model before running it (less bleeding than voc_fv6) or:</p>
+<p>“first extract the vocals with a fullness model [it was Mel becruily vocal back then] and combine the results with a fullness instrumental model.” - becruily</p>
+<p>“It's a dual model, trained for both vocals and instrumental. It sounds fuller + understands better what is lead and background vocal,<br>and to me, it is better than any other karaoke model.</p>
+<p>Important note: This is not a duet or male/female model. If 2 singers are singing simultaneously + background vocals, it will count both singers as lead vocals. The model strictly keeps only actual background vocals. The same goes for "adlibs" such as high notes or other overlapping lead vocals.</p>
+<p>The model is not foolproof. Some songs might not sound that much improved compared to others. It's very hard to find a dataset for this kind of task.</p>
+<p>Compared to Aufr33’s Melband model below, it can achieve e.g. cleaner pronunciation in some songs (<a href="https://discord.com/channels/708579735583588363/708580573697933382/1361694470403260556" target="_blank" rel="noopener">examples</a>).</p>
+<p>“Better than Mel Kar, UVR BVE v2, lalal.ai, Dango...”</p>
+<p>“For sure better than [the] older Karaoke (aufr's model) for harmonies. Though I can say Dango can remain useful in certain situations” - dca</p>
+<p>On x-minus there’s lead vocal panning setting added for Mel-RoFormer Kar by becruily model. It’s to “to "tell" the AI ​​where the main vocals are located (how they are mixed).”.</p>
+<p>“doesn't even need Lead vocal panning a lot of the time, [the] ability to recognize what is LV and what is BV [is] impressive” - dca<br>“Sometimes struggles when the backing vocals are the same notes as the lead vocals” - isling. Seems like xminus panning can’t solve such issues either.</p>
+<p>“Had a similar issue as you however with the Chase Atlantic vocal, MDX Kar V2 with stereo 80% then Chain or Max mag extracts the leftovers works very very well not perfect (at least works for most CA song) but It's enough for me to do an edit” - cali_tay98“</p>
+<p>It seems demudder shouldn't be used when Lead vocal panning is set to something different than center, I noticed it brings back the lead vocals in the inst w/BVs as it was before changing LV panning” - dca</p>
+<ul class="dash">
+<li>Mel-Roformer Karaoke (by aufr33 &amp; viperx) on <a href="http://x-minus.pro/" target="_blank" rel="noopener">x-minus.pro</a> / <a href="http://uvronline.app" target="_blank" rel="noopener">uvronline.app</a> / <a href="https://mvsep.com/" target="_blank" rel="noopener">mvsep</a></li>
+</ul>
+<p><a href="https://mega.nz/file/qQA1XTrb#LUNCfUMUwg4m4LZeicQwq_VdKSq9IQN34l0E1bb0fz4" target="_blank" rel="noopener">model files</a> (UVR <a href="../../uvr/roformer-patch/">instruction</a>) <a href="https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt" target="_blank" rel="noopener">mirror</a> | <a href="https://github.com/deton24/Music-Source-Separation-Training-Colab-2025/blob/main/configs/config_mel_band_roformer_karaoke.yaml" target="_blank" rel="noopener">yaml</a> - online version above might work better, not sure about preprocessor model, maybe even old voc_ft, but not necessarily.</p>
+<p>This Mel may extract more than<em> BVE V2</em>, if "extract directly from mixture" on MVSEP doesn’t detect the BVs (x-minus behavior for this model), the chances are "extract from vocals part" on MVSEP (which uses BS-Roformer 2024.08 for it) will detect more BVs (although with possible cross bleed between lead/back in inst+bv)</p>
+<ul class="dash">
+<li>If you ensemble the model above with Unwa v1e (Max) it removes all the muddiness of Mel Kar (dca100fb8)</li>
+</ul>
+<p>"You can do it via:</p>
+<p>Choose Process Method --&gt; Audio Tools --&gt; Manual Ensemble --&gt; Max Spec</p>
+<p>Q: How do you select both inputs?</p>
+<p>A: Via Select Input, but if you want to batch process Manual Ensemble it's not possible yet" (dca100fb8)</p>
+<p>Ensemble algorithms like ~“min_spec in the direct ensemble are only available if the selected type of stems in the yaml corresponds with the target in UVR.</p>
+<p>Example:</p>
+<p>If the target in the yaml is:</p>
+<p>-vocals</p>
+<p>-other</p>
+<p>then you can't use it in the Vocal/Instrumental selection because it's not written that way in the yaml.” (mesk)</p>
+<ul class="dash">
+<li>Gabox Mel <a href="https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/experimental/kar_gabox.ckpt" target="_blank" rel="noopener">KaraokeGabox</a> model (uses Aufr’s <a href="https://github.com/deton24/Colab-for-new-MDX_UVR_models/releases/download/v1.0.0/config_mel_band_roformer_karaoke.yaml" target="_blank" rel="noopener">config</a>) | <a href="https://colab.research.google.com/drive/1U28JyleuFEW6cNxQO_CRe0B2FbNoiEet" target="_blank" rel="noopener">Colab</a> - finetune of becruily model</li>
+</ul>
+<p>“The lead vocals are good and clean!<br>While the backing tracks are lossy for this model, [it still] provide[s] great convenient for those who need LdV”</p>
+<p>“The model doesn't keep the backing vocals below the main vocals, sometimes the backing vocals will be lost even though there are backing vocals there.”</p>
+<ul class="dash">
+<li>BVE v2 model on x-minus.pro/uvronline.app for premium users | <a href="https://mega.nz/file/XZpXyJAD#if8wRRDxHZ0T-HiH8ZRLhXUloNIm87kpGKrBRMlHoq8" target="_blank" rel="noopener">model</a> (uses “4band_v4_ms_fullband” stock <a href="https://drive.google.com/file/d/1aGjDkPhqPLLlOKXeIfWDw09LElHMJfos/view?usp=sharing" target="_blank" rel="noopener">config</a>) by Aufr33</li>
+</ul>
+<p>Place the model file in Ultimate Vocal Remover\models\VR_Models and config file in lib_v5\vr_network\modelparams (if doesn’t exist already). Then pick “4band_v4_ms_fullband.json” and BV when asked to recognize the model (it has the same checksum as in modelparams folder if it’s there already). Seems like it works with “VR 5.1 model” checked (and probably without it too).</p>
+<p>“Note that this model should be used with a rebalanced mix.</p>
+<p>The recommended music level is no more than 25% or -12 dB.</p>
+<p>If you use this model in your project, please credit me.”<br>(it's v1 version is also added in UVR’s “Download More Models”, but also without stereo width feature which can fix some issues when BVs are confused with other vocals).</p>
+<p>On x-minus “When you select stereo, it applies a stereo narrower before AI processing.”</p>
+<p>"BVE sounds good for now but being an (u)vr model the vocals are soft (it doesn’t extract hard sounds like K, T, S etc. very well)"</p>
+<p>"Seems to begin a phrase with a bit of confusion between lead and backing, but then kicks in with better separation later in the phrase."</p>
+<p>“If something struggles to separate on bve v2 I change the lv panning option to either 50 or 80% [stereo or center], and it separates it amazingly.</p>
+<p>It even allows me to separate backing backing vocals from backing vocals”<br>- For UVR BVE v2 LV bleed in Song without LV - download the BV track and add it to inst v1e model result - no vocal bleed/residues (introC).</p>
+<p>“I tried it ensembled with Gabox's model [kar_gabox”] and they are amazing together. Yes you have to make the primary stem of aufr33's model "Instrumental" if you're ensembling” - AG89</p>
+<ul class="dash">
+<li>Newer Gabox experimental <a href="https://huggingface.co/GaboxR67/MelBandRoformers/tree/main/melbandroformers/karaoke" target="_blank" rel="noopener">Karaoke model</a> (June 2025). It’s one stem target so keep extract_instrumental enabled for the rest stem.</li>
+</ul>
+<p>“really hard to tell the difference between this and becruily's karaoke model” minus the latter has more target stems.</p>
+<ul class="dash">
+<li>Chain ensemble mode for B.V. models (available on <a href="http://x-minus.pro" target="_blank" rel="noopener">x-minus.pro</a> for premium users, added in UVR beta 5.5/9.15 beta <a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.5.0/UVR_Patch_9_15_23_6_35_BETA.exe" target="_blank" rel="noopener">patch</a> already):</li>
+</ul>
+<p>It is possible to recreate this approach using non-BVE v2 models in UVR by processing the output of one Karaoke model by another (possibly VR model as the latter) with Settings&gt;Additional Settings&gt;Vocal Split Mode option (so it separates using the main model for all vocals, then it uses the result as input for the next model).</p>
+<p>So you might experiment with using voc_ft or Kim Vocal 2 or 1296 as the main vocal model in the main UVR window, and in Vocal Split Mode use HP5 or HP6 or BVE model, so you won’t have to make the process in 2 steps manually, so separating the result with another model once the first separation is done. Although Vocal Split Mode was designed mainly for BVE models, so in case of any problems with HP5/6 or Karaoke, you can test out also Settings&gt;Choose Advanced Menu&gt;[model arch]&gt;Secondary model instead.</p>
+<p>Don't forget reading <a href="../../best-models/vocals/">vocals</a> to find the best separation method for your song to use it for separation with Karaoke/BVE models.</p>
+<p>Recommended ensemble settings for Karaoke in UVR 5 GUI (instrumentals with backing vocals):</p>
+<ul class="dash">
+<li>5_HP-Karaoke-UVR, 6_HP-Karaoke-UVR, UVR-MDX-NET Karaoke 2 (Max Spec)</li>
+</ul>
+<p>(in e.g. “min/max” the latter is for instrumental)</p>
+<ul class="dash">
+<li>Alternatively, use Manual Ensemble with UVR with Max Spec using x-minus’ <a href="../../best-models/blending-with-rvc/">UVR BVE v2 </a>result and the UVR ensemble result from the above.</li>
+</ul>
+<p>Or single model:</p>
+<ul class="dash">
+<li>HP_KAROKEE-MSB2-3BAND-3090 (a.k.a. VR's 6HP-Karaoke-UVR)</li>
+<li>UVR BV v2 on x-minus (and download "Song without L.V.". Better solution, newer, different model)</li>
+<li>5HP can be sometimes better than 6HP</li>
+</ul>
+<p>(<a href="https://github.com/Anjok07/ultimatevocalremovergui" target="_blank" rel="noopener">UVR5 GUI</a> / <a href="https://x-minus.pro/" target="_blank" rel="noopener">x-minus.pro</a> / <a href="https://colab.research.google.com/github/NaJeongMo/Colaboratory-Notebook-for-Ultimate-Vocal-Remover/blob/main/Vocal%20Remover%205_arch.ipynb#scrollTo=CT8TuXWLBrXF" target="_blank" rel="noopener">Colab</a>) - you might want to use Kim Vocal 2 or voc_ft or 1296 or MDX23C first for better results.</p>
+<ul class="dash">
+<li>UVR-BVE-4B_SN-44100-1</li>
+</ul>
+<p>Q: What are the differences between Mel-Roformer Karaoke and the last model?</p>
+<p>A: If the vocals don't contain harmonies, this model (Mel) is better. In other cases, it is better to use the MDX+UVR Chain ensemble for now.</p>
+<ul class="dash">
+<li>Gabox denoise/debleed Mel-Roformer | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/instrumental/denoisedebleed.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/instrumental/inst_gabox.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/drive/1U28JyleuFEW6cNxQO_CRe0B2FbNoiEet" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>“better results than kar v2”</p>
+<ul class="dash">
+<li>Gabox kar v2 | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/experimental/Karaoke_GaboxV2.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/karaoke/karaokegabox_1750911344.yaml" target="_blank" rel="noopener">yaml</a></li>
+<li>De-echo VR model in UVR5 GUI set to maximum aggression</li>
+<li><a href="../../tools/medley-vox-and-others/#medley-vox-different-vocalists">MedleyVox</a> with our trained model (more coherent results than current BV models)</li>
+</ul>
+<p>If your main vocals are confused with backing vocals, use X-Minus and set "Lead vocal placement" to center (not in UVR5 at the moment).</p>
+<p>Or <a href="../../metrics/mateus-contini-methods/">Mateus Contini's</a> method.</p>
+<p><a href="https://x-minus.pro/page/bv-isolation" target="_blank" rel="noopener">How to extract backing vocals X-Minus Guide</a> (can be executed in UVR5 as well)</p>
+<p>Vinctekan Q&amp;A</p>
+<p>Q: Which BVE aggression settings (for VR model, e.g. uvr-bve-4b-sn-44100-1) is good for backing removal?</p>
+<p>A: “I recommend starting from exactly from 0 and working from there to either - or +.</p>
+<p>0 is the baseline for BVE that are almost perfectly center.</p>
+<p>If it's off to the left or right a little bit, I would start from 50”</p>
+<p>Q: How do I tell what side BVs are panned or if they are Stereo 50 % or 80 % without extracting them?</p>
+<p>A:  “It's more about listening to the track. The way I used to it is to invert the left channel with the right channel. In most cases this should only leave the reverb of the vocals in place, but if there is backing vocals that is panned either left or right, then it should be a bit louder than the reverb. Audacity's [Vocal Reduction and Isolation&gt;Analyze] feature usually can give a rough estimates as to how related the two channels are, but that does not tell where the backing vocal actually is. I would only recommend doing the above with a vocal output, though.”</p>
+<p>Q: Does anyone know how to tell what side BV's (backing Vocals) are panned similar to <a href="https://cdn.discordapp.com/attachments/900904142669754399/1170201735722188810/bve.png" target="_blank" rel="noopener">this</a>? Like, is there a way to tell using RipX? Or another tool. In my case I think mine might be Stereo 20 30 percent or lower</p>
+<p>A: “Your ears [probably the least effective]</p>
+<p>If you have Audacity, select your entire track, and select [Vocal reduction and Isolation] and select the [Analyze] but it won't tell you which direction the panning is in.</p>
+<p>Or use it to isolate the sides, and just take a look at the output levels of each channel.</p>
+<p>Spectralayers's [<a href="https://www.youtube.com/watch?v=Jeg2RzOvS7I" target="_blank" rel="noopener">Unmix&gt;Multichannel Content</a>] tab can measure the output of frequencies in the spectrogram and can tell you when certain elements are not equal in loudness, which you can restore.”</p>
+<ul class="dash">
+<li>Dango.ai has also a good BVE model (expensive) - at least sometimes it gives better results than uvr bve v2 to get songs without lead vocals. “meant for separating melody from harmony, not separating singer from singer, so you'll hear both [singers in one] stem” if present</li>
+</ul>
+<p>Later a new Advanced repair tool was added to “fix any backing-vocals errors”</p>
+<ul class="dash">
+<li>AudiosourceRE Demix Pro has BVE/lead vocals model</li>
+<li>lalal.ai has a new decent lead and backing vocals model</li>
+</ul>
+<p>If bve or mel karaoke model CAN do it, then they'll do it better, but if they CAN'T do it, then lalal will do it better. "I have seen lalal work better on mono audio than bve model." ~Isling</p>
+<p>dca100fb8: “For Instrumentals with Backing Vocals:</p>
+<p>If Mel Kar doesn't work, it's likely Dango Backing Vocal Keeper will not too, although it’s not always the case, and still worth trying out - separating left and right channel with Dango Backing Vocal Keeper once fixed the issue.</p>
+<p>For back vocals/lead vocals model</p>
+<p>If neither Mel Kar or UVR BVE v2 work, it's likely lalal.ai Lead &amp; Back Vocal Splitter will work instead. Its deep Extraction seems to provide better results than Clear Cut”</p>
+<ul class="dash">
+<li>Advanced chain processing chart (<a href="https://lh3.googleusercontent.com/pw/AP1GczNwiJ8BSJdjCWA4Z0D7CHevRfEbOqbf4uBFZSYFEWIxoSm3tUfJVUrlTMJOolR9wD_IxNZgzf7Efe7Nh58-nAuzrZmoAOwXE-FgDFWztWCmMZcJ0ResQZCjP4PMG26BpWSSMhQO4CEiM4XGplqKggoY_mVTqXaT14EBXpweZ95Dy8SJmI69Wf3usD4pyl0E2zJyMxyWZ5MYKs3uz6eenqpF98BYowhl0Qvq55xLZEqfeUsnbhouJPctM792NzghD81lLh1gxNU5sLpyS_c9y79ZOAvPSnXpHp1vFPoqrPbYhYQ1E70HtxuPb7UOSyptwB4pnQVfuJ_JRZzLWq_GDbdWa2uBHznGLFOLnwrtwlH6Kewd2hU8sE9oJzOhPCBhWoY52bDsLqjSFct7AVfFBWUpNAUQpitAMr4pEAYIjc6EaSMyYgR_Cf8Y05htRoNmOqxn08kynl7xlXtQ-5duX1VcZj6cPZ-QSbaH6W-CyBrbPjfCsDymb4V5Yl53W1oVY5ZRQWzfkfM3_KrmP1RQVimzvAq36Vwv9IwjqL_PR9AcS6HHYukQ88ZwtUzuSo7BnzuuslRFVPMM0NxzbwkPP-MWrNzlPGdMCm8VsLnmIcEcq8CRw9CRFvWzII8LsgLDUcpBeo00BBZxRQ8P0mMtQ3OjQ0opjqb4v7OJqoteW-rTPDaIuvcfgu6udWDDSUJgYuHBHOYB3n42ASD0lShDA3yORjfgPNvkQpDIJ5ZOqlbMOZz2dlOjhzq69glN8dmEx2Kn1z2h9NZo7nhrrt8QWaHnHpGT_OxroAwxHscd6lodzSQKtS86zExbCpW3PrmslkQCeXnKL-LMd9Mmr_xN5tO_zfeEuaVhCBTwzJmbxEqg5yxpgQ1klsIzxeCiqIRzJ96i1A5Tv_BjjTGeHlMjyBbOl_iCT7TSbtP9krhYs0BymO_02BE0q1r95rCOlFHyyj1Fbnh38Zt9hBHEPYOYqsTYHvwhJIjmb2M89xOr2KA9qyybrSa5vbZx4X1y91cSxQ03=w1345-h941-s-no-gm?authuser=0" target="_blank" rel="noopener">image</a>)</li>
+</ul>
+<p>It’s a method utilizing old models, and e.g. Kim Vocals 2 can be potentially replaced by unwa’s BS/Mel-Roformer models in <a href="../../uvr/roformer-patch/">beta UVR</a> (or other good method for <a href="../../best-models/vocals/">vocals</a>) or ensembles mentioned in this document. Check the best current methods for vocals in one stem to find what works the best for your song to get all vocals before splitting to other stems using this diagram.</p>
+<p>htdemucs v4 above can be replaced by htdemucs_ft, as it's the fine-tuned version of the model (or <a href="../../tools/mdx23/">MDX23 Colab</a>). Even better, you can use some of the methods for <a href="../../best-models/multi-stem/">4 stems</a> in this GDoc (like drums on x-minus).</p>
+<p>De-echo and reverb models can be potentially replaced by some better paid plugins like:</p>
+<p>DeVerberate by Acon Digital, Accentize DeRoom Pro (more in the <a href="../../restoration/de-reverb/">de-reverb</a> section).</p>
+<p>UVR Denoise can be potentially replaced by less aggressive Aufr33 model on x-minus.pro (used when aggressiveness is set to minimum), and there’s also newer Mel-Roformer (read <a href="../../restoration/de-reverb/">de-reverb</a> section).</p>
+<p>As for <a href="../../metrics/karaoke-backing-vocals/">Karaoke</a> models, there's e.g. a Mel-Roformer model on x-minus.pro for premium users or MVSEP/jarredeou inference <a href="../../tools/free-online-sites/">Colab</a>.</p>
+<p>MedleyVox (not available in UVR) will be useful in the end in cases when everything else fails after you obtain all vocals in one stem, as it's very narrowband. But you can use AudioSR on it afterwards.</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../best-models/karaoke/"><small>Previous</small>Karaoke: keep only backing vocals (lead vocal extractor)</a><a class="next" href="../../best-models/lead-vocals-harmonies-duets/"><small>Next</small>Lead vocals, harmonies, duets and speakers</a></nav>
+      </div>
+      <aside class="toc" id="toc"></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

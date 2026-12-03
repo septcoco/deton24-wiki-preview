@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Older material: UVR (Ultimate Vocal Remover) · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="archive/older-uvr">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details open><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node active" href="../../archive/older-uvr/" aria-current="page">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../archive/">Archive</a> <span class="sep">/</span> <span class="cur">Older material: UVR (Ultimate Vocal Remover)</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="older-material-uvr-ultimate-vocal-remover">Older material: UVR (Ultimate Vocal Remover)</h1>
+<h2 id="from-uvr-ultimate-vocal-remover"><a href="../../uvr/">From: UVR (Ultimate Vocal Remover)</a></h2>
+<p><em>(Outdated)</em></p>
+<p>MacOS Catalina tutorial (outdated at this point):</p>
+<p><a href="https://www.youtube.com/watch?v=u8faZW7mzYs" target="_blank" rel="noopener">https://www.youtube.com/watch?v=u8faZW7mzYs</a></p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(some older) settings for the GUI:</p>
+<p><a href="https://photos.app.goo.gl/EUNMxm1XwnjMHKmW6" target="_blank" rel="noopener">https://photos.app.goo.gl/EUNMxm1XwnjMHKmW6</a></p>
+<p>(though it's mostly outdated).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(no longer necessary as UVR now has separate DirectML branch and executable:)</p>
+<p>Optional fork of UVR GUI for AMD and Intel cards, currently supporting only VR Architecture and MDX using DirectML (Demucs currently not supported). If you have Nvidia card, then use official app above since CUDA is supposed to be faster.</p>
+<p>“A four minute and 20 second audio takes about 30 seconds (including saving) using 1_HP-UVR on an Intel Arc A770 16GB. It takes up approximately 6GB of VRAM.”</p>
+<p>If you only use MDX models, in most cases it won't be faster than processing with CPU - i5 4460 has similar performance to RX 6700 XT here, so better stick to official app.</p>
+<p>Compared to Roformer beta #8, it’s still much faster at least for VR models, but you might get some issues with MDX-Net models, though.</p>
+<p><a href="https://github.com/Aloereed/ultimatevocalremovergui-directml" target="_blank" rel="noopener">https://github.com/Aloereed/ultimatevocalremovergui-directml</a></p>
+<h2 id="from-roformer-patch-install-and-gpu-support"><a href="../../uvr/roformer-patch/">From: Roformer patch: install and GPU support</a></h2>
+<p><em>(Outdated)</em></p>
+<p>“Roformer checkbox now visible for unrecognized Roformer models” so now you can use custom Roformer models on MacOS Roformer patch without copying/modifying configuration files from Windows version or other users. Plus it includes all the previous fixes in the previously released patch (overlap code fixed, so no stem misalignment should occur on certain overlap settings - higher overlap now means longer separation - so it's the opposite now)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>“I do plan on adding options to tweak the phase rotation.</p>
+<p>I also plan on adding another combination method that may work better on certain tracks.” - Anjok</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Outdated </em></p>
+<hr>
+<p>(old) Potential fixing of RTX 5000 series CUDA acceleration for #14 patch -<br>now unnecessary since dedicated patch was released above<br>(although there’s no full success with the below, so also refer <a href="https://github.com/CarlGao4/Demucs-Gui/issues/115" target="_blank" rel="noopener">here</a>)</p>
+<p>Some people reported that following the steps below might still result in slow separations:</p>
+<p>Probably you’ll be able to install required CUDA 12.8 and nightly PyTorch to fix the compatibility issue when following steps for <a href="https://github.com/Anjok07/ultimatevocalremovergui#manual-windows-installation" target="_blank" rel="noopener">manual installation</a> (unfold it), so UVR won't use its own Python environment. In addition to the above link, use <a href="https://github.com/Anjok07/ultimatevocalremovergui/tree/v5.6.0_roformer_add%2Bdirectml" target="_blank" rel="noopener">this</a> repo with newer code, although for now, not the newest code is attached from the patches below... and all if you fix "Getting requirements to build wheel ... error" afterwards. Then you’ll have a bug causing no GPU Conversion option functional - then you need to use:</p>
+<p>python.exe -m pip install --upgrade torch --extra-index-url <a href="https://download.pytorch.org/whl/cu118" target="_blank" rel="noopener">https://download.pytorch.org/whl/cu118</a></p>
+<p>instead of cu117 as in the instruction above (although for RTX 5090 it probably won’t work, and you can use this <a href="https://download.pytorch.org/whl/nightly/cu128" target="_blank" rel="noopener">https://download.pytorch.org/whl/nightly/cu128</a> instead.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Older Roformer patches</p>
+<ul class="dash">
+<li>Anjok released a new UVR beta Roformer patch #11 (Windows only for now)</li>
+</ul>
+<p>It fixes 4 bugs: with VR post-processing threshold, Segment default in multi-arch menu, CMD will no longer pop-in during operations, and error in phase swapper.</p>
+<p><a href="https://discord.com/channels/708579735583588363/785664354427076648/1328267582871961620" target="_blank" rel="noopener">More</a> details/potential updates.</p>
+<p>Standalone (for non-existent UVR installation)</p>
+<p><a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_1_13_0_23_46_BETA_full.exe" target="_blank" rel="noopener">UVR_1_13_0_23_46_BETA_full.exe</a></p>
+<p>For 5.6 stable (so for non-beta Roformer installation)</p>
+<p><a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_Patch_1_13_0_23_46_BETA_rofo.exe" target="_blank" rel="noopener">UVR_Patch_1_13_0_23_46_BETA_rofo.exe</a></p>
+<p>Small (for already existing Roformer beta patch installation)</p>
+<p><a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_1_13_25_0_23_46_rofo_small_patch.exe" target="_blank" rel="noopener">UVR_Patch_1_13_25_0_23_46_rofo_small_patch.exe</a></p>
+<ul class="dash">
+<li>Patch #12 which is a hotfix for the <a href="../../best-models/multi-stem/">4 stem</a> BS-Roformer model by ZFTurbo (trained on MUSDB)</li>
+</ul>
+<p><a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_1_13_0_23_46_BETA_rofo_fixed.exe" target="_blank" rel="noopener">UVR_Patch_1_13_0_23_46_BETA_rofo_fixed.exe</a> (Windows only)</p>
+<p>Users undergo some issues (no sound) with Mel-Roformer de-reverb by anvuew (a.k.a. v2/19.1729 SDR) since the latest UVR beta #11 or #12 update. Patch #10 works.</p>
+<p>The issue seems to occur only on GTX 10XX series, and maybe older.</p>
+<p>You should be able to use more than one UVR installation at the same time when one’s been copied before updating (potentially patch #10 will still work) or use MSST repo and/or its GUIs.</p>
+<p>UVR Roformer beta patch #9:</p>
+<p>UVR_Patch_12_8_24_23_30_BETA</p>
+<p>Windows: <a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_12_8_24_23_30_BETA_rofo_full_install.exe" target="_blank" rel="noopener">Full</a> | <a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_Patch_12_8_24_23_30_BETA_large.exe" target="_blank" rel="noopener">Patch</a> (Use if you still have non-beta UVR installed) |</p>
+<p><a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_12_8_24_23_30_BETA_small_rofo.exe" target="_blank" rel="noopener">Small Patch</a> (for this you must have a Roformer patch previously installed for this to work)</p>
+<p>UVR Roformer beta patch #10</p>
+<p>UVR_Patch_1_9_25_23_46_BETA_rofo_small_patch - <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_1_9_25_23_46_BETA_rofo_small_patch.exe" target="_blank" rel="noopener">Link</a></p>
+<p>For now, only small patch for already existing beta Roformer installation above is available, and only for Windows.</p>
+<p>If you have Python DLL error on startup, reinstall the last beta update using the full package instead, then the small installer from the newer patch.</p>
+<p>Since beta version #10, <strong>UVR doesn't rely on 'inference.dim_t' value for Roformers anymore</strong> (if you were using edited "dim_t" value in yaml configuration files).</p>
+<p>You have to edit audio.chunk_size instead if need it (e.g. for 4-12GB VRAM on AMD/Intel).</p>
+<p>It’s located “In model yaml config file, at top of it, chunk_size is first parameter (...) you can edit model config files directly inside UVR now.” or in the new config editor in newer versions.</p>
+<p>“Conversion between dim_t and chunk_size</p>
+<p>dim_t = 801 is chunk_size = 352800 (8.00s)</p>
+<p>dim_t = 1101 is chunk_size = 485100 (11.00s)</p>
+<p>dim_t = 256 is chunk_size = 112455 (2,55s)</p>
+<p>dim_t = 1333 is chunk_size = 587412 (13,32s)</p>
+<p>[more values later below]</p>
+<p>The formula is: chunk_size = (dim_t - 1) * hop_length)” - jarredou</p>
+<p>Generally, to have the best SDR, use chunks not lower than 11s in the yaml for inference, which is usually training chunks value (rarely higher). Although, at times people get better results with 2,55s chunks, although some models behave worse than others with such small values.</p>
+<p>“Most of the time using higher chunk_size than the one used during training gives a bit better SDR score, until a peak value, and then quality degrades.</p>
+<p>For Roformers trained with 8sec chunk_size, 11 sec is giving best SDR (then it degrades with higher chunk size)</p>
+<p>For MDX23C, when trained with ~6sec chunks, iirc, peak SDR value was around 24 sec chunks (I think it was same for vit_large, you could make chunks 4 times longer)</p>
+<p>How much chunk_size can be extended during inference seems to be arch dependant.” - jarredou</p>
+<p>Changelog #10:</p>
+<p>Added SCNet and Bandit archs with models in Download Center, fixed compatibility with some newer Roformer models (prob. the Phantom center and 400MB small Unwa models, not sure yet), new Model Installer option added, model configuration menu enhanced, allowing aliases to selected models, added compatibility for Roformer/MDX23C Karaoke models with the vocal splitter, VIP code issue is gone, issues with secondary models options and minor bugs and interface annoyances are addressed, “improved the "Change Model Settings" menu. Now, any existing settings associated with a selected model are automatically populated, making it easier for users to review and adjust settings (previously, these settings were not visible even if applied).”.</p>
+<p>“Unfortunately, SCNet is not compatible with DirectML, so AMD GPU users will have to use the CPU for those models.</p>
+<p>Bandit models are not compatible with MPS or DirectML. For those with AMD GPU's and Apple Silicon, those will be CPU only.</p>
+<p>The good news is those models aren't all that slow on CPU.” - Anjok</p>
+<p>Changelog #9:</p>
+<p>Apollo fixes: “Chunk sizes can now be set to lower values (between 1-6)</p>
+<p>Overlap can be turned off (set to 0)”</p>
+<p>Fix both for Apollo and Roformers: now 5 seconds or shorter input files no longer cause errors.</p>
+<p>OpenCL was wrongly referenced in the UVR. It was actually DirectML all the way, and Anjok changed all the OpenCL names in the app into DirectML.</p>
+<p>Changelog for all platforms:<br>Patch #3 fixed the issue with stem misalignment when using incorrect overlap setting for Roformers. Now it uses ZFTurbo code (also for MDX23C), meaning that <strong>now increasing overlap for Roformers will result in increasing separation times</strong> and potentially better SDR [the opposite of what it used to be in the previous beta Roformer patches #1 and #2]. Also, it “Fixed manual download link issues in the Download Center. Roformer models can now be downloaded without issue.”). Also, new Roformer models were added to Download Center, so you don't have to download them manually.</p>
+<ul class="dash">
+<li>UVR Roformer beta patch #8 for Win: <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_12_3_24_1_18_BETA_full_rofo.exe" target="_blank" rel="noopener">full</a> | <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_12_3_24_1_18_BETA_small_patch_rofo.exe" target="_blank" rel="noopener">patch</a> | Mac: <a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_Roformer_beta_1203_MacOS_arm64.dmg" target="_blank" rel="noopener">M1</a> | <a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_Roformer_beta_1203_MacOS_x86_64.dmg" target="_blank" rel="noopener">x86-64</a>:</li>
+</ul>
+<p>UVR_Patch_12_3_24_1_18_BETA<br>Apollo arch was made compatible with OpenCL too, but it might be unstable and very RAM intensive - use chunk size over 7 to prevent errors (currently it’s not certain that all models will work with less than 12GB of VRAM). At least in newer patches, it can straight up say that Apollo is not compatible with DirectML, and fall back to CPU mode.<br>Apollo is now compatible with all Lew models (fixed incompatibility with any other than previously available in Download Center). Fixed (presumably regression with) Matchering.</p>
+<p>UVR Roformer beta patch #7 (<a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_12_2_24_2_20_BETA_full_rofo.exe" target="_blank" rel="noopener">full</a> | <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_12_2_24_2_20_BETA_patch_rofo.exe" target="_blank" rel="noopener">patch</a>) Win<br>UVR_Patch_12_2_24_2_20_BETA.</p>
+<p>It introduces support for Apollo arch. The OG mp3 enhancer and Lew v1 vocal enhancer were added to Download Center. The arch is located in Audio Tools. Sadly, this arch cannot be GPU accelerated with OpenCL so AMD and Intel cards (you’re forced to use CPU which might be long).<br>Also, “Phase Swapper” a.k.a. Phase fixer for Unwa inst models was added to Audio Tools.</p>
+<p>Roformer beta patch #6: <a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_Roformer_beta_MacOS_arm64.dmg" target="_blank" rel="noopener">M1</a> |<a href="https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_Roformer_beta_MacOS_x86_64.dmg" target="_blank" rel="noopener"> x86-64</a></p>
+<p>UVR Roformer beta patch #6: Win</p>
+<p>UVR_Patch_11_25_24_1_48_BETA (<a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/Ultimate_Vocal_Remover_v5_6_1_11_25_24_1_48_BETA_full_rofo.exe" target="_blank" rel="noopener">standalone</a> or <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/Ultimate_Vocal_Remover_v5_6_1_11_25_24_1_48_BETA_patch_rofo.exe" target="_blank" rel="noopener">patch</a> - you can install it on stable 5.6 version already installed)<br>Fixes issues with viperx’ models.</p>
+<p>And with it, a long anticipated MDX-Net HQ_5 model was released (available for older versions in Download Center too. <a href="https://discord.com/channels/708579735583588363/785664354427076648/1310529792461770814" target="_blank" rel="noopener">Changelog</a></p>
+<p>UVR_Patch_UVR_11_17_24_21_4_BETA_patch_roformer (Beta <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/Ultimate_Vocal_Remover_v5_6_1_11_19_24_1_23_BETA_patch_rofo.exe" target="_blank" rel="noopener">patch</a> #5 for UVR, Windows only):</p>
+<p>“- Fixed OpenCL compatibility issue with Roformer &amp; MDX23C models.</p>
+<ul class="dash">
+<li>Fixed stem swap issue with Roformer instrumental models in Ensemble Mode.”</li>
+</ul>
+<p>That patch is probably not standalone like patch #3, so have a previous UVR installation.</p>
+<p>Roformer patch #4 for MacOS: <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/Ultimate_Vocal_Remover_v5_6_1_11_17_24_21_4_BETA_rofo_MacOS_arm64.dmg" target="_blank" rel="noopener">M1</a> | <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/Ultimate_Vocal_Remover_v5_6_1_11_17_24_21_4_BETA_rofo_MacOS_x86_64.dmg" target="_blank" rel="noopener">x86-64</a></p>
+<p>UVR_Patch_11_17_24_21_4_BETA (Windows: <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_11_17_24_21_4_BETA_full_rofo.exe" target="_blank" rel="noopener">full</a> | <a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_11_17_24_21_4_BETA_rofo.exe" target="_blank" rel="noopener">patch</a> | <a href="https://discord.com/channels/708579735583588363/785664354427076648/1307933134574063706" target="_blank" rel="noopener">changelog</a>) beta patch #4</p>
+<p><a href="http://uvr_patch_11_14_24_20_21_beta_patch_roformer.exe" target="_blank" rel="noopener">UVR_Patch_11_14_24_20_21_BETA_patch_roformer</a> (beta patch #3 “requires an existing UVR installation” so either the previous beta Roformer patch above or stable <a href="../../news/">5.6 patch</a>.<br><a href="https://discord.com/channels/708579735583588363/785664354427076648/1306819453857566811" target="_blank" rel="noopener">Full changelog</a>.</p>
+<p><a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_4_14_24_18_7_BETA_full_Roformer.exe" target="_blank" rel="noopener">UVR_Patch_4_14_24_18_7_BETA_full_Roformer</a> | <a href="https://buzzheavier.com/f/GWqIXjFpAAA" target="_blank" rel="noopener">mirror</a> (standalone Roformer beta patch #2, fixed OpenCL separation for AMD/Intel GPUs)</p>
+<p><a href="https://github.com/TRvlvr/model_repo/releases/download/uvr_update_patches/UVR_Patch_3_29_24_5_11_BETA_full_roformer.exe" target="_blank" rel="noopener">UVR_Patch_3_29_24_5_11_BETA_full_roformer.exe</a> (older Roformer patch #1)</p>
+<p>With the following issue fixed in the newer patch #2 above -</p>
+<p>if you have playsound.py errors, disable notification chimneys in settings&gt;additional settings, using OpenCL GPU acceleration (AMD) for BS-Roformer doesn’t work (or at least not for everyone)</p>
+<p>Older Roformer patch #1/2 for <em>MacOS </em>(ARM only) got deleted from the Discord server<br>____________</p>
+<h2 id="from-installing-custom-models"><a href="../../uvr/custom-models/">From: Installing custom models</a></h2>
+<p><em>(Outdated)</em></p>
+<p>(iirc not used in UVR) - “batch_size = 2 (not less or more)” - “1 can lead to some clicks in output, while with batch_size&gt;=2, there are no clicks. Clicks are obvious in low freq of log spectrogram”</p>
+<p>edit. iirc clicks with batch_size=1 could have been fixed (at least were with MSST from which the inference code was implemented in newer UVR patches, but iirc it wasn’t used, and later the clicks were fixed in MSST).</p>
+<h2 id="from-error-messages-and-fixes"><a href="../../uvr/errors/">From: Error messages and fixes</a></h2>
+<p><em>(Dead or discontinued)</em></p>
+<p><a href="https://github.com/jarredou/Music-Source-Separation-Training/blob/colab-inference/models/mdx23c_tfc_tdf_v3.py#L44" target="_blank" rel="noopener">https://github.com/jarredou/Music-Source-Separation-Training/blob/colab-inference/models/mdx23c_tfc_tdf_v3.py#L44</a> (dead link)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>At least beta #2 Roformer update caused some stability and performance issues with other archs than Roformers for some people when specific parameters started to take more time than before.</li>
+</ul>
+<p>Roll back to stable 5.6 (non-5.6.1) in these cases if necessary (but you won't have Roformers support). Possibly make a copy of the old installation. Your configuration files might be lost. You can use two installations at the same time (or at least when one, e.g. Roformer patch is installed or symlinked in the default location).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(deprecated since patch #10 - now convert dim_t it to chunk_size) dim_t = 1101 seems to be a sweet spot in terms of speed/SDR according to <a href="https://imgur.com/jTRoTDg" target="_blank" rel="noopener">measurements </a>(although on 1 minute files); use 1120 if UVR refuses to accept 1101 in GUI (or edit yaml file)</li>
+<li>(deprecated since patch #10) Some Roformer configs have wrong dim_t at the bottom of the yaml by default (e.g. 256), change it at the bottom of the yaml config for better SDR (not the one at the top), e.g. to 1101 (more explanations on it later).</li>
+<li>(fixed in patch #10) VIP code in Roformer beta patch #2-9 (and probably #1) doesn’t work -</li>
+</ul>
+<p>Download all the VIP models you need before patching older 5.6 to beta Roformer or use two installations of the UVR if you can’t use patch #10 with the fix.</p>
+<ul class="dash">
+<li>(fixed in patch #6)<strong> </strong>People experience All stems error with viperx’ 12xx models in newer versions of UVR Beta Roformer patch (patch #2 was the last confirmed to work with these older models)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<h3 id="fixed-in-the-beta-patch-3-and-4-for-all-platforms"><em>Fixed in the beta patch #3 and #4 for all platforms</em></h3>
+<ul class="dash">
+<li>Don't set overlap higher than 11 for 1101 dim_t (<strong>at the bottom</strong> of yaml file in the “inference” section, not above) and overlap 8 for 801 - these two are the fastest settings before stem misalignment issues occur. Otherwise, it can lead occasionally to some effects or synths missing from the instrumental stem (although some rules can be broken here with various settings). Also, the problems with clicks are alleviated with these good settings.</li>
+<li>In beta #2 patch, best measured SDR for both Mel and BS-Roformers is when dim_t = 1101 in the inference section of yaml config and when overlap is set to 2 in GUI (although 1 wasn’t tested, and is actually lower). But the last beta patches, all bigger overlap values are slower, so SDR might be higher with higher values.</li>
+</ul>
+<p>Be aware that it will increase separation time. Maximum allowed value before error is 1801, but 1501 or 1601 depending on a model will be the max reasonable for experiments before some unwanted downsides of too high or too low dim_t appear (disappearing of some stem elements). In some specific cases, 1333 (or potentially 1301) was giving better results than 1101 or 1501, but it depended on song length - usually it happened on short fragments.</p>
+<ul class="dash">
+<li>Instruction for overlap and dim_t above applies to other Roformer models as well, and not only those in Download Center. With the instructions, you can achieve faster separation times, as you’re not forced to use the most time-consuming overlap 2 in older patches to avoid stem misalignment issues</li>
+</ul>
+<hr>
+<p><em>Infos and fixes for older patch #1/2 </em><br><em>(with matching overlap (reversed) and dim_t necessity)</em></p>
+<ul class="dash">
+<li>To avoid separation errors for 4GB VRAM and AMD/Intel GPUs using Roformers, set segments 32, overlap 2 and dim_t 201 with num_overlap 2 both at the bottom of yaml config in \models\MDX_Net_Models\model_data\mdx_c_configs</li>
+</ul>
+<p>(dim_t 301 and overlap 3 also works, although not on all models [e.g. not for beta 3, but inst v1] and seems to be less muddy and fewer clicks appear).</p>
+<p>dim_t 201 is not optimal setting and might lead to more occasional quiet residues, clicks or sudden volume changes (like chunk was changing every 2 seconds), although there’s no stem misalignment issue with these settings (they work both for Mel and BS Roformers). dim_t 301 with lighter models seems to be a bare minimum to avoid the majority of audible artefacts (after patch #3 dim_t 256 is allowed - “make sure you check the "Segment Default" in MDXNET23 Only Options for it to take effect”).</p>
+<p>Using the settings above on patch #2, with GPU acceleration it will take 39m 28s for 3:28 song using 1296 model on RX 470 4GB and 18 minutes for Kim Mel-Roformer and 3:01 song.</p>
+<p>Using HQ_4 is much faster than realtime using default settings, but even longer than accelerated Roformer, when on CPU only using old Core 2 Quad @3.6 DDR2 800MHz.</p>
+<p>On Mac M1 using the patch above, it takes 9 minutes to process a 3-minute song using BS-Roformer (dim_t 1101, batch size 2, overlap 8) with “constant throttling”. <a href="https://mvsep.com/quality_checker/entry/6900" target="_blank" rel="noopener">Click</a></p>
+<p>And below 4 minutes for Kim Mel-Roformer (overlap 1, dim 801). <a href="https://mvsep.com/quality_checker/entry/6959" target="_blank" rel="noopener">Click</a></p>
+<ul class="dash">
+<li>Settings working for 6GB AMD GPUs: dim_t 601 or 701 at the bottom of the yaml file and overlap 6 or 7 in GUI.</li>
+<li>Like I mentioned, overlap 8 can be good enough too when dim_t=801 is set (the fastest setting before SDR getting drastically reduced), at least in other cases you shouldn’t exceed 6, while 2 should provide the best quality in most cases.</li>
+<li>1602 (or rather 1601) dim_t might lead to less wateriness, but turns out in cost of a bit more of vocal residues.</li>
+<li>“In theory, max overlap value [for Roformer separations without mentioned issues in UVR] can be known with formula:</li>
+</ul>
+<p>(dim_t - 1) / 100 = Max_overlap_value</p>
+<p>if dim_t = 801:</p>
+<p>(801 - 1) / 100 = 8</p>
+<p>if_dim_t = 1101:</p>
+<p>(1101 -1) / 100 = 10 [jarredou wrote 10 here, but it’s actually 11]</p>
+<p>Above that max value, some parts of the input will not be processed.</p>
+<p>The lower the overlap value is, the more overlap is used, so better SDR.</p>
+<ul class="dash">
+<li>Some Rofos models still have wrong config by default, with dim_t=256, so max overlap value for that is 2. That's why I've advised to stick to overlap=2” - jarredou</li>
+</ul>
+<p>So in times before dim_t was known how to be correctly set, so now overlaps can be even set to 8 now when dim_t=801 is set]).”</p>
+<p>The same thing applies for both BS and Mel Roformers in UVR.</p>
+<p>“audio.dim_t value is not used with Roformers in ZFTurbo script, it uses audio.chunk_size and then it's parameters in the model part of config.”</p>
+<ul class="dash">
+<li>Using older Roformer beta patches for <strong>Mac M1</strong> doesn’t allow you to choose the Roformer parameter to check for custom Roformer models and only config name can be chosen, but no confirm button is available. So the error “File "libv5/tfctdfv3.py", line 152, in __init” appears.</li>
+</ul>
+<p>&gt; Place the corresponding json file with your model from <a href="https://drive.google.com/drive/folders/14IfdqN3tDjXVe0hQ9i5-1KejIJTO09xX?usp=sharing" target="_blank" rel="noopener">this</a> repo into: models\MDX_Net_Models\model_data beforehand, to fix the issue.</p>
+<p>In some cases, you may still get the same error anyway and to get rid of it, you need to edit manually model_data.json adding desired model line at the end like your custom model was downloaded from download center. On example of unwa’s beta 3:</p>
+<p>},</p>
+<p>"d43f93520976f1dab1e7e20f3c540825":{</p>
+<p>"config_yaml": "config_melbandroformer_big.yaml",</p>
+<p>"is_roformer": true</p>
+<p>}</p>
+<p>Additionally, you need the model at the end of model_data_mapper.json:<br>"model melband_roformer_big_beta3.ckpt": "config_melbandroformer_big"</p>
+<p>}</p>
+<p>Now copy the hash-named json file (d43f93520976f1dab1e7e20f3c540825.json for beta 3) to model_data folder.</p>
+<p>All the three modified files for beta 3 and other models <a href="https://drive.google.com/drive/folders/1-uqL0AOAJyMM8mEAODXxJsdDTKLTXmdW?usp=sharing" target="_blank" rel="noopener">here</a>.</p>
+<p>If you have problems generating hash on first launch of the model and your model is not uploaded in the repo above or json is not generated then use Windows installation in VM, or ask some PC user for the config. Potentially reading <a href="../../uvr/volume-compensation-and-hashes/#uvr-model-hash-decode">Hash decoding</a> can be helpful.<br>But maybe your hashed config name will be generated correctly already after you imported the model into UVR (although no confirmation button might prevent it), and now it will be enough to just place the following line like in the jsons presented above: "is_roformer": true” (so after “,” in the yaml line above).</p>
+<ul class="dash">
+<li>More in-depth - Settings per model SDR vs Time elapsed -||- (incl. dim_t and overlap evaluation for Roformers) - <a href="https://docs.google.com/spreadsheets/d/1XNjAyKwA2RkyOA_agmaV_6Xp2xXOHjJV09t-ho0nngk/edit?gid=1530726921#gid=1530726921" target="_blank" rel="noopener">click</a> or <a href="https://imgur.com/a/pGjPZec" target="_blank" rel="noopener">here</a> | <a href="https://imgur.com/a/KBYHdNK" target="_blank" rel="noopener">conclusion </a>- made before patch #3</li>
+</ul>
+<h2 id="from-gui-faq-and-troubleshooting"><a href="../../uvr/faq/">From: GUI FAQ and troubleshooting</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Installing the GUI outside the default location on C:\ drive, esp. with older versions may result in e.g. startup issues (although they seem to be fixed in 5.6 and Roformer patches). If you lack space on C: drive, create your folders using <a href="https://github.com/amd989/Symlinker" target="_blank" rel="noopener">Symlink Creator</a> to redirect the content to some other disk, keeping the C:\ location in the Windows file system logic.</li>
+</ul>
+<p>Or else, copying only Ultimate Vocal Remover\gui_data folder to the C:\ drive while keeping the GUI installation on another drive might work as well. Although there seem to be no issues with the latest stable 5.6 opened from a different location than default, and standalone Roformer patch installed in a different location.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>RTX 5090 is not yet supported in official UVR packages, you can use OpenCL (DirectML) in options instead (slower).</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p><a href="https://media.discordapp.net/attachments/767947630403387393/1133164474749169864/image.png" target="_blank" rel="noopener">https://media.discordapp.net/attachments/767947630403387393/1133164474749169864/image.png</a> (dead)</p>
+<h2 id="from-separation-times-and-chunks"><a href="../../uvr/separation-times/">From: Separation times and chunks</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(no longer needed) 4GB VRAM cards should be supported out of the box with chunks set to auto (6GB may be required for longer tracks for auto setting or batch processing for chunks higher than at least 10).</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(probably fixed) 4GB GPUs will sometimes force you to reopen UVR after each separation to free up VRAM or else separation might be unsuccessful (setting chunks in old versions of UVR to 10 or lower might alleviate the issue).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Q: If you run a single model with default configuration, it is okay with success. The problem is when ensemble 2 models, it does not have enough resources to complete the process. Unless using a manual ensemble. It also has an error if the chunk size was changed, even with a single model. Seems there is not enough VRAM for processing the song.</p>
+<p>A: I had the same issue the other day running ensemble 4 models.</p>
+<p>Turned out - as the error msg showed, the chunk size was too big...</p>
+<p>I prolly must have changed it by accident to `Full` - when I set it back to `Auto` - it was able to process.</p>
+<p>U can find this setting under Settings &gt; Advanced MDX Options.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(probably fixed) For 4GB VRAM GPU and VR 3090 models (e g. 1,2,9_HP-UVR) you may need to split e.g. 2:34 song into two parts (I recommend lossless-cut) or eventually use chunks option if you encounter run out of memory CUDA error. Lossless-cut will do chunking, so it won’t be necessary to set chunks in UVR in case of some problems (not in all cases on 4GB VRAM).</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(fixed in the latest Roformer patch iirc)  "When choosing to save either vocals or instrumentals only, the app saves the exact opposite (if I want to save vocals only, it will save instrumental, and vice versa)"</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Maybe something changed since batch mode was introduced, but some vocal pop-ups could be fixed only with chunks set to 50-60 (11 and 16GB VRAM cards only) in the older UVR versions and CML code.</p>
+<p>Some low values were still culprits of vocal pop-ups in chunks mode (at least before the patch).</p>
+<p>I’m not sure if the way of handling chunks has changed since the integration of inference code with MSST repo in for MDX-Net menu models.</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<ul class="dash">
+<li>Chart showing separation times for various MDX models and different chunks settings on desktop GTX 960 4GB -  <a href="https://cdn.discordapp.com/attachments/767947630403387393/1061182654621429811/image.png" target="_blank" rel="noopener">click</a> (dead)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(no chunks in 5.6 anymore) On 4GB VRAM cards, you can encounter crashes with the newest instrumental and Kim vocal model while using batch processing. Lowering chunks to at least 10 (but better lower, sometimes still crashes) should help</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>E.g. a bigger chunk value will less likely cause instruments disappearing.</p>
+<p>Chunks 1 is not the same as chunks full (disabled). Also, chunks may cause distorting briefly some vocals in the middle when split is being made. Chunks “auto” is calculated individually for your VRAM and RAM configuration (also song length), so the result will differ among various users for the same song. Maximum chunks value differ for various MDX models (e.g. NET 1 will allow for bigger values than newer Inst models with higher training frequency). You can test what is the maximum supported chunk size for your computer specs till you encounter crash (e.g. for 5:11 song and inst main 496 - chunks 15 (20 for 30 s song) for 4GB desktop card, 38 for 6GB laptop card (50 for NET 1 model), and around 50 for 11GB). Sweet spot for 3:39 track is chunks 55 (works at least on 16GB VRAM) - more than that gives worse results. Also on some GPUs/configuration you may notice some variations in very short vocal bleeding not (fully) associated with chunks which don’t happen on e.g. x-minus or other configurations (1660 Ti vs 1080 Ti and 960 (we don’t know what causes it). In this case, you can only alleviate the issue by changing chunks. Be aware that low maximum chunks on 4GB cards beside more sudden vocal residues and cuts in the result, may cause also specific artefacts like e.g. beeping not existing on e.g. 11GB card (the issue happen in Kim vocal model).</p>
+<h2 id="from-mdx-settings-and-ensemble-algorithms-explained"><a href="../../uvr/settings-explained/">From: MDX settings and ensemble algorithms explained</a></h2>
+<p><em>(Outdated)</em></p>
+<p>For single MDX model, min spec was the safest for instrumental models and gave the most consistent results with less vocal residues than others.</p>
+<p>Max spec - is the cleanest - but can leave some artifacts (if you don't have them in your file, then Max Spec for your instrumental like now might be a good solution).</p>
+<p>Avg - the best of the both worlds and the only possible to test SDR e.g. at least for ensembles, maybe even to this day if it wasn't patched out</p>
+<p><em>“Max Spec/Min Spec” option</em></p>
+<p>For at least a single instrumental model, it's the safest approach for instrumentals and universal for vocals. E.g. Min Mag/Spec in kae Colab using the old codebase for MDX models gives me the only acceptable results with hip-hop. I usually separate using a single model, but I cannot guarantee that Min Spec in UVR and manual ensemble will necessarily work exactly like Min Mag in Colab for a single model. But the explanation remains the same. The best option might even depend on a song.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>It takes around 1 hour 36 minutes on a GTX 1080 Ti for 100 1-minute files.</p>
+<p>“And 18 hours on i5-2410M @2.8 for 5:04 track.</p>
+<p>Rating 1 Ensemble on a 7-min song to compare.</p>
+<p>Time elapsed:</p>
+<p>1080Ti = 5m45s = 345s = 100%</p>
+<p>4070Ti = 4m49s = 289s = 83,8%</p>
+<p>4070Ti = ~16% faster</p>
+<p>1080Ti = ~€250 (2nd hand)</p>
+<p>4070Ti = €909 (new)</p>
+<p>Conclusion: for every 1% gain in performance, u pay €41 extra (€659 extra in total).” Bas</p>
+<h2 id="from-manual-ensemble"><a href="../../uvr/manual-ensemble/">From: Manual ensemble</a></h2>
+<p><em>(Dead or discontinued)</em></p>
+<p><em>(Old not working Colab by ZFTurbo</em></p>
+<p><a href="https://colab.research.google.com/drive/1fmLUYC5P1hPcycI00F_TFYuh9-R2d_ap?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/1fmLUYC5P1hPcycI00F_TFYuh9-R2d_ap?usp=sharing</a> (dead) <a href="https://cdn.discordapp.com/attachments/708912741980569691/1102706707207032833/Copy_of_Ensemble.ipynb" target="_blank" rel="noopener">https://cdn.discordapp.com/attachments/708912741980569691/1102706707207032833/Copy_of_Ensemble.ipynb</a> (dead)</p>
+<p>Last backup</p>
+<p><a href="https://drive.google.com/file/d/1k1jD_sOWKLish2T3_pZoYpeE1DGwGfG3/view?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/file/d/1k1jD_sOWKLish2T3_pZoYpeE1DGwGfG3/view?usp=sharing</a></p>
+<p>We got two reports that it throws out some errors now, and could stop working due to some changes Google made into Colabs in 2025 or 2026).</p>
+<h2 id="from-demudder"><a href="../../uvr/demudder/">From: Demudder</a></h2>
+<p><em>(Outdated)</em></p>
+<p>A UVR feature incoming (it was also explained before on the server by Anjok - if something is not clear, try to find his messages there)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Anjok currently works on it to make it work for all tracks.</p>
+<p>The more he works on it, the more breakthroughs are made, but due to his day job, he had less time to work on it lately.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Probably something from the 100-250 Hz range.</p>
+<h2 id="from-vr-architecture-settings-and-models"><a href="../../uvr/vr-models/">From: VR architecture: settings and models</a></h2>
+<p><em>(Outdated)</em></p>
+<p>(old) <a href="https://colab.research.google.com/github/NaJeongMo/Colaboratory-Notebook-for-Ultimate-Vocal-Remover/blob/main/Vocal%20Remover%205_arch.ipynb" target="_blank" rel="noopener">https://colab.research.google.com/github/NaJeongMo/Colaboratory-Notebook-for-Ultimate-Vocal-Remover/blob/main/Vocal%20Remover%205_arch.ipynb</a></p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(since 17.03.23 the official link for HV Colab at the very top stopped working (librosa, and later pysound related issues with again YT links, but somehow fixed)<strong> </strong>“!pip install librosa==0.9.1” in OG Colab fixes the issue and is only necessary for both YT and local files and clean installation works too.)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>You can use VR models in UVR5 GUI or</p>
+<p>To use the above tool locally (old command line branch for VR models only):</p>
+<p><a href="https://github.com/Anjok07/ultimatevocalremovergui/tree/v5-beta-cml" target="_blank" rel="noopener">https://github.com/Anjok07/ultimatevocalremovergui/tree/v5-beta-cml</a></p>
+<p>Installation tutorial: <a href="https://www.youtube.com/watch?v=ps7GRvI1X80" target="_blank" rel="noopener">https://www.youtube.com/watch?v=ps7GRvI1X80</a></p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Processing time for this model is 10 minutes using the weakest GPU in Colab (but currently you should be getting better Tesla T4).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Colab’s former default Tesla K80 processes slower than even GTX 1050 Ti, so if you have a decent Nvidia GPU, consider using UVR locally. Since May 2022 there is faster Tesla T4 available as default, so there shouldn't be any problem.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>It’s similarly nightmarishly slow in Colab just like 500m_1/2 using these settings (1 hour for a track on K80) when you got accidentally slower Tesla K80 assigned in Colab instead of Tesla T4.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>13/14_SP models (called 4-band beta 1/2 in the Colab) - less aggressive than above</li>
+</ul>
+<p>(these are older UVR5 models by UVR team - less aggressive, give more vocal residues frequently’ the mid ones have less clarity, but might be less noisy - but they’re surpassed by MDX models)</p>
+<h2 id="from-vr-ensembles-and-colab-troubleshooting"><a href="../../uvr/vr-ensembles-and-colab/">From: VR ensembles and Colab troubleshooting</a></h2>
+<p><em>(Outdated)</em></p>
+<p>*on slower Tesla K80 you can run out of time due to runtime disconnection, but you should get faster Tesla T4 by default on first Colab connection on the account in 24h.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>**Be aware that these 4 model ensemble setting with both 500m models in most cases won’t suffice for the slowest (and no longer available in 2023) Tesla K80 due to its time and performance limit to finish such a long operation which exceeds 2 hours (it takes around 02:25h). Certain tasks too much above 2 hours ends up with runtime disconnection, so you're warned.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Also be aware that the working icon of Colab on the opened tab sometimes doesn’t refresh when operation is done.</p>
+<p>Furthermore, it can happen that the Colab will hang near 01:45-02:17h time of executing the operation. To proceed, you can click F5 and press cancel on prompt to whether to refresh. Now the site will be functional again, but the process will stop without any notice. It is most likely the same case when you suddenly stop connection to the internet, and the process will still run virtually till you reconnect to the session. But here, you just don’t have to click the reconnect button on the right top. Most likely you have very limited time to reestablish the connection till the process will stop permanently if you don't connect on connection lost (or eventually if progress tracker/Colab will stop responding). So in the worst case, you need to observe if the process is still working between 01:45-02:17h of processing. If you see that your GPU has 0.84GB instead of ~2GB, you’re too late and your process is permanently interrupted, and the result is gone. It’s harder to track how long it processes when you already used the workaround once, and the timer stopped, so you don't know how long it is separating already.</p>
+<p>Limit for faster Tesla T4 is between 1:45 and 2:00h/+ (sometimes 2:25, but can disconnect sooner, so try not to exceed two hours) of constant batch operation, which suffice for 2 tracks being isolated using ensemble settings above with both 500m models (rarely 3 tracks).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Batch conversion on UVR Colab</em></p>
+<p>There’s a “ConvertAll” batch option available in Colab. You can search for “idle check” in this document to prevent disconnections on long Colab sessions, but at least if you get the slowest K80 GPU, the limit is currently 2 hours of constant work, and it simply terminates the session with GPU limit error. The limit is enough for 5 tracks - 22 minutes with ~+/-3m17s overhead (HP_4BAND_3090_arch-124m/TTA/272ws/noppr/~2it/s) so better execute bigger operations in smaller instances using various accounts and/or after 3-5 attempts you can also finally hit on better GPU than K80.</p>
+<p>To get faster GPU simply go to Runtime&gt;Manage session&gt;Close and connect and execute Colab till you get faster Tesla T4 (up to 5 times). But be aware, that 5 reconnections will reach the limit on your account, and you will need to change it. It’s easier to get T4 and not reach the limit reconnecting, around 12:00 CET in working days. 14:30 o’clock it was impossible to get T4, but probably it depended on a situation when I already used T4 this day since I received it immediately on another account.</p>
+<p>For single files isolation instead of batch convert I think it took me 6-7 hours till the GPU limit was reached, and I processed 19 tracks using 272 ws in that session.</p>
+<p>JFI: Even 5800X is slower than the slowest Colab GPU.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Shared UVR installation folder among various Google accounts</em></p>
+<p>Since we no longer can use old Gdrive mounting method allowing mounting the same drive across various Colab sessions - to not clutter all of your accounts by UVR installation, simply share a folder with editing privileges and create a shortcut from it to your new account. Sadly the trick will work for one session at a time.</p>
+<p>Firstly - sometimes you can have problems with opening the shared folder on proper account despite changing it after opening the link (it may leave you on old account anyway). In that case, you need to manually insert id of your account where you want to open your link to. E.g. <a href="https://drive.google.com/drive" target="_blank" rel="noopener">https://drive.google.com/drive</a><strong>/u/9/</strong>folders/xxxxxxxx (where 9 is an example of your account ID which shows right after you switch your account on main Google Drive page).</p>
+<p>After you opened the shared UVR link on your desired account, you need to add the shortcut to your disk (arrow near folder’s name) and when it’s done, create “track” and “separated” folder on your own - so delete/rename shared “tracks” and “separated” folder and create it manually, otherwise you will get error during separation. If you still get an error anyway, refresh file browser in the left of Colab and/or retry running separation three times till error disappears (from now on it shows error occasionally, and you need to retry from time to time and/or click refresh button in file manager view in the left or even navigate manually to tracks folder in order to refresh), Colab gets changes like moving files and folders on your disk with certain delay. And be aware that most likely such way of installing UVR will prevent you from any further updates from such account with shared UVR files, and on the account you shared the UVR files from, you need to repeat folder operations if you will use it back again on Colab.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Karokee V2 model for UVR v5 (MDX arch)</p>
+<p>(leaves backing vocals, 4band, not in Colab yet, but available on MVSep)</p>
+<p>Model:</p>
+<p><a href="https://mega.nz/file/yJIBXKxR#10vw6lRJmHRe3CMnab2-w6gAk-Htk1kEhIp_qQGCG3Y" target="_blank" rel="noopener">https://mega.nz/file/yJIBXKxR#10vw6lRJmHRe3CMnab2-w6gAk-Htk1kEhIp_qQGCG3Y</a></p>
+<p>Be sure to update your scripts (if you use older command line version instead of GUI):</p>
+<p><a href="https://github.com/Anjok07/ultimatevocalremovergui/tree/v5-beta-cml" target="_blank" rel="noopener">https://github.com/Anjok07/ultimatevocalremovergui/tree/v5-beta-cml</a></p>
+<p>Run:</p>
+<p>python inference.py -g 0 -m modelparams\4band_v2_sn.json -P models\karokee_4band_v2_sn.pth -i &lt;input&gt;</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>5d) Web version for UVR/MDX/Demucs (alternative, no window size parameter for better quality):</p>
+<p><a href="https://mvsep.com/" target="_blank" rel="noopener">https://mvsep.com/</a></p>
+<p>How to use this free online stem splitter with a variety of quality algorithms -</p>
+<p>1. Put your audio file in.</p>
+<p>2. Choose an algorithm. Usually, you really only need to choose one of two algorithms:</p>
+<ul class="dash">
+<li>The best algorithm for getting clean vocals/instrumental is selecting Ultimate Vocal Remover. Once you selected Ultimate Vocal Remover, select HP-4BAND-V2 as the "Model type".</li>
+<li>The best algorithm for getting clean separate instrument tracks, like bass, drums and other, is Demucs 3 Model B.</li>
+</ul>
+<p>3. Hit Separate, and mvsep will load it for you. This means you can do everything yourself, no need to ask for other people's isolations if you can't find them.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>7) deprecated - in many cases lot of bleeding (not every time) but in some cases it hurts some instruments less than all above models (e.g. quiet claps).</p>
+<p>MGM-v5-4Band-44100-BETA2/</p>
+<p>(MGM-v5-4Band-44100-_arch-default-BETA2)</p>
+<p>/BETA1</p>
+<p>Agg 0.9, TTA, WS: 272</p>
+<p>Sometimes I use Lossless-Cut to merge beta1 and beta2 certain fragments.</p>
+<p>Models from point 4 surpasses ensemble of both BETA1 and BETA2 models.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(!) Interesting results (back in 2021)</p>
+<p>“Whoever wants to know the HP1, HP2 plus v4 STACKED model method, I have a [...] group explaining it"</p>
+<p><a href="https://discord.gg/PHbVxrV4yS" target="_blank" rel="noopener">https://discord.gg/PHbVxrV4yS</a></p>
+<p>Long story short - you need to ensemble HP1 and HP2 models, then on top of it, apply stacked model from v4.</p>
+<p>Be aware that ensemble with postprocessing in Colab doesn't work.</p>
+<p>Instruction:</p>
+<p>1 Open this link</p>
+<p><a href="https://colab.research.google.com/drive/189nHyAUfHIfTAXbm15Aj1Onlog2qcCp0?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/189nHyAUfHIfTAXbm15Aj1Onlog2qcCp0?usp=sharing</a></p>
+<p>2. Proceed all the steps</p>
+<p>3. After mounting GDrive upload your, at best, lossless song to GDrive\MDX\tracks</p>
+<p>4. Uncheck download as MP3, begin isolation step</p>
+<p>5. Download the track from "separated" folder on your GDrive. You can use GDrive preview on the left.</p>
+<p>1*. Alternatively, if you have a paid account here, upload your song to: <a href="https://x-minus.pro/ai?hp" target="_blank" rel="noopener">https://x-minus.pro/ai?hp</a></p>
+<p>Make sure you have "mdx" selected for the AI Model option. Wait for it to finish processing.</p>
+<p>2*. Set the download format to "wav" then click "DL Music." Store the resulting file in the ROOT of your UVR installation.</p>
+<p>6. Use a combination of UVR models to remove the vocals. Experiment to see what works with what. Here's a good starting point:</p>
+<p>HP2-4BAND-3090_4band_arch-500m_1.pth</p>
+<p>HP2-4BAND-3090_4band_arch-500m_2.pth</p>
+<p>HP_4BAND_3090_arch-124m.pth</p>
+<p>HP-4BAND-V2_arch-124m.pth</p>
+<p>7. Store the resulting file in the ROOT of your UVR installation alongside your MDX result.</p>
+<p>8. Finally, ensemble the two outputs together. cd into the root of your UVR installation and invoke spec_utils.py like so:</p>
+<p>$ python lib/spec_utils.py -a crossover &lt;input1&gt; &lt;input2&gt;</p>
+<p>the output will be stored in the ensembled folder</p>
+<p>9* (optional). Ensemble the output from spec_utils with the output from UVR 4 stacked models using the same algorithm</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Custom UVR Piano Model:</p>
+<p><a href="https://drive.google.com/file/d/1_GEEhvZj1qyIod1d1MX2lM6u65CTpbml/view?usp=s" target="_blank" rel="noopener">https://drive.google.com/file/d/1_GEEhvZj1qyIod1d1MX2lM6u65CTpbml/view?usp=s</a></p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(probably fixed) If you started having problems with logging into Colabs.</li>
+</ul>
+<p>&gt; Actually, it doesn't show that you're logged in while the button says to log in.</p>
+<p>So, it should respect redirections in Colab links to specific accounts, but if you're mounting to GDrive, and it fails with Colab error, simply click the button in the top right corner to log in. It will. Just won't show that you did that. Then Colab will start working.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(fixed) Sometimes on running mounting cell you can have short “~from Google Colab error” on startup. It will happen if you didn’t log into any account in the top right corner of the Colab. Sometimes it will show a blue “log in” button, but actually it’s logged in, and Colab will work.</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>These are all the lines which fix problems in our VR Colabs since the beginning of the year when new versions of these dependencies became incompatible (but usually one Colab linked is forked when told and up-to-date with these necessary fixes applied already)</li>
+</ul>
+<p>!pip install soundfile==0.11.0</p>
+<p>!pip install librosa==0.9.1</p>
+<p>!pip install torch==1.13.1</p>
+<p>!pip install yt-dlp=2022.11.11</p>
+<p>!pip install git+<a href="https://github.com/ytdl-org/ytdl-nightly.git@2023.08.07" target="_blank" rel="noopener">https://github.com/ytdl-org/ytdl-nightly.git@2023.08.07</a></p>
+<p>Later in February 2024 we needed to switch to older Python 3.8 in order to make numpy work correctly with used deprecated functions. More details on these fixes and used lines below <a href="../../best-models/phantom-center/">Similarity Extractor</a> section (all those fixes should be already applied in the latest fixed Colab at the top).</p>
+<h2 id="from-mdx-net-models-by-the-uvr-team"><a href="../../uvr/mdx-net-models/">From: MDX-Net models by the UVR team</a></h2>
+<p><em>(Outdated)</em></p>
+<p>(use MDX is a way to go now over VR) Generally use MDX when the results achieved with VR architecture are not satisfactory - e.g. too much vocal bleeding (e.g. in deep and low voices) or damaged instruments. If you only want acappella - it’s currently the best solution. Actually the best in most cases now.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(outdated) 9.682 might be better for instrumentals and inversion in some cases, while 9.7 for vocals, but better check already also newer models like 464 from KoD update (should be better in most cases) and also check Kim Model in GUI.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Generally on MVSEP's multisong dataset, these models received different SDR than on MDX21 dataset back in the days.</p>
+<p>On MVSEP there’s 9.7 (NET 1) model, and it doesn't have any cutoff above training frequency for inverted instrumentals like currently GUI has. For (new) model it’s vocal 423 model and possibly with Demucs 2 enabled like in Colab, but it doesn’t have a specific jaggy spectrum above MDX training frequency which is specific to inverted vocal 4XX models from that period including Kim’s model.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><strong>(the old) Google Colab by HV</strong></p>
+<p>(with OG demucs 2 ensembling for vocal models)<br><a href="https://colab.research.google.com/drive/189nHyAUfHIfTAXbm15Aj1Onlog2qcCp0?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/189nHyAUfHIfTAXbm15Aj1Onlog2qcCp0?usp=sharing</a></p>
+<p>Add separate cell as following, or else it won’t work</p>
+<p>!pip install torch=1.13.1 (probably numpy 1.25 for this old Torch)</p>
+<p>If you're still getting errors, delete whole MDX_Colab folder, terminate your session, make clean installation afterward, and don't forget to have this torch line executed after mounting (that might happen in case you manually replaced model.py with some of the ones below, and didn't restore the correct old one).</p>
+<p>(The Colab to use MDX easily in Google’s cloud. Newer models not included, and it gives error if you add other models manually - custom models.py necessary, only 9.7 [NET 1-3] and karaoke models included above)</p>
+<p>(In case of “RuntimeError: Error opening 'separated/(trackname)/vocals.wav': System error.” simply retry)</p>
+<p>More MDX models explained in UVR section in the beginning of the document since they're a part of UVR GUI now.</p>
+<p>Optionally, 423 model can be downloaded separately <a href="https://1.filedit.ch/1/wIfYtOBtLvIIsKKbHPK.rar" target="_blank" rel="noopener">here</a> (just in case, it’s main). It is on MVSEP as well.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Old update from before model downloader implementation (May which year?)</p>
+<p><a href="https://colab.research.google.com/drive/1MssLvN06i4gUC-N6QiEgeRdq5IyBiyem" target="_blank" rel="noopener">MDX Colab</a> with separate input for 3 models parameters, so you don’t need to change models.py every time you switch to some other model. Settings for all models listed in Colab. From now on, it uses reworked main.py and models.py downloaded automatically (made by jarredou). Don’t replace models.py from below packages with models from now on. Now denoiser also optionally added.</p>
+<hr>
+<p>(older Colab instruction)</p>
+<p>To use more recent MDX-UVR models in Google Colab:</p>
+<ol>
+<li>Use and install this <a href="https://colab.research.google.com/drive/1NV6Ewjn9CLSrKFGCZGFFgd5nG45_Ow7T?usp=sharing" target="_blank" rel="noopener">Colab</a> (<a href="https://colab.research.google.com/drive/1MssLvN06i4gUC-N6QiEgeRdq5IyBiyem" target="_blank" rel="noopener">new</a>) to GDrive at least once, run all the cells, nothing more - if you used MDX HV Colab (the one in the section above) on your specific Google Drive account before, ignore this step.
+</li>
+<li>Copy these files to onnx folder in MDX_Colab on your GDrive (inst1-3, 427) (down) <a href="https://drive.google.com/drive/folders/13SsV7b_kC6SqkICeX5wKhx-Z05uC8dLl" target="_blank" rel="noopener">https://drive.google.com/drive/folders/13SsV7b_kC6SqkICeX5wKhx-Z05uC8dLl</a> (down)
+</li>
+<li>Overwrite models.py in MDX_Colab folder by provided below (not for new Colab)
+</li></ol>
+<p>(compatible with inst1-3, 427, Kim vocal and other)</p>
+<p><a href="https://cdn.discordapp.com/attachments/945913897033023559/1036947933536473159/models.py" target="_blank" rel="noopener">https://cdn.discordapp.com/attachments/945913897033023559/1036947933536473159/models.py</a> (completely different one with self.n_fft set to 7680 - incompatible with NET-1/9.x and 496 models)</p>
+<ol>
+<li>Use this notebook with added models
+</li></ol>
+<p>(the same as the link in point 1):</p>
+<p><a href="https://colab.research.google.com/drive/1zx7DQM-W9i7MJuEu6VTYz1xRG6lKRKVL?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/1zx7DQM-W9i7MJuEu6VTYz1xRG6lKRKVL?usp=sharing</a></p>
+<ol>
+<li>For Kims vocal model (poor instrumentals on Colab and no cutoff after inversion) copy vocals.onnx
+</li></ol>
+<p>(use the same models.py from point 3): <a href="https://drive.google.com/drive/folders/1exdP1CkpYHUuKsaz-gApS-0O1EtB0S82?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1exdP1CkpYHUuKsaz-gApS-0O1EtB0S82?usp=sharing</a></p>
+<p>to onnx subfolder named <code>"MDX-UVR-Kim Vocal Model (old)" </code></p>
+<ol>
+<li>For 496 inst model (inst main/MDX 2.1) go to the link below and put the model to onnx subfolder named “<em>MDX-UVR Ins Model 496 - inst main-MDX 2.1</em>” but you must replace attached models.py in the link in your GDrive (it’s from the OG HV Colab), and it is incompatible with the rest of the models in this new Colab - make a copy/rename the previous models.py in order to go back to it
+</li></ol>
+<p>(496 model is not as effective as 464/inst3 leaving more vocal residues in some cases, but might work well in specific scenarios). 496 is the only model requiring the old models.py from 9.7/NET1-3 models (attached below). <a href="https://drive.google.com/drive/folders/1iI_Zvc506xUv_58_GPHfVKpxmCIDfGhx?usp=share_link" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1iI_Zvc506xUv_58_GPHfVKpxmCIDfGhx?usp=share_link</a> (if you place model in the wrong place, you’ll get missing vocals.onnx error [e.g. wrong folder structure or name] or “Got invalid dimensions for input: input for the following indices index: 2 Got: 3072 Expected: 2048.” [when having wrong models.py])</p>
+<ol>
+<li>Demucs turned on works only with default mixing algorithm and vocal models (or else you’ll get “ValueError: operands could not be broadcast together with shapes (8886272,2) (8886528,2)”). Also, chunks might have to be decreased.
+</li>
+<li>Be aware that after following these steps if you launch the old HV Colab above, it may overwrite models.py by the old one in point 6, which is compatible only with inst main/496 or full band models, so you'll need to repeat step 3 or 10 in case of invalid dimensions error or cutoff of full band model.
+</li>
+<li>In case of runtime error, to use Kim model decrease chunks from 55 to 50, and for Demucs on, decrease it to 40 (or respectively even lower)
+</li>
+<li>(beta) Full band beta 292 model (with new, only working for that model, models.py file with self.n_fft changed to 6144).
+</li></ol>
+<p>Go to the link below, copy model file to onnx subfolder called “MDX-UVR Ins Model Full Band 292” as in the link, and replace models.py (ideally make a backup/rename the old one in order to use previous models)</p>
+<p>Thanks for help to Kim</p>
+<p><a href="https://drive.google.com/drive/folders/1CTJ6ctldr_avwudua1qJJMPAd7OrS2yO?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1CTJ6ctldr_avwudua1qJJMPAd7OrS2yO?usp=sharing</a></p>
+<ol>
+<li>(beta) Full band beta 403 model (with the same modified models.py for these two models)
+</li></ol>
+<p>Copy model file to:</p>
+<p>Gdrive\MDX_Colab\onnx\MDX-UVR Ins Model Full Band 403\” as in the link below, and replace models.py in Gdrive\MDX_Colab</p>
+<p><a href="https://drive.google.com/drive/folders/1UXPxQMVAocpyDVb3agXu0Ho_vqFowHpA?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1UXPxQMVAocpyDVb3agXu0Ho_vqFowHpA?usp=sharing</a></p>
+<ol>
+<li>(final) Full band 450/HQ_1 model (with the same modified models.py for the full band models)
+</li></ol>
+<p>Copy model file to:</p>
+<p>Gdrive\MDX_Colab\onnx\MDX-UVR Ins Model Full Band 450 (HQ_1)\” as in the link below, and replace models.py in Gdrive\MDX_Colab (if you didn’t already for full band models)</p>
+<p><a href="https://drive.google.com/drive/folders/126ErYgKw7DwCl07WprAXWPD_uX6hUz-e?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/drive/folders/126ErYgKw7DwCl07WprAXWPD_uX6hUz-e?usp=sharing</a></p>
+<ol>
+<li>From now on, you’re forced to run separately newly added torch cell to fix PyTorch issues
+</li>
+<li>Newer full band 498/HQ_2 model (with the same modified models.py for the full band models)
+</li></ol>
+<p>Copy model file to:</p>
+<p>Gdrive\MDX_Colab\onnx\MDX-UVR Ins Model Full Band 498 (HQ_2)\” as in the link below, and replace models.py in Gdrive\MDX_Colab (if you didn’t already for full band models)</p>
+<p><a href="https://drive.google.com/drive/folders/1O5b-uBbRTn_A9B2QkefklCT41YR9voMq?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1O5b-uBbRTn_A9B2QkefklCT41YR9voMq?usp=sharing</a></p>
+<ol>
+<li>For full band models, use only modified models.py attached above, or you’ll get cutoff at 14.7kHz instead of 22kHz in spectrograms while using 427 models.py file.
+</li>
+<li>For Kim other FT instrumental model with cutoff but the highest SDR (even than inst3)
+</li></ol>
+<p>Copy both (vocals and other) model files to:</p>
+<p>Gdrive\MDX_Colab\onnx\Kim ft other instrumental model\” as in the link below, and replace models.py in Gdrive\MDX_Colab (if you didn’t already for full band models)</p>
+<p><a href="https://drive.google.com/drive/folders/1v2Hy4AgFOJ9KysebGuOgn0rIveu510j6?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1v2Hy4AgFOJ9KysebGuOgn0rIveu510j6?usp=sharing</a> (it will give only 1 stem output, models duplicated fixes errors in Colab, models.py is from inst3 model)</p>
+<ol>
+<li>If you use models.py from fullband model, it will output fullband for ft other model, but giving much more vocal residues (but it still might be even better in some busy mix parts than VR models, while having still less vocal residues only in those busy parts like chorus) - definitely use min_mag here.
+</li>
+<li>To fix the following error, make sure both vocals and invert vocals are always checked:
+</li></ol>
+<p><em>shell-init: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory</em></p>
+<p><em>Intel MKL FATAL ERROR: Cannot load </em>/usr/local/lib/python3.9/dist-packages/torch/lib/libtorch_cpu.so.</p>
+<p>Above error can also mean you need to terminate your session and start over. It randomly happens after using the Colab:</p>
+<ol>
+<li>I've reverted old "Karokee" and "Karokee_AGGR" models to use with the oldest HV’s <a href="https://cdn.discordapp.com/attachments/708595418400817162/1102627615803723817/models.py" target="_blank" rel="noopener">models.py</a> file, but these are old models (maybe they will do the trick, though).
+</li>
+<li><em>ModuleNotFoundError: No module named 'models'</em>
+</li></ol>
+<p>Sometimes switching models.py doesn’t work correctly (especially during working on previously shared Colab folder with editing privileges) in that case, check Colab’s file manager if models.py is actually present after you’ve made a change on GDrive. If not, rename it to models.py (it might have been renamed to something else).</p>
+<ol>
+<li>Collection of all three models.py for all models for your comfort:
+</li></ol>
+<p><a href="https://drive.google.com/drive/folders/1J35h9RYhPFk8dH-vShSW_AUharXY1YsN?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1J35h9RYhPFk8dH-vShSW_AUharXY1YsN?usp=sharing</a></p>
+<ol>
+<li>Main_406 vocal model
+</li></ol>
+<p><a href="https://mega.nz/file/dcREzKTR#PYKk3s1NPicC3mBBYH8ejC2rK_Im3sAj0p9xcOi1cpE" target="_blank" rel="noopener">https://mega.nz/file/dcREzKTR#PYKk3s1NPicC3mBBYH8ejC2rK_Im3sAj0p9xcOi1cpE</a></p>
+<p>"compensate": 1.075,</p>
+<p>"mdx_dim_f_set": 3072,</p>
+<p>"mdx_dim_t_set": 8,</p>
+<p>"mdx_n_fft_scale_set": 7680,</p>
+<p>Models include here only: baseline, instrumental models: 415 (inst_1), 418 (inst_2), 464 (inst_3) trained on 17.7kHz, and vocal model 427, and Kim’s vocal model (old) (instrumental should be automatically made by inversion option, but it’s not a very good one for it) and 292 and 403 full band. If you want to use older 9.7 models, use old HV Colab above.</p>
+<p>464/inst 3 should be the best in most cases for instrumentals and vocals than previous 9.x models, but depending, even in half of the cases, 418 can achieve better results, while full band 403 might give better results than inst3/464 in half of the cases.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Also, you can uncomment visibility of compensation value in Colab, and change it to e.g. 1.08 to experiment.</p>
+<p>Compensation value for 464 MDX-UVR inst. model is 1.0568175092136585</p>
+<p>Default 1.03597672895 is for 9.7 model, and it also does the trick with at least Kim (old) model in GUI (where 1.08 had worse SDR).</p>
+<p>Or check + 3.07 in DAW (it worked on Karokee model).</p>
+<p>In Collab above, I also enabled visibility of max_mag for vocals and min_mag for instrumentals settings (mixing_algoritm).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Web version (32 bit float WAV as output for instrumentals, just use MDX-B for single MDX-Net models.</p>
+<p>It was 9.682 MDX-UVR model in 2021, but in the end of 2022 it's probably inst 1 judging by SDR (not sure, as results are not exactly the same), then more models were added (e.g. HQ_3):</p>
+<p><a href="https://mvsep.com/" target="_blank" rel="noopener">https://mvsep.com/</a></p>
+<p>Web version (paid for MDX, lossless):</p>
+<p><a href="https://x-minus.pro/" target="_blank" rel="noopener">https://x-minus.pro/</a></p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Just for a vocal it’s one of the best free solutions on the market, very close to the result of paid and (partly) closed Audioshake service (#1 AI in a Sony separation contest; SDRs are from the contest evaluation based on private dataset). Very effective, high quality instrumental isolation <em>AI </em>and custom model<em> </em>(but the old models are trained at 14.7 kHz [NET-X a.k.a. 9.x] in comparison to VR models, and 17.7kHz in newer models like inst X and kim inst).</p>
+<p>In most cases MDX-UVR inverted models give less bleeding than VR (especially on bassy voice), while occasionally the result can be worse comparing to VR above, especially in terms of hi-end frequencies quality, but in general, MDX with UVR team models behaves the best for vocals and instrumentals.</p>
+<p>Even instrumental from inverted vocals from vocal models gets less impaired than in VR, since vocal filtering is less aggressive, but with even more bleeding in some cases. Depends on a song.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>At least paid x-minus subscription allows you to use MDX HQ_2 498 (or HQ_3 already) instrumental model and for VR arch - 2_HP-UVR (HP-4BAND-V2_arch-124m), and Demucs 6s on their website. Feel free to listen and download lots of uploaded instrumentals on x-minus already. Dozens of instrumentals available.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Outdated</em></p>
+<p>Alternatively you can experiment with 9662 model and ensemble it with the latest UVR 5's 4 band V2 with -a min_mag as Anjok suggested (but it was when new models weren't released yet).</p>
+<p>Remotely I only know about old Colab which ensembles any two audio files, but it uses old algorithm if I'm not mistaken, so it is not as good (better use the ensemble Colab linked at the very top of the document):</p>
+<p><a href="https://colab.research.google.com/drive/1eK4h-13SmbjwYPecW2-PdMoEbJcpqzDt?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/1eK4h-13SmbjwYPecW2-PdMoEbJcpqzDt?usp=sharing</a></p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>If you want to experiment with MDX sound, the Colab from before that change is below:</p>
+<p><a href="https://colab.research.google.com/drive/1EXlh--o34-rzAFNEKn8dAkqYqBvhVDsH?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/1EXlh--o34-rzAFNEKn8dAkqYqBvhVDsH?usp=sharing</a> (might no longer work due to changes made by Google to Colab environment, the last maintained are kae and HV (new) Colabs)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Furthermore, you can also try manually mixing vocal with original track using phase inversion and add specific gain on vocal track (+1.03597672895 or +3.07) for 9.7 model (or other ones with different values), using both this and below Colab and save result as 32 bit float (but this might have more bleeding, but it uses 32 bit while chunking):</p>
+<p><a href="https://colab.research.google.com/drive/1R32s9M50tn_TRUGIkfnjNPYdbUvQOcfh?usp=sharing#scrollTo=lkTLtOvyBuxc" target="_blank" rel="noopener">https://colab.research.google.com/drive/1R32s9M50tn_TRUGIkfnjNPYdbUvQOcfh?usp=sharing#scrollTo=lkTLtOvyBuxc</a></p>
+<p>(for e.g. the best compensation value for 464 MDX-UVR inst. model is 1.0568175092136585</p>
+<p>and it's not constant)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Average track in Colab is being processed in 1:00-1:30 minute using slower Tesla K80 (much faster than even UVR’s HP-4BAND-V2_arch-124m model).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(outdated/for offline use/added to Colab)</p>
+<p>Here's the new MDX-B Karokee model! <a href="https://mega.nz/file/iZgiURwL#jDKiAkGyG1Ru6sn21MkIwF90C-fGD0o-Ws58Mn3O7y8" target="_blank" rel="noopener">https://mega.nz/file/iZgiURwL#jDKiAkGyG1Ru6sn21MkIwF90C-fGD0o-Ws58Mn3O7y8</a></p>
+<p>The archive contains two versions: normal and aggressive. The second removes the lead vocals more. The model was trained using a dataset that I completely created from scratch. There are 610 songs in total. We ask that you please credit us if you decide to use these models in your projects (Anjok, aufr33).</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../archive/older-mixing-mastering/"><small>Previous</small>Older material: Mixing and mastering</a><a class="next" href="../../archive/older-tips/"><small>Next</small>Older material: Tips to enhance separation</a></nav>
+      </div>
+      <aside class="toc" id="toc"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#from-uvr-ultimate-vocal-remover">From: UVR (Ultimate Vocal Remover)</a></li><li class="l2"><a href="#from-roformer-patch-install-and-gpu-support">From: Roformer patch: install and GPU support</a></li><li class="l2"><a href="#from-installing-custom-models">From: Installing custom models</a></li><li class="l2"><a href="#from-error-messages-and-fixes">From: Error messages and fixes</a></li><li class="l3"><a href="#fixed-in-the-beta-patch-3-and-4-for-all-platforms">Fixed in the beta patch #3 and #4 for all platforms</a></li><li class="l2"><a href="#from-gui-faq-and-troubleshooting">From: GUI FAQ and troubleshooting</a></li><li class="l2"><a href="#from-separation-times-and-chunks">From: Separation times and chunks</a></li><li class="l2"><a href="#from-mdx-settings-and-ensemble-algorithms-explained">From: MDX settings and ensemble algorithms explained</a></li><li class="l2"><a href="#from-manual-ensemble">From: Manual ensemble</a></li><li class="l2"><a href="#from-demudder">From: Demudder</a></li><li class="l2"><a href="#from-vr-architecture-settings-and-models">From: VR architecture: settings and models</a></li><li class="l2"><a href="#from-vr-ensembles-and-colab-troubleshooting">From: VR ensembles and Colab troubleshooting</a></li><li class="l2"><a href="#from-mdx-net-models-by-the-uvr-team">From: MDX-Net models by the UVR team</a></li></ul></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

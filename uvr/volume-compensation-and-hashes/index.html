@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MDX v2 volume compensation and model hashes · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="uvr/volume-compensation-and-hashes">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details open><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node active" href="../../uvr/volume-compensation-and-hashes/" aria-current="page">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../uvr/">UVR (Ultimate Vocal Remover)</a> <span class="sep">/</span> <span class="cur">MDX v2 volume compensation and model hashes</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="mdx-v2-volume-compensation-and-model-hashes">MDX v2 volume compensation and model hashes</h1>
+<h2 id="volume-compensation-for-old-mdx-v2-models">Volume compensation for (old) MDX v2 models</h2>
+<p><strong>How to automate calculation of volume compensation value for all older MDX models</strong></p>
+<p><em>(results are not perfect and need to be fine-tuned)</em></p>
+<p>by jarredou</p>
+<p>So, I have maybe a protocol to find accurate volume compensation:</p>
+<ul class="dash">
+<li>Use a short .wav file of just noise (I've used pink noise here) and pass it through the model you wanna evaluate</li>
+<li>Take the resulting audio, the one that will have all the noise in it and compare it to the original noise with this little python script that will give you the difference in dBTP and the quivalent VC ratio (you'll need to</li>
+</ul>
+<p>pip install librosa</p>
+<p>if you don't have it installed already). The results I've found with it are coherent with the ones you've found by ears ! (1.035437 for HQ2 / 1.022099 for KimFT other)</p>
+<p>Here's the script :</p>
+<p>import numpy as np</p>
+<p>import argparse</p>
+<p>import librosa</p>
+<p>def Diff_dBTP(file1,file2):</p>
+<p>y1, sr1 = librosa.load(file1)</p>
+<p>y2, sr2 = librosa.load(file2)</p>
+<p>true_peak1 = np.max(np.abs(y1))</p>
+<p>true_peak2 = np.max(np.abs(y2))</p>
+<p>difference = 20 * np.log10(true_peak1 / true_peak2)</p>
+<p>print(f"Diff_dBTP : The difference in true peak between the two audio files is {difference:.6f} dB.")</p>
+<p>ratio = 10 ** (difference / 20)</p>
+<p>print(f"The volume of sound2 is {ratio:.6f} times that of sound1.\n")</p>
+<p>if __name__ == "__main__":</p>
+<p>parser = argparse.ArgumentParser(description="Find volume difference of two audio files.")</p>
+<p>parser.add_argument("file1", help="Path to original audio file")</p>
+<p>parser.add_argument("file2", help="Path to extracted audio file")</p>
+<p>args = parser.parse_args()</p>
+<p>Diff_dBTP(args.file1, args.file2)</p>
+<p><strong>Volume compensation values for various models (in reality they may differ +/- e.g. by 0.00xxxx, but maybe not much more)</strong></p>
+<p>All values according to the script made by **jarredou**</p>
+<p>*(All default but Spectral Inversion - Off; Denoise Output: On; - the latter shouldn't affect the results if turned off)*:</p>
+<ul class="dash">
+<li>Kim Vocal_1   -   1.012819</li>
+<li>Kim Vocal 2 - 1.009</li>
+<li>voc_ft - 1.021</li>
+<li>Kim ft other - 1.020 (Bas' fine-tuned and SDR-validated)</li>
+<li>UVR-MDX-NET 1    -   1.017194</li>
+<li>UVR-MDX-NET Inst 2    -   1.037748</li>
+<li>UVR-MDX-NET Inst 3    -   1.043115</li>
+<li>UVR-MDX-NET Inst HQ 1    -   1.052259</li>
+<li>UVR-MDX-NET Inst HQ 2    -   1.047476</li>
+<li>UVR-MDX-NET Inst Main    -   1.037812 (actually it turned out to be 1.025)</li>
+<li>UVR-MDX-NET Main    -   1.002124</li>
+<li>UVR-MDX-NET-Inst_full_292    -   1.056003</li>
+<li>UVR-MDX-NET_Inst_82_beta    -   1.088610</li>
+<li>UVR-MDX-NET_Inst_90_beta    -   1.151219 (wtf)</li>
+<li>UVR-MDX-NET_Main_340    -   1.002742</li>
+<li>UVR-MDX-NET_Main_406    -   1.001850</li>
+<li>UVR-MDX-NET_Main_427    -   1.002091</li>
+<li>UVR-MDX-NET_Main_438    -   1.001799</li>
+<li>UVR_MDXNET_9482    -   1.007059</li>
+</ul>
+<h3 id="uvr-mdx-parameters-hashes-decoded-by-bas-curtiz">UVR-MDX parameters &amp; hashes decoded by Bas Curtiz</h3>
+<p><a href="https://github.com/Anjok07/ultimatevocalremovergui/blob/master/models/MDX_Net_Models/model_data/model_data.json" target="_blank" rel="noopener">https://github.com/Anjok07/ultimatevocalremovergui/blob/master/models/MDX_Net_Models/model_data/model_data.json</a> - the link with hashes possess MDX models parameters.</p>
+<p>The above probably still doesn’t possess all the models added in the update, e.g. Foxy model, but there are only 4-5 combinations of settings so far.</p>
+<p>File with newer models parameters:</p>
+<p><a href="https://raw.githubusercontent.com/TRvlvr/application_data/main/mdx_model_data/model_data_new.json" target="_blank" rel="noopener">https://raw.githubusercontent.com/TRvlvr/application_data/main/mdx_model_data/model_data_new.json</a></p>
+<p>All MDX-Net model parameters in UVR consist of these combinations:</p>
+<ul class="dash">
+<li>HQ_4:</li>
+</ul>
+<p>self.n_fft = 6144 dim_f = 2560 dim_t = 8</p>
+<ul class="dash">
+<li>All older HQ fullbands:</li>
+</ul>
+<p>self.n_fft = 6144 dim_f = 3072 dim_t = 8</p>
+<ul class="dash">
+<li>kim vocal 1/2, kim ft other (inst), inst 1-3 (415-464), 427, voc_ft:</li>
+</ul>
+<p>self.n_fft = 7680 dim_f = 3072 dim_t = 8</p>
+<ul class="dash">
+<li>496, Karaoke, 9.X (NET-X)</li>
+</ul>
+<p>self.n_fft = 6144 dim_f = 2048 dim_t = 8 (and 9 kuielab_a_vocals only)</p>
+<ul class="dash">
+<li>Karaoke 2</li>
+</ul>
+<p>self.n_fft = 5120 dim_f = 2048 dim_t = 8</p>
+<ul class="dash">
+<li>De-reverb by FoxJoy</li>
+</ul>
+<p>self.n_fft = 7680 dim_f = 3072 dim_t = 9</p>
+<h3 id="uvr-model-hash-decode">UVR model hash decode</h3>
+<p>“I've made this little script a while back to find those hashes.</p>
+<p>Use with model_hash_finder.py path_to_model_file.”</p>
+<p><a href="https://drive.google.com/file/d/1D4TNKjuObNn6MSiss1PtmXPQoR3XJOwJ/view?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/file/d/1D4TNKjuObNn6MSiss1PtmXPQoR3XJOwJ/view?usp=sharing</a></p>
+<p>It's a checksum hash but based only on the last 10MB of model files.” (jarredou)</p>
+<p>full_band_inst_model_new_epoch_309.onnx fea6de84f625c6413d0ee920dd3ec32f</p>
+<p>full_band_inst_model_new_epoch_337.onnx 4bc04e98b6cf5efeb581a0f382b60499</p>
+<p>kim_ft_other.onnx b6bccda408a436db8500083ef3491e8b</p>
+<p>Kim_Vocal_1.onnx 73492b58195c3b52d34590d5474452f6</p>
+<p>Kim_vocal_2.onnx 970b3f9492014d18fefeedfe4773cb42</p>
+<p>UVR-MDX-NET-Voc_FT.onnx 77d07b2667ddf05b9e3175941b4454a0</p>
+<p>kuielab_a_bass.onnx 6703e39f36f18aa7855ee1047765621d</p>
+<p>kuielab_a_drums.onnx dc41ede5961d50f277eb846db17f5319</p>
+<p>kuielab_a_other.onnx 26d308f91f3423a67dc69a6d12a8793d</p>
+<p>kuielab_a_vocals.onnx 5f6483271e1efb9bfb59e4a3e6d4d098</p>
+<p>kuielab_b_bass.onnx c3b29bdce8c4fa17ec609e16220330ab</p>
+<p>kuielab_b_drums.onnx 4910e7827f335048bdac11fa967772f9</p>
+<p>kuielab_b_other.onnx 65ab5919372a128e4167f5e01a8fda85</p>
+<p>kuielab_b_vocals.onnx 6b31de20e84392859a3d09d43f089515</p>
+<p>Reverb_HQ_By_FoxJoy.onnx cd5b2989ad863f116c855db1dfe24e39</p>
+<p>UVR-MDX-NET-Inst_1.onnx 2cdd429caac38f0194b133884160f2c6</p>
+<p>UVR-MDX-NET-Inst_2.onnx ceed671467c1f64ebdfac8a2490d0d52</p>
+<p>UVR-MDX-NET-Inst_3.onnx e5572e58abf111f80d8241d2e44e7fa4</p>
+<p>UVR-MDX-NET-Inst_full_292.onnx b06327a00d5e5fbc7d96e1781bbdb596</p>
+<p>UVR-MDX-NET-Inst_full_338.onnx 13819d85cad1c9d659343ba09ccf77a8</p>
+<p>UVR-MDX-NET-Inst_full_382.onnx 734b716c193493a49f8f1ad548451c48</p>
+<p>UVR-MDX-NET-Inst_full_386.onnx 2e4fcd9ec905f35d2b8216933b5009ff</p>
+<p>UVR-MDX-NET-Inst_full_403.onnx 94ff780b977d3ca07c7a343dab2e25dd</p>
+<p>UVR-MDX-NET-Inst_HQ_1.onnx 291c2049608edb52648b96e27eb80e95</p>
+<p>UVR-MDX-NET-Inst_HQ_2.onnx cc63408db3d80b4d85b0287d1d7c9632</p>
+<p>UVR-MDX-NET-Inst_HQ_2.onnx 55657dd70583b0fedfba5f67df11d711</p>
+<p>UVR-MDX-NET-Inst_Main.onnx 1c56ec0224f1d559c42fd6fd2a67b154</p>
+<p>UVR-MDX-NET_Inst_187_beta.onnx d2a1376f310e4f7fa37fb9b5774eb701</p>
+<p>UVR-MDX-NET_Inst_82_beta.onnx f2df6d6863d8f435436d8b561594ff49</p>
+<p>UVR-MDX-NET_Inst_90_beta.onnx 488b3e6f8bd3717d9d7c428476be2d75</p>
+<p>UVR-MDX-NET_Main_340.onnx 867595e9de46f6ab699008295df62798</p>
+<p>UVR-MDX-NET_Main_390.onnx 398580b6d5d973af3120df54cee6759d</p>
+<p>UVR-MDX-NET_Main_406.onnx 5d343409ef0df48c7d78cce9f0106781</p>
+<p>UVR-MDX-NET_Main_427.onnx b33d9b3950b6cbf5fe90a32608924700</p>
+<p>UVR-MDX-NET_Main_438.onnx e7324c873b1f615c35c1967f912db92a</p>
+<p>UVR_MDXNET_1_9703.onnx a3cd63058945e777505c01d2507daf37</p>
+<p>UVR_MDXNET_2_9682.onnx d94058f8c7f1fae4164868ae8ae66b20</p>
+<p>UVR_MDXNET_3_9662.onnx d7bff498db9324db933d913388cba6be</p>
+<p>UVR_MDXNET_9482.onnx 0ddfc0eb5792638ad5dc27850236c246</p>
+<p>UVR_MDXNET_KARA.onnx 2f5501189a2f6db6349916fabe8c90de</p>
+<p>UVR_MDXNET_KARA_2.onnx 1d64a6d2c30f709b8c9b4ce1366d96ee</p>
+<p>UVR_MDXNET_Main.onnx 53c4baf4d12c3e6c3831bb8f5b532b93</p>
+<p>VR de-reverb models decode</p>
+<p>UVR-De-Echo-Normal.pth = f200a145434efc7dcf0cd093f517ed52</p>
+<p>UVR-De-Echo-Aggressive.pth = 6857b2972e1754913aad0c9a1678c753</p>
+<p>UVR-DeEcho-DeReverb.pth = 0fb9249ffe4ffc38d7b16243f394c0ff</p>
+<p>So they’re all "4band_v3.json"  config file (from <a href="https://github.com/TRvlvr/application_data/blob/main/vr_model_data/model_data.json" target="_blank" rel="noopener">here</a>)</p>
+<p>More thorough chart by David Duchamp a.k.a. Captain FLAM:</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1XZAyKmgJkKE3fVKrJm9pBGIXIcSQC3GWYYI90b_ul1M/edit#gid=366525450" target="_blank" rel="noopener">https://docs.google.com/spreadsheets/d/1XZAyKmgJkKE3fVKrJm9pBGIXIcSQC3GWYYI90b_ul1M</a></p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../uvr/mdx-net-models/"><small>Previous</small>MDX-Net models by the UVR team</a><a class="next" href="../../tips/"><small>Next</small>Tips to enhance separation</a></nav>
+      </div>
+      <aside class="toc" id="toc"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#volume-compensation-for-old-mdx-v2-models">Volume compensation for (old) MDX v2 models</a></li><li class="l3"><a href="#uvr-mdx-parameters-hashes-decoded-by-bas-curtiz">UVR-MDX parameters &amp; hashes decoded by Bas Curtiz</a></li><li class="l3"><a href="#uvr-model-hash-decode">UVR model hash decode</a></li></ul></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

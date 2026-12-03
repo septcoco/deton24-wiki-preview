@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vocals · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="best-models/vocals">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details open><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node active" href="../../best-models/vocals/" aria-current="page">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../best-models/">Best models</a> <span class="sep">/</span> <span class="cur">Vocals</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="vocals">Vocals</h1>
+<p><em>(voc. </em><a href="../../best-models/vocals-tips-and-ensembles/#ensembles"><em>ensembles</em></a><em>, or click </em><a href="../../best-models/karaoke/"><em>here</em></a><em> for Karaoke, </em><a href="../../best-models/instrumentals/"><em>here</em></a><em> for instrumentals)</em></p>
+<p>MVSEP models without download links can be used only there.</p>
+<p><em>Removing/isolating vocals from AI music can give muddy results and capture other unrelated instruments easily; also, Roformers tend to stress plosives which weren’t in the original vocals at time - cristouk</em></p>
+<p><em>Tips</em>:</p>
+<p>1. “I get less distortion on vocals if I <a href="../../restoration/de-clipping-de-limiting/">delimited</a> first on a loud mix” - 5b</p>
+<p>2. Use the output file to separate with a <a href="../../best-models/phantom-center/">Phantom Center</a> model.</p>
+<p>3. Then use the two output files to separate with a vocal model below one by one, then mix them together. You can get better results - gilliaan/straturkoise<br>4*. Or ensemble every of the two phantom center results with the vocal model or ensemble (e.g. big beta 7 and bs_roformer_mag [Max Spec/FFT]), and mix the results afterwards e.g. in Audacity - neoculture</p>
+<p>5*. <a href="../../best-models/vocals-tips-and-ensembles/#tips-for-separating-vocals">More tricks</a></p>
+<p><em>There’s no one, the best model. It depends on the song. </em><br><em>Below is shortened list of most commonly used/or the best models for the doc’s date to test out with your song (just single models categorized by certain resemblance, with links and metrics; they are not ensembles)</em><br><em>Links below are clickable:</em></p>
+<ul class="dash">
+<li>MVSep BS-Roformer 124 bands (the best <em>SDR</em>),</li>
+</ul>
+<p>MVSep BS-PolarFormer 124 bands (the 2nd best),<br>MVSep BS-Roformer 124 bands by becruily (fine-tune of the first one, but less bleedless),</p>
+<p>MVSep SubRoformer (a bit lower metrics),</p>
+<p>MVSep SubRoformer High Fullness by becruily (more fullness, noisy at times, but good)</p>
+<ul class="dash">
+<li>MVSep BS-Roformer 2025.07 (predominantly<em> bleedless </em>and usually <em>accurate</em>, but <em>muddy),</em></li>
+</ul>
+<p><a href="https://mega.nz/folder/R3BzBSgD#sz2XIOk3y0-LS4hIQOQKYQ" target="_blank" rel="noopener">BS-Roformer SW</a> Vocals-Only (<em>bleedless</em>, a bit similar, fine-tuned above)</p>
+<ul class="dash">
+<li><a href="https://huggingface.co/becruily/mel-band-roformer-deux/tree/main" target="_blank" rel="noopener">Becruily Deux</a> <em>(fullness/balance, </em>but still a bit similar to the PolarFormer),</li>
+</ul>
+<p><a href="https://huggingface.co/anvuew/BS_RoFormer_mag" target="_blank" rel="noopener">Anvuew BS_RoFormer_mag</a> (<em>fullness</em> with more bleedless than Deux, but not than the above; very noisy in quiet parts),</p>
+<p><a href="https://huggingface.co/noblebarkrr/mvsepless_resources/tree/main/bs_roformer" target="_blank" rel="noopener">BS_Roformer_mag_v2</a> (worse SDR, bigger <em>fullness</em>, you might like it more),</p>
+<ul class="dash">
+<li><a href="https://huggingface.co/pcunwa/BS-Roformer-Leap/tree/main/Xe" target="_blank" rel="noopener">unwa BS-Roformer-Leap Xe voc</a> (best metrics for public vocal model, e.g. the non-Xe has more highs and less mids vs Deux)</li>
+<li>BS <a href="https://huggingface.co/pcunwa/BS-Roformer-HyperACE/tree/main/v2_voc" target="_blank" rel="noopener">HyperACE v2 voc</a><em> </em>(<em>bleedless,</em> with more fullness),</li>
+</ul>
+<p><a href="https://huggingface.co/pcunwa/BS-Roformer-Resurrection/tree/main" target="_blank" rel="noopener">Resurrection voc</a> (less <em>bleedless, with even more fullness</em>),</p>
+<ul class="dash">
+<li>Mel <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big/tree/main" target="_blank" rel="noopener">Big Beta 6X</a> (<em>bleedless,</em> with more fullness),</li>
+</ul>
+<p>Mel <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big" target="_blank" rel="noopener">Big Beta 7</a> (more <em>bleedless, vs 12.55 and SW),</em></p>
+<p>BS <a href="https://huggingface.co/pcunwa/BS-Roformer-Revive/tree/main" target="_blank" rel="noopener">Revive3e</a> (more <em>fullness</em>, with less bleedless, struggles with harmonies, noisy)</p>
+<ul class="dash">
+<li>Outperformed metrically, but good at times:</li>
+</ul>
+<p><a href="https://huggingface.co/GaboxR67/MelBandRoformers/tree/main/melbandroformers/vocals" target="_blank" rel="noopener">Gabox voc_fv7</a> (bleedless, much less harmony issues vs 6X),</p>
+<p><a href="https://huggingface.co/GaboxR67/MelBandRoformers/tree/main/melbandroformers/experimental" target="_blank" rel="noopener">vocfv7 beta 2</a> (middle-ground fullness, less crossbleeding, fuller, noisier, but less in quieter passages than Deux),</p>
+<p><a href="https://huggingface.co/GaboxR67/MelBandRoformers/tree/main/melbandroformers/experimental" target="_blank" rel="noopener">vocfv7 beta 3</a> (fuller; possible drum bleed in all betas)<br><a href="https://huggingface.co/GaboxR67/MelBandRoformers/tree/main/melbandroformers/experimental" target="_blank" rel="noopener">vocfv7 beta 1</a> (better bleedless than voc_fv4, better BVs than 5e)</p>
+<ul class="dash">
+<li>Others/older/usually outperformed: BS-Roformer 12.45,</li>
+</ul>
+<p>voc_fv4 (might struggle with BVs vs 6X),</p>
+<p>voc_fv5 (although some might like it more vs 6X at times),<br>Big Beta 5e (can be still good for EDM),</p>
+<p>Mel FT2 Bleedless (even more <em>bleedless than some above</em>),</p>
+<p>voc_fv6, Becruily voc, Revive 2, FT3 Preview.</p>
+<p><strong>Full list of models</strong></p>
+<p>(with descriptions and links [if available])</p>
+<p><em>Bleedless models #1 (MVSEP exclusive; models available for download later below)</em></p>
+<ul class="dash">
+<li>MVSep BS Roformer 124 bands</li>
+</ul>
+<p>Vocals bleedless: 39.18, fullness: 18.11, SDR: 12.33<a href="https://mvsep.com/quality_checker/entry/10197" target="_blank" rel="noopener">'</a></p>
+<p><a href="https://discord.com/channels/708579735583588363/911050124661227542/1528498313098170448" target="_blank" rel="noopener">Metrics</a> with 3 fullness levels | <a href="https://mvsep.com/home?sep_type=40" target="_blank" rel="noopener">Model option link</a></p>
+<p>“Because it is several times slower than the original BS Roformer (which is one of the most used models on the site), we have temporarily placed it behind a paywall to ensure our servers can handle the load. We plan to make it freely available later once we add more servers. The model can provide several levels of fullness for vocals and instrumentals out of the box (you need to choose it in the form).” - ZFTurbo</p>
+<p>“+0.4 SDR is not a small jump, I mostly check the spectrograms and frequencies appear quite more defined.</p>
+<p>So more accurate in preserving the correct instruments overall, sound wise mostly similar to everything else non-fullness (...)</p>
+<p>There might be something wrong with the fullness inst output, it appears to be muddier than [the] baseline.” - becruily</p>
+<p>“So looking at this, Roformer level 1 fullness has about the same bleedless as PolarFormer (non fullness), but more fullness</p>
+<p>and the PolarFormer fullness model is basically irrelevant now because of the extremely low bleedless score is compared to the fullness tradeoff (...) Metrics wise it looks like there is no good reason to use level 1 for instrumentals we gain 2 points of fullness and lose like 8 bleedless - dynamic64</p>
+<p>Q: Can the 124 BS-Roformer model make insts that have the fullness of deux/hyperace? I'm trying to avoid most of the muddiness. I don't have premium atm or I would just test myself lol</p>
+<p>A: “No, not even close metrics wise tbh” - dynamic64</p>
+<ul class="dash">
+<li>MVSep BS PolarFormer model (124 bands)</li>
+</ul>
+<p>Vocals bleedless: 39.26, fullness: 17.18, SDR: 12.02</p>
+<p><a href="https://mvsep.com/en/home?sep_type=123" target="_blank" rel="noopener">Model option link</a> | <a href="https://mvsep.com/quality_checker/entry/10147" target="_blank" rel="noopener">Metrics</a> / <a href="https://mvsep.com/quality_checker/entry/10148" target="_blank" rel="noopener">fullness level 1</a> | <a href="https://mvsep.com/algorithms/128?lang=en" target="_blank" rel="noopener">Description</a><br>“Can be lacking some fullness, it's tuned for low noise.” - rainboomdash</p>
+<p>“Very good for lead vocals. Unfortunately, it doesn’t sound good on backing vocals or choir vocals” - myself044. Sometimes deux, sometimes this picks up BVs better - pezz23</p>
+<p>“On the contrary for me it works best to remove all vocals” - duhh_its.chris</p>
+<p>So it might be song-dependent.<br>“there's not a huge dramatic difference between it and [deux] (...) There is definitely a difference, but you probably wouldn't notice it based on only one listen if you were directly comparing them (...) results sound realistic” - pezz23</p>
+<p>“It currently achieves the highest SDR on the Multisong dataset. It also introduces a new feature: generating two additional stems with higher fullness.” - ZFTurbo</p>
+<p>“This model can extract Daft Punk vocoder cleanly” - RME</p>
+<p>“the inst will always remain muddy no matter which fullness level it will be set to, since it's not the target instrument.</p>
+<p>It sounds like phase remix demudder output, also what makes me think it’s a vocal model, is just how the inst sounds” - dca100fb8 (might be the case since the public PolarFormer is vocal target, indeed - squiddagod).</p>
+<ul class="dash">
+<li>MVSep BS-Roformer 2025.07 (only on MVSep)</li>
+</ul>
+<p>Vocals bleedless: 38.25, fullness: 17.23, SDR: 11.89<br>The biggest bleedless metric for a single model so far. Compared to previous models, picks up backing vocals and vocal chops greatly where 6X struggles, and fixes crossbleeding and reverbs where in some songs previous models struggled before.<br>Sometimes you might still get better results with Beta 6X or voc_fv4 (depending on a song).</p>
+<p>“07.2025 is by FAR the most accurate model i've tried, for instrumentals and vocals, but the mudiness kills me”</p>
+<p>“Very similar to SCNet, very high fullness without the crazy noise” - dynamic64,</p>
+<p>“handles speech very well. Most models get confused by stuff like birds chirping (they put it in the vocal stem), but this model keeps them out of the vocal stem way more than most. I love it!”</p>
+<p>Works the best for orchestral choirs out of the long <a href="https://discord.com/channels/708579735583588363/1421129357677559970/1421447212881154068" target="_blank" rel="noopener">list</a> of other models - .elgiano.</p>
+<p>It can be better for metal both for vocal and instrumentals than the mesk’s models, a lot of the time (and sometimes the best).</p>
+<p>The “only one i've found rivals that one in recognizing hard vocals is SW” - cyclorana</p>
+<p>It’s the SW fine-tune: “it has the same params as SW, outputs are similar to [the] SW vocal-wise, but better obviously” - mesk</p>
+<p>The first iteration of the model (2025.06: 37.83/17.30/11.82) received two small updates and was replaced by 2025.07.</p>
+<p>It’s also good as a source model for phase fixer/swapper.</p>
+<p><em>Bleedless models #2</em></p>
+<ul class="dash">
+<li>MVSep Mel-Roformer Bas Curtiz edition (/w Marekkon5) (trained on also ZFTurbo dataset) (2024.10 model is its fine-tune)</li>
+</ul>
+<p>Vocals bleedless: 39.20, fullness: 16.24, SDR 11.18 (currently all the metrics worse than MVSep BS PolarFormer above).</p>
+<ul class="dash">
+<li>unwa <a href="https://huggingface.co/pcunwa/BS-Roformer-Leap/tree/main/Xe" target="_blank" rel="noopener">BS-Roformer-Leap Xe voc</a> | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>Vocal bleedless: 37.39, fullness: 18.27, SDR: 11.76</p>
+<p>“Doesn't sound full enough to me, and it is not catching some BVs (...) It sounds good tho” - dca100fb8<br>“It sounds good so far.” - rage313_<br>“Pretty great” - pixelrino</p>
+<p>It's 90-band compared to non-Xe 62 band (more bands “in the mid- to high-frequency ranges” - unwa).</p>
+<ul class="dash">
+<li>unwa <a href="https://huggingface.co/pcunwa/BS-Roformer-Leap/tree/main" target="_blank" rel="noopener">BS-Roformer-Leap</a> voc<br>Vocals bleedless: 38.90, fullness: 17.07, SDR: 11.72<br>MK <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a> fork #2 | <a href="https://mvsep.com/quality_checker/entry/10146" target="_blank" rel="noopener">metrics</a> (the highest vocal SDR for public model, lower than MVSep PolarFormer 62 bands)<br>“feels a bit fuller than [beta] <a href="https://drive.google.com/file/d/1AR6gyqC010bLtcDC-vkoB2cGyk0bm9Mg/view?usp=sharing" target="_blank" rel="noopener">resurrection v2</a>, and it does a really good job picking up background vocals” - neoculture</li>
+</ul>
+<p>“it sounds like there's a ton of fullness in high freq but more filtering in mid freqs. Imo the signature is kinda the inverse of deux.” - Musicalman [sonically, not like you were to invert something on your own]</p>
+<p>"I found the vocals to be a bit muddy, but the instrumental is alright!" - gilliaan</p>
+<p>"I think it['s] better on Vocal than Instrumental"</p>
+<ul class="dash">
+<li>MVSep Mel-Roformer 2024.10 (Bas Curtiz edition model fine-tuned by ZFTurbo)<br>Vocals bleedless: 37.80, fullness: 17.07, SDR 11.28<br>Small amounts of bleeding from instrumentals (inst. bleedless 39.20), might struggle with flute occasionally, good enough for <a href="https://rentry.co/RVC-dataset-RX11" target="_blank" rel="noopener">creating RVC datasets</a>.</li>
+<li>MVSep BS-Roformer 2024.08 (viperx model fine-tuned v2 by ZFTurbo)<br>Vocals <em>bleedless</em>: 37.61, fullness: 15.89, SDR: 11.32<br>Good for inverts, Dolby, lots of harmonies, BGVs. Good or even the best vocal fullness for some genres ~Isling, decent all-rounder, but might be muddier than Mel models here, although it gives less vocal residues than all the Mel Kim fine-tune models here, can be also used for RVC). “I've found it very useful for extremely quiet vocals that Mel couldn't extract” - Dry Paint Dealer. It’s a second MVSEP’s fine-tune of viperx model.<br>Iirc, it’s used as a preprocessor model for "Extract from vocals part" feature on MVSEP.</li>
+</ul>
+<p>#3</p>
+<ul class="dash">
+<li>MVSep Becruily/ZFTurbo BS-Roformer high instrum fullness 124 bands</li>
+</ul>
+<p>Vocals bleedless: 36.30, fullness: 21.38, SDR: 12.25</p>
+<p>It’s a paywalled model due to increased separation time from the model architecture. Iirc 1 credit per minute.</p>
+<p>“It’s a fine-tune of ZFTurbo's model [BS-Roformer 124 bands], so unfortunately private”</p>
+<p>“It’s dual model so vocals are also fullness, but whether they’re better or not than the original level 1-3 I don’t know” - becruily</p>
+<p>for vocals it has much better bleedless metric than Deux, but less fullness.</p>
+<p>Perfect mix of fullness and bleedless - dynamic64</p>
+<p>Q: How does it compare to deux and HyperACE, any insight?</p>
+<p>A: “I like it more”, “I feel like it functionally replaces the BS Rofo 124 fullness model” - -||-<br>“In my opinion brecruily high inst fullness vocal result seems to give the same result of BS Roformer fullness level 1” - mrmason347</p>
+<ul class="dash">
+<li>MVSep SubRoformer (non-becruily variant)</li>
+</ul>
+<p>voc. bleedless: 35.98, fullness: 19.46, SDR: 12.23<a href="https://mvsep.com/quality_checker/entry/11329" target="_blank" rel="noopener">’</a></p>
+<p>"Sounds good, though (...) Leap Xe is definitely fuller, but for how bleedless sub is, it's performing really well" - rainboomdash</p>
+<p>Even though only metrically Leap Me has higher fullness.</p>
+<p>“slightly more noise but more fullness</p>
+<p>it's a trade-off but it was more balanced on the specific song I tested (...) I know it can vary quite heavily song to song and one model will just be really full for some reason” - -||-</p>
+<p>“The overall sound quality from Sub is very good, especially high fullness comes out very clean.</p>
+<p>It does have some issues with knowing when and when not to choose whether synths and or backing vocals are meant to be either Vocals or Instrumental/Other.</p>
+<p>Vocoders sometimes seem to switch between vocals&lt;-&gt;other throughout various songs.” - Tobias</p>
+<p><em>Community bleedless models</em></p>
+<ul class="dash">
+<li>Mel-Roformer unwa’s inst-voc <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-InstVoc-Duality" target="_blank" rel="noopener">model</a> called “duality” v2 | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a> | <a href="https://mvsep.com/" target="_blank" rel="noopener">MVSEP</a></li>
+</ul>
+<p>voc. bleedless: 35.74, fullness: 16.93, vocals SDR: 10.93</p>
+<p>Older outperformed model, but pretty good with catching all those “Ah-ah-ah-ah-ah-ah-ah-ahs” in vocals, where some even newer models like BS-Roformer 2025.07 on MVSEP or Big Beta 7 failed.<br>v2 has slightly a bit better SDR and fewer residues vs v1 linked above too.<br>(focused on both instrumental and vocal stem during training, but you can now test newer V1e+ single stem for this purpose too).</p>
+<p>Vocals sound similar to beta 4 model, but with more noise,<br>instrumentals are deprived of the noise present in inst v1 and later inst models, but as a downside, they’re more muddy for instrumentals.</p>
+<p>Because duality is a two stems target model.<br>"<a href="https://mvsep.com/quality_checker/entry/7321" target="_blank" rel="noopener">other</a>" is output from model</p>
+<p>"<a href="https://mvsep.com/quality_checker/entry/7322" target="_blank" rel="noopener">Instrumental</a>" is inverted vocals against input audio.</p>
+<p>The latter has lower SDR and more holes in the spectrum.</p>
+<p>So, using MSST-GUI, leave the checkbox “extract instrumental” disabled for duality models.<br>You can use it in the Bas Curtiz’ <a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/blob/main/docs/gui.md" target="_blank" rel="noopener">GUI</a> for ZFTurbo script (already added) or with the OG ZF’s repo, or in the Colab.</p>
+<ul class="dash">
+<li>BS-Roformer SW 6 stem <a href="https://mega.nz/folder/R3BzBSgD#sz2XIOk3y0-LS4hIQOQKYQ" target="_blank" rel="noopener">/</a> vocals-only variant <a href="https://github.com/undef13/splifft/releases" target="_blank" rel="noopener">(</a>MVSEP | Colab | nextgen.uvronline<a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">)</a></li>
+</ul>
+<p>Vocals bleedless: 36.06, fullness: 16.95, SDR 11.36</p>
+<p>Good for e.g. some deep voices. Might resemble MVSEP BS-Roformer 2025.07, as the SW was used as a base for it.</p>
+<p><em>Middle bleedless</em></p>
+<ul class="dash">
+<li>MVSep BS-Polarformer (PoPE) 62 bands vocal model</li>
+</ul>
+<p>Bleedless 35.90, fullness 17.68, SDR 11.75.</p>
+<p>Looks like further trained from the below.</p>
+<ul class="dash">
+<li>BS-Polarformer (PoPE) vocal by ZFTurbo <a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/tag/v1.0.20" target="_blank" rel="noopener">model</a> vocals | <a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_zero_gpu_long_quota" target="_blank" rel="noopener">HF</a> inference / <a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_zero_gpu" target="_blank" rel="noopener">#2</a><br>voc. bleedless: 36.04, fullness: 16.04, SDR: 11.00<a href="https://mvsep.com/quality_checker/entry/10434" target="_blank" rel="noopener">’</a></li>
+</ul>
+<p>Trained on a new arch enhancement - you need updated MSST to run it.</p>
+<p>Decent results, just needs some polish, maybe fine-tuning. Only a bit worse metrics than the Mel Kim (so very rather promising as for an undertrained model).</p>
+<p><em>More bleedless</em></p>
+<ul class="dash">
+<li>unwa Big Beta 7 Mel-Roformer vocal <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big" target="_blank" rel="noopener">model</a> | <a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY?usp=drive_link" target="_blank" rel="noopener">MK Colab</a></li>
+</ul>
+<p>Bleedless 38.77, fullness 16.20, SDR 11.20<a href="https://mvsep.com/quality_checker/entry/9633" target="_blank" rel="noopener">.</a></p>
+<p>“SDR is lower than the BS model, but personally I prefer this one. (...) Although not reflected in the metrics, noise has been reduced in sections without vocals.” - unwa</p>
+<p>More bleedless model than 6X, although people tend to prefer the latter.</p>
+<p>It's free of distortion anvuew 12.55 model has.</p>
+<ul class="dash">
+<li>Unwa Kim Mel-Band Roformer Bleedless FT2 | <a href="https://huggingface.co/pcunwa/Kim-Mel-Band-Roformer-FT/tree/main" target="_blank" rel="noopener">download</a> | <a href="https://colab.research.google.com/drive/1CH2JWd6YculmKSug9zpzuxvM6mSYysdB?usp=sharing" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a> | <a href="https://www.kaggle.com/code/zzryndm/music-source-separation-training-inference-webui" target="_blank" rel="noopener">Kaggle</a> | <a href="../../uvr/roformer-patch/">UVR instruction</a></li>
+</ul>
+<p>Vocals bleedless 39.30, fullness 15.77, SDR 11.05<br>(voc. fullness is worse than the Mel Kim - 16.26, bleedless better)<br>inst. bleedless is still lower than base Mel-Kim model: 46.30 vs 46.56)</p>
+<p>“I usually use big beta 6x, big beta 5e if that fails, and FT2 bleedless if I want very low noise or instruments are quiet (it gets muddy quick)” - Rainboom Dash</p>
+<ul class="dash">
+<li>Unwa’s BS-Roformer <a href="https://huggingface.co/pcunwa/BS-Roformer-Resurrection/resolve/main/BS-Roformer-Resurrection.ckpt" target="_blank" rel="noopener">Resurrection</a> voc (voc. variant) | <a href="https://huggingface.co/pcunwa/BS-Roformer-Resurrection/resolve/main/BS-Roformer-Resurrection-Config.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>Vocals bleedless: 39.99, fullness: 15.14, SDR: 11.34</p>
+<p>Shares some similarities with the SW model, including small size (might be a retrain). The default chunk_size is pretty big, so if you run out of memory, decrease it to e.g. 523776.</p>
+<p>Make a back of your UVR folder before installing it. We had a report that this model might break your UVR installation probably permanently for some reason.</p>
+<ul class="dash">
+<li>Unwa’s <a href="https://huggingface.co/pcunwa/BS-Roformer-Revive/resolve/main/bs_roformer_revive2.ckpt" target="_blank" rel="noopener">Revive 2</a> BS-Roformer fine-tune of viperx 1297 model | <a href="https://huggingface.co/pcunwa/BS-Roformer-Revive/resolve/main/config.yaml" target="_blank" rel="noopener">config</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>Vocals <strong>bleedless</strong>: 40.07, fullness: 15.13, SDR: 10.97</p>
+<p>“has a bleedless score that surpasses the FT2 Bleedless”</p>
+<p>“can keep the string well”</p>
+<p>It’s depth 12 and dim 512, so the inference is much slower than some newer Mel-Roformers.</p>
+<p><em>Worse bleedless than above, higher fullness</em></p>
+<ul class="dash">
+<li>MVSep BS PolarFormer 124 bands fullness level 1 variant (given automatically)</li>
+</ul>
+<p>voc. bleedless 32.37, fullness 20.95, SDR 11.96</p>
+<ul class="dash">
+<li>Anvuew BS-Roformer 12.55 FT1 <a href="https://huggingface.co/anvuew/BS-RoFormer/blob/main/bs_roformer_ft1_anvuew_sdr_12.55.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/anvuew/BS-RoFormer/blob/main/config.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://nextgen.uvronline.app/" target="_blank" rel="noopener">nextgen.uvronline</a> | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>voc. bleedless 35.17, fullness 19.88, SDR 11.54<a href="https://mvsep.com/quality_checker/entry/9942" target="_blank" rel="noopener">.</a></p>
+<p>The metrics are better than the Unwa BS-Roformer HyperAce v2 and Gabox voc_fv7 Mel-Roformer. “It has [the second] highest SDR for vocals after Leap Xe Voc, and it's a very good model”, “unstable about noise presence in silent sections. Sometimes there is nothing. And other times it's very noisy” - dca</p>
+<p>“I compared the model with big beta 7. Both have pretty similar outputs. But for some reason, 12.55 has a bit of distortion, while big beta 7 sounds fine [and the 12.45].</p>
+<p>For the lead vocals, they’re quite similar, but for the backing vocals, 12.55 sounds slightly buried (you probably wouldn’t notice unless you listen really closely)” - neoculture</p>
+<ul class="dash">
+<li>Anvuew BS-Roformer 12.45 vocal model | <a href="https://huggingface.co/anvuew/BS-RoFormer" target="_blank" rel="noopener">download</a></li>
+</ul>
+<p>For UVR RTX 5000 patch and torch._dynamo error, edit “use_torch_checkpoint: True” to False (or delete the line).</p>
+<p>Can be muddy. Not so balanced like Beta6X or vocfv7beta1, but “it properly doesn't capture the instrument <a href="https://drive.google.com/file/d/1KdZEEMTezU4iQhv9-_zLpwPL9A84G8_m/view?usp=sharing" target="_blank" rel="noopener">here</a>. Even FT2 bleedless gets tricked by this part, but this does just fine.” - rainboomdash</p>
+<ul class="dash">
+<li>Unwa BS-Roformer HyperACE v2 vocal <a href="https://huggingface.co/pcunwa/BS-Roformer-HyperACE/tree/main/v2_voc" target="_blank" rel="noopener">model</a> | separate <a href="https://colab.research.google.com/drive/1bd8qmLaE6WSix7M-TNs9Oj948SpHqjJc?usp=sharing" target="_blank" rel="noopener">Colab</a> #2 | MVSEP</li>
+</ul>
+<p>voc. bleedless 34.08, fullness 19.10, SDR 11.40<br>JFYI - there was no v1 of the voc variant.</p>
+<p>“Compared to the Resurrection vocal model, this new model achieves higher scores across the board except for the bleedless score.”</p>
+<p>“I feel like most songs hyperace gets a good bleedless result but ill probably stick with voc_fv7 beta3 or revive e3” - 5b</p>
+<p>“it seems to be like... trying really hard to pull certain stuff out that is causing noise, I think</p>
+<p>it doesn't sound that bleedless to me, due to that reason (..) there's some noise during some quieter parts but I'll def be adding this to the list of models I use. I was testing against fv7beta2, during louder parts there seemed to be less noise, but during quieter parts there seemed to be more noise (...)</p>
+<p>I'll prob use fv7beta2 for the most part still, but I'll try adding a hyperace vocal model to the mix of models I use. lol, soon I'll be using 10 models throughout one song” - Rainboomdash</p>
+<p>Note: It also uses its own inference script (bs_roformer.py) and is different from the previous one, and it’s also incompatible with UVR. “You can use this model by replacing the MSST repository's models/bs_roformer.py with the repository's bs_roformer.py.”</p>
+<p>To not affect functionality of other BS-Roformer models by that file, so older BS-Roformers will still work, you can add it as new model_type by editing utils/settings.py and models/bs_roformer/init.py <a href="https://imgur.com/a/dkGXo2r" target="_blank" rel="noopener">here</a> (thx anvuew).</p>
+<p>For error while installing the py file for HyperACE model in Sucial’s WebUI:</p>
+<p>from models.bs_roformer.attend import Attend</p>
+<p>ModuleNotFoundError: No module named 'models'"</p>
+<p>The fix: “SUC-DriverOld/MSST-WebUI use the name "modules" and ZFTurbo/Music-Source-Separation-Training use the name "models". And Unwa's  bs_roformer.py that you replace with, also use "models" - fjordfish<br>In order to make it work in Sucial MSST Web UI you have to edit line (...) in the bsroformer.py file that is included with (...) model and change the word "models" to "modules". - rage313_</p>
+<ul class="dash">
+<li>Gabox <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/voc_fv7.ckpt" target="_blank" rel="noopener">voc_fv7</a> Mel-Roformer | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/v7.yaml" target="_blank" rel="noopener">yaml</a> | makidanyee’s <a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY?usp=drive_link" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>voc. bleedless: 33.85, fullness: 17.99, SDR: 11.16<a href="https://mvsep.com/quality_checker/entry/9588" target="_blank" rel="noopener">’</a></p>
+<p>For UVR RTX 5000 patch and torch._dynamo error, edit “use_torch_checkpoint: True” to False (or delete the line)..</p>
+<p>Sometimes results sound not as noisy as BigBeta5e (but it depends on a asong) and voc HyperACE (which might sound less muddy, but noisier), but it catches harmonies much better than BigBeta6X:</p>
+<p>voc_fv7 is "a little noisy, quiet, but at least it's capturing [the harmonies] (...) As with all models, it varies drastically song to song on how full it is compared to other models</p>
+<p>fv7 was also cutting the reverb really aggressively on one song compared to big beta 6x" - rainboomdash</p>
+<ul class="dash">
+<li>Unwa Mel-Roformer Big Beta 6X <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big/resolve/main/big_beta6x.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big/resolve/main/big_beta6x.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://github.com/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | AI Hub <a href="https://colab.research.google.com/github/Eddycrack864/UVR5-UI/blob/main/UVR_UI.ipynb" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> | uvronline for premium (not on MVSep)<br>voc. bleedless: 35.16, <em>fullness</em>: 17.77, SDR: 11.12</li>
+</ul>
+<p>“it is probably the highest SDR or log wmse score in my model to date.”</p>
+<p>“There's some noise audible; it doesn't sound as clean when you compare to a more bleedless model (...) but it's certainly not fullness... (...) I think calling it bleedless wouldn't be crazy... makes more sense than "middle of the road" - rainboomdash<br>“Significantly better” than 5e for some people, although slower. Some leaks into vocal might occur, plus “The biggest problem with the model is the remaining background noise. If it were cleaner, it would already be an almost perfect result.” - musictrack</p>
+<p>“6X has a lot less noise on vocals, but it's pretty muddy. I would prefer something in between [5e and 6X]. I tried to apply the phase [fixer/swapper] to the vocals and the noise was reduced, but only slightly.” - Aufr33</p>
+<p>Some people might prefer fv5 instead [at least on some songs] ~5b</p>
+<p>“6x is picking up BV just fine, where voc fv4 is failing” - Rainboom Dash</p>
+<p>Training details:</p>
+<p>“dim 512, depth 12. It is the largest Mel-Band Roformer model I have ever uploaded.” - “the same as [the] Bas Curtiz Edition” model. It has a bigger SDR vs smaller depth 6 Big Beta 6 model. “I've added dozens of samples and songs that use a lot of them to the dataset”</p>
+<p><em>Fullness models</em></p>
+<ul class="dash">
+<li>MVSEP SubRoformer High Fullness by becruily</li>
+</ul>
+<p>voc. bleedless: 31.20, fullness: 25.03, SDR: 12.13<a href="https://mvsep.com/quality_checker/entry/11332" target="_blank" rel="noopener">’</a></p>
+<p>"Insane. The vocals do get quite noisy in some spots but I'm sure I can fix that.</p>
+<p>It "Works well" in "an anime scene with lots of sfx through it" - real_dyeu_kami</p>
+<ul class="dash">
+<li>becruily dual Mel-Roformer model “<a href="https://huggingface.co/becruily/mel-band-roformer-deux/tree/main" target="_blank" rel="noopener">deux</a>” (its vocal stem):<br>voc. bleedless: 28.30, fullness: 23.25, SDR: 11.37<a href="https://mvsep.com/quality_checker/entry/9482" target="_blank" rel="noopener">’</a></li>
+</ul>
+<p>Compatible with UVR Roformer <a href="../../uvr/roformer-patch/">patch</a> (including the RTX 5000 one) | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | uvronline | MVSEP<br>“Unfortunately [both stems] won't null to the mixture perfectly, this applies to any multi stem model” - becruily<br>“vocal model picks up some things super well, like certain backing vocals or there was yelling in the background that it picked up that fv7beta didn't (...) generally slightly less full than fv7beta3 from the songs I tested, but has less instrumental bleed and slightly less noise.”, “generally does pretty well with harmonies”</p>
+<p>“it’s good, but lot of noise during quieter parts that other vocal models don't have” - rainboomdash</p>
+<p>“deux vocal stem has more backing vocals than Gabox fv7 beta 1-3 and other models I've ever tried, but it may be rather noisy on silent parts or fadeouts” - makidanyee</p>
+<p>Gabox fv7 beta 2 is less noisy at quieter passages - rainboomdash</p>
+<p>Also mag V2 - dca</p>
+<p>“I find deux does the best at keeping reverb trails intact” - Pipedream, it's “super great” at it - rainboomdash<br>“sounds great! I don't hear the dips in the vocals from some songs that are overly compressed” - Rage313</p>
+<p>It doesn't work with speech and dialogues from movies - dca100fb8</p>
+<p>“it leaves spectrums looking strange and wavey in my experience, like every time” - cyclorana, dynamic64</p>
+<p>“I exported it using FP16 just for the smaller size [only 432 MB], the quality is the same.” - becruily</p>
+<ul class="dash">
+<li><a href="https://colab.research.google.com/drive/1lYL2FjVF6rgDrHy4TEWQW1gf3DfhZ4CS" target="_blank" rel="noopener">Colab auto-cleaning</a> Deux result acapella by billieoconnell using the <a href="https://huggingface.co/becruily/invert-clean/tree/main" target="_blank" rel="noopener">invert-clean</a> model by becruily</li>
+<li>anvuew <a href="https://huggingface.co/anvuew/BS_RoFormer_mag" target="_blank" rel="noopener">BS_RoFormer_mag</a> a.k.a. v1 | <a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY?usp=drive_link" target="_blank" rel="noopener">MK Colab</a> | uvronline</li>
+</ul>
+<p>voc. bleedless: 32.17, fullness 22.15, SDR 11.09<a href="https://mvsep.com/quality_checker/entry/9684" target="_blank" rel="noopener">'</a></p>
+<p>“specialized for magnitude spectrum accuracy” - anvuew, “isn't made to be used as a standard vocal model. It's only where magnitude is the most important (like RVC [SVC, TTS]). [The] mag is also perceptually pretty noisy”, “very noisy at quiet parts” - rainboomdash<br>“pure magnitude spectrum loss, so its phase is less accurate.”</p>
+<p>“managed to pull out harmonies I knew were missing from my test track as well as not extracting some vocal sampled perc that had been in other models previously” - cristouk</p>
+<p>“I found it to be less noisy than deux (for vocals obviously) and almost same fullness”, “like deux but without the noisy problem” - dca</p>
+<ul class="dash">
+<li>anvuew BS_Roformer_mag_v2 | <a href="https://drive.google.com/file/d/1PMCXaUGzdvjdWhMajzQ94dP2jrocpXYl/view?usp=drive_link" target="_blank" rel="noopener">DL</a> | <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/bs_roformer/bs_mag_3179_anvuew_config.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a> (you'll find it below deux and 1297 models) | <a href="https://nextgen.uvronline.app/#model=bs_roformer_mag_v2_anvuew" target="_blank" rel="noopener">nextgen.uvronline.app</a> | <a href="https://mvsep.com/quality_checker/entry/9841" target="_blank" rel="noopener">Metrics</a></li>
+</ul>
+<p>Vocals bleedless: 27.50, <strong><em>fullness</em></strong>: 26.22, SDR: 10.74</p>
+<p>Higher fullness than voc_fv6 and Becruily deux.</p>
+<p>“Too noisy and SDR drops a lot, so I just shared it on GDrive instead of HF” - anvuew</p>
+<p>The older mag had 22.15 fullness, and it's the only metric which increased in the V2.</p>
+<ul class="dash">
+<li>Unwa <a href="https://huggingface.co/pcunwa/BS-Roformer-Revive/blob/main/bs_roformer_revive3e.ckpt" target="_blank" rel="noopener">bs_roformer_revive3e</a> | <a href="https://huggingface.co/pcunwa/BS-Roformer-Revive/resolve/main/config.yaml" target="_blank" rel="noopener">config</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | <a href="https://nextgen.uvronline.app" target="_blank" rel="noopener">nextgen.uvronline.app</a></li>
+</ul>
+<p>voc. bleedless: 30.51, fullness: 21.43, SDR: 10.98<a href="https://mvsep.com/quality_checker/entry/8337" target="_blank" rel="noopener">‘</a></p>
+<p>“A vocal model specialized in fullness.</p>
+<p>(...) the opposite of version 2 — it pushes fullness to the extreme.</p>
+<p>Also, the training dataset was provided by Aufr33. Many thanks for that.” - Unwa</p>
+<p>“seems to sound better than beta5e, it sounds fuller, but this also means it sounds noisier” - gilliaan. For some people, it’s even the best, but “has issues with harmonies</p>
+<p>and noisy” - rainboomdash</p>
+<p><em>Even more fullness, less bleedless</em></p>
+<ul class="dash">
+<li>Gabox experimental Mel-Roformer voc_fv6 <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/voc_fv6.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/vocals/voc_gabox.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>voc. bleedless: 26.61, <strong>fullness</strong>: 24.93, SDR: 10.64<br>“Definitely not bleedless” - rainboomdash, “Sounds like b5e with vocal enhancer. Needs more training, some instruments are confused as vocals” - Gabox. “fv6 = fv4 but with better background vocal capture” - neoculture</p>
+<p>“very indecisive about whether to put vocal chops in the vocal stem or instrumental stem.</p>
+<p>sometimes it plays in vocals and fades out into instrumental stem and sometimes it just splits it in half kinda and plays in both at the same time lol” - Isling</p>
+<p>“I think [it] is the fullest vocal model I've heard, aside from maybe the SCNet high fullness ones lol. Oh and revive 3e and b5e are full too but yeah.” - Musicalman</p>
+<ul class="dash">
+<li>SCNet XL very high fullness on MVSEP</li>
+</ul>
+<p>voc. bleedless: 25.30, fullness: 23.50, SDR: 10.40</p>
+<ul class="dash">
+<li>SCNet XL IHF (high instrum fullness by bercuily)</li>
+</ul>
+<p>voc. bleedless: 25.48, fullness: 22.70, SDR: 10.87</p>
+<p>(it was made mainly for instrumentals, but “It can also be an insane vocal model too”</p>
+<hr>
+<ul class="dash">
+<li>MVSEP SCNet XL IHF</li>
+</ul>
+<p>voc. bleedless 28.31, fullness 17.98, SDR: 11.11</p>
+<p>“It has a better SDR than previous versions. Very close to Roformers now.” also, vocal bleedless is the best among all SCNet variants on MVSEP. Metrics. IHF - “Improved high frequencies”.</p>
+<p>“Certainly sounds better than classic SCNet XL (...) less crossbleeding of vocals in instrumental (...), and handles complex vocals better” - dca</p>
+<p><em>Middle of the road #1 (lower fullness)</em></p>
+<p>“Beta 1 and 3 are higher fullness, beta 2 is more middle-ground (still a fullness model)</p>
+<p>I think 3 might be more consistent with not having some songs be overly noisy” - rainboomdash</p>
+<p>“The fv7 betas sound great but always too much drum bleed in vocal stem for me” - cyclorana</p>
+<p>“I like how the vocfv7beta models sound but unfortunately they have great issues with keeping reverb tails and instruments bleeding in vocals.</p>
+<p>But they [sound] full without most noise.</p>
+<p>Particularly beta1 and beta3” - dca</p>
+<ul class="dash">
+<li>Gabox vocfv7 beta 2 Mel-Roformer <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/experimental/vocfv7beta2.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/voc_gabox.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>voc. bleedless: 31.55, fullness: 20.44, SDR: 10.87</p>
+<p>“fullness went down a little bit” vs beta 1 (...) Definitely an improvement over fv4 (...) still quite a bit fuller than big beta 6x, but has less noise than even fv4 (...) at least when the instruments are loud, fv7beta2 is usually quite a bit less noisy than fv4, while still maintaining a decent amount of fullness... it is a bit less, but not too much (...) both are pretty noisy with fv4 (...) sometimes the noise can be pretty significant with fv7beta1, and fv7beta2 may have the fullness you desire. (...) “I'm really liking the balance of fullness and noise for most songs. fv4 and fv6/fv7beta1 are usually pretty noisy... this is less noisy, but still has a good amount of fullness.” still gonna have an issue with backing vocals compared to fv7beta1 sometimes… (...) “Fv7beta2 has still been significantly better with BV than fv4, despite quite a bit less noise” but “significant issues on one song, while fv6/fv7beta1 didn't”. Less noisy at quieter passages than Deux - rainboomdash</p>
+<ul class="dash">
+<li>Gabox <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/experimental/vocfv7beta3.ckpt" target="_blank" rel="noopener">vocfv7 beta3</a> Mel-Roformer | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/voc_gabox.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | <a href="https://nextgen.uvronline.app/" target="_blank" rel="noopener">nextgen.uvronline.app</a></li>
+</ul>
+<p>voc. bleedless 30.83, fullness 21.82, SDR 10.80</p>
+<p>“beta 1 and 2... eh, pretty close to same instrumental bleed,</p>
+<p>but beta 3 [is] definitely a step up from the two songs I compared (...)</p>
+<p>most songs so far, fv7beta3 is fuller than fv7beta1,</p>
+<p>def less robotic sounding at times (when a voice gets quiet/hard to capture, and it just fails).</p>
+<p>Just had another song where fv7beta1 was fuller than fv7beta3, but it was also a lot noisier.</p>
+<p>A large majority of the songs I tested, fv7beta3 was fuller... I think fv7beta3 is usually a bit noisier than fv7beta1? But also sounds fuller in those cases, I'd say it's generally worth [the]</p>
+<p>instrumental bleed. Usually worse with fv7beta3 versus fv7beta1, but it depends.</p>
+<p>Fv7beta2 is always less full/less noise, but [has] only slightly less instrumental bleed than fv7beta1” - rainboomdash</p>
+<ul class="dash">
+<li>Gabox Mel-Roformer vocfv7 beta 1 (a.k.a. vocfv7beta1) <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/experimental/vocfv7beta1.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/voc_gabox.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>voc. bleedless: 30.81, fullness: 21.21, SDR: 10.96</p>
+<p>“one step below the extreme fullness models (...) fv6 on average is more full” - rainboomdash. "Just a better fv4 it seems, better bleedless" (bleedless: 29.07, fullness: 21.33, SDR 10.58)</p>
+<p>vs fv4 "It is noisier... Kinda closer to beta 5e?” “It's slightly less noise and fullness than beta 5e but picking up the backing vocals REALLY well, significantly better than beta 5e”</p>
+<p>But it's pulling the backing vocals out even better than 5e” “the backing vocals are so good!</p>
+<p>“it does have significant synth bleed, too... it at least wasn't coming through at full volume</p>
+<p>when I say fullness, I specifically mean how muddy it sounds”,<br>“seems to capture partial instruments a lot.” - rainboomdash</p>
+<hr>
+<ul class="dash">
+<li>Gabox Mel-Roformer <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/voc_fv4.ckpt" target="_blank" rel="noopener">voc_fv4</a> | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/voc_gabox.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a></li>
+</ul>
+<p>voc. bleedless 29.07, fullness 21.33, SDR 10.58</p>
+<p>“Very clean, non-muddy vocals. Loving this model so far” (mrmason347)</p>
+<p>Good for anime and <strong>RVC </strong>purposes, currently the best public model for it (codename)</p>
+<p>“The important thing for an RVC dataset is to get lead vocals so fv4 is good for that</p>
+<p>The newer karaoke models are also helpful” - Ryan</p>
+<p>Some might prefer voc_gabox2 instead, occasionally - chroniclaugh.</p>
+<p>The opposite of Beta6x which has “lower noise but [is] less full/muddier (...) noise/muddiness seems between 6x and 5e, but even 6x is picking up BV just fine, where voc fv4 is failing”</p>
+<p>Some people might want to test it with even overlap 32, and then:</p>
+<p>“It's close to perfect, the only thing is it kinda struggled with picking up the adlibs and the delay, but the lead vocal is almost perfect I think. (...) on another song (...) 5e is just too noisy and 6x is muddy, fv4 is best of both worlds (...) has segments with constant significant vocal bleed (for the most part, it's not audible at all) (...) I was trying to get an acapella and every model failed except this one. It's not perfect, but I guess some songs are just too hard for the AI.” - Rainboom Dash</p>
+<p>Good also for instrumentals, if you need less vocal residues than typical instrumental Roformers (even less than Mel Kim, FT2 Bleedless, or Beta 6X - makidanyee.</p>
+<p>“even beta 6x is a lot better at pulling that background vocal out than voc fv4...</p>
+<p>and that's a less full model. hmm, fv6 is noisier and also not picking up the backing vocals as full as the last mel band roformer” - rainboomdash</p>
+<ul class="dash">
+<li>Unwa Mel big beta 5e vocal <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big/tree/main" target="_blank" rel="noopener">model</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a> | MVSEP | <a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/blob/main/docs/gui.md" target="_blank" rel="noopener">MSST-GUI</a> | <a href="../../uvr/roformer-patch/">UVR</a><br>yaml: big_beta5e.yaml or <a href="https://drive.google.com/file/d/1YRv1j0zMs9hk3-On2z6uwfZbsQ7l1LFP/view?usp=sharing" target="_blank" rel="noopener">fixed</a> yaml for AttributeError in UVR<br>voc. bleedless: 32.07, fullness: 20.77 (the biggest for now), vocals SDR: 10.66</li>
+</ul>
+<p>“feel so full AF, but it has noticeable noise similar to lew's vocal enhancer”<br>You can alleviate some of this noise/residues by using phase fixer/swapper and using becruily vocals model as reference (imogen).<br>It seems to fix some issues with trumpets in the vocal stem - maxi74x1.<br>“It's noisy and, IDK, grainy? When the accompaniment gets too loud. (...) Definitely not muddy though, which is a welcome change IMHO. I think I prefer beta 4 overall” - Musicalman “ending of the words also have a robotic noise” - John UVR<br>“Perhaps a phase problem is occurring” - unwa. Phase swapper doesn’t fix the issue (it works for inst unwa’s models).<br>If you try big beta 5e on a song that has lots of vocal chops, the vocal chops will be phasing in and out and sound muddy (Isling).</p>
+<p>“Excellent for ASMR, for separating Whispers and noise, the quality is super good</p>
+<p>That's good when your mic/pc makes a lot of noise. All the denoise models are a bit too harsh for ASMR (gilliaan)”</p>
+<p>Worse for RVC than Beta 4 model below (codename, NotEddy)</p>
+<p>It can handle reverb tails better than 6X.</p>
+<ul class="dash">
+<li>Mel-Roformer vocal by becruily <a href="https://huggingface.co/becruily/mel-band-roformer-vocals/tree/main" target="_blank" rel="noopener">model</a> | <a href="https://drive.google.com/file/d/1V__MDSd9h47tgk3CCZUhbfcZz9A_oJee/view?usp=sharing" target="_blank" rel="noopener">config</a> for ensemble in UVR | MVSEP | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a><br>voc. bleedless: 31.26, fullness: 20.72 (on pair with 5e), SDR: 10.55 | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a></li>
+</ul>
+<p>Lower bleedless than 5e,“pulling almost studio quality metal screams effortlessly, wOw ive NEVER heard that scream so cleanly”</p>
+<p>(on older UVR beta patches) If you use lower dim_t like 256 at the bottom of config for slower GPU these are the first models to have muddy results with it.<br>Consider setting 485100 chunk_size in the yaml for the highest SDR.<br>Currently used on x-minus/uvronline as a model for phase fixer.</p>
+<ul class="dash">
+<li>Gabox Mel-Roformer <a href="https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/vocals/voc_fv5.ckpt" target="_blank" rel="noopener">voc_fv5</a> | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/vocals/voc_gabox.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>voc. bleedless: 29.50, fullness: 20.67, SDR: 10.56</p>
+<p>“fv5 sounds a bit fuller than fv4, but the vocal chops end up in the vocal stem. In my opinion, fv4 is better for removing vocal chops from the vocal stem” - neoculture. <a href="https://discord.com/channels/708579735583588363/708580573697933382/1369232029291511881" target="_blank" rel="noopener">Examples</a></p>
+<p><em>Older or outperformed models</em></p>
+<ul class="dash">
+<li>Gabox Mel-Roformer <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/vocals/voc_gabox2.ckpt" target="_blank" rel="noopener">voc_gabox2</a> model | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/vocals/voc_gabox.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>voc. bleedless: 33.13, fullness: 18.98, SDR: 10.98</p>
+<ul class="dash">
+<li>Mel-Roformer unwa’s beta 4 (Kim’s model fine-tuned) <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big/tree/main" target="_blank" rel="noopener">download</a> | <a href="https://github.com/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a></li>
+</ul>
+<p>voc. bleedless: 33.76, fullness: 18.09<br>“Clarity and fullness” - even compared to newer models above.</p>
+<p>Beta 1/2 were more muddy than Kim’s Roformer, potentially a bit less of residues, a bit more artificial sound. Ringing issues in higher frequencies fixed in beta 3 and later. It’s good for RVC (and favourite codename’s public model for RVC before voc_fv4 was released). Fuller vocals than Bas Curtiz FT on MVSEP (but can bleed more synths) ~becruily<br>Unwa’s vocal models are capable of handling sidechain in songs - John UVR</p>
+<p><em>Bleedless models #3</em></p>
+<ul class="dash">
+<li>BS-Roformer Revive unwa’s vocal <a href="https://huggingface.co/pcunwa/BS-Roformer-Revive/resolve/main/bs_roformer_revive.ckpt" target="_blank" rel="noopener">model</a> experimental | <a href="https://huggingface.co/pcunwa/BS-Roformer-Revive/resolve/main/config.yaml" target="_blank" rel="noopener">yaml</a></li>
+</ul>
+<p>voc. bleedless: 38.80, fullness: 15.48, SDR: 11.03</p>
+<p>viperx 1297 model fine-tuned. “Less instrument bleed in the vocal track compared to BS 1296/1297” but it still has many <a href="https://discord.com/channels/708579735583588363/1226334240250269797/1371215438352224307" target="_blank" rel="noopener">issues</a>, “has fewer problems with instruments bleeding it seems compared to Mel. (...) 1297 had very few instrument bleeding in vocal, and that Revive model is even better at this.</p>
+<p>Works great as a phase fixer reference to remove Mel Roformer inst models noise” (dca)</p>
+<ul class="dash">
+<li>SYHFT V5 Beta - only on x-minus/uvronline (still available only with <a href="https://uvronline.app/ai?hp&amp;test" target="_blank" rel="noopener">this</a> link for premium users, and for <a href="https://uvronline.app/ai?test" target="_blank" rel="noopener">free</a>)</li>
+</ul>
+<p>Vocal bleedless: 37.27, fullness, 16.18, SDR: 10.82</p>
+<p><em>Other models #2</em></p>
+<ul class="dash">
+<li>Unwa’s Kim Mel-Band Roformer FT2 | <a href="https://huggingface.co/pcunwa/Kim-Mel-Band-Roformer-FT/tree/main" target="_blank" rel="noopener">model</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a><br>voc. bleedless: 37.06, fullness: 16.61 (fullness worse vs the previous FT, but both metrics are better than Kim’s)<br>It tends to muddy instrumental outputs at times, similarly like the OG Kim’s model was doing, which didn’t happen in the previous FT below. <a href="https://mvsep.com/quality_checker/entry/7714" target="_blank" rel="noopener">Metrics</a></li>
+<li>Unwa Kim Mel-Band Roformer FT3 Preview | <a href="https://huggingface.co/pcunwa/Kim-Mel-Band-Roformer-FT/blob/main/kimmel_unwa_ft3_prev.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/pcunwa/Kim-Mel-Band-Roformer-FT/resolve/main/config_kimmel_unwa_ft.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://github.com/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | uvronline via special link for: <a href="https://uvronline.app/ai?discordtest" target="_blank" rel="noopener">free</a>/<a href="https://uvronline.app/ai?hp&amp;test" target="_blank" rel="noopener">premium</a> (scroll down) or <a href="https://nextgen.uvronline.app/" target="_blank" rel="noopener">nextgen.uvronline.app</a></li>
+</ul>
+<p>voc. bleedless: 36.11, fullness: 16.80, SDR: 11.05</p>
+<p>“primarily aimed at reducing leakage of wind instruments to vocals.”</p>
+<p>For now, FT2 has less leakage for some songs (maybe till the next FT will be released)</p>
+<ul class="dash">
+<li>Unwa’s Mel Big Beta 6 vocal <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big/resolve/main/big_beta6.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big/blob/main/big_beta6.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a> | AI Hub <a href="https://colab.research.google.com/github/Eddycrack864/UVR5-UI/blob/main/UVR_UI.ipynb" target="_blank" rel="noopener">Colab</a><br>Similar to the FT series. “Although it belongs to the Big series, the characteristics of the model are similar to those of the FT series. (...) this model is based on FT2 bleedless with the dim increased to 512”.</li>
+</ul>
+<p>Muddier than Big Beta 5[e], might be better than FT2 at times.<br>“If you liked the output of the Big Beta 5e model, you may not like 6 as much; it does not have the output noise problem of 5e, but instead sacrifices Fullness. (...) Simply put, it is a more conservative model” (unwa)</p>
+<p>For anime and RVC “isn't as audibly and spectrally full as fv4 + can at times have flat-line artifact at the very top, but then, fv4 can sometimes have "crunchy" noise present at some places, so an ensemble of those 2 is probs a good idea (or might be fv4 flash more on less aggressive scenes).” codename</p>
+<ul class="dash">
+<li>Unwa’s Kim Mel-Band Roformer FT vocal <a href="https://huggingface.co/pcunwa/Kim-Mel-Band-Roformer-FT/tree/main" target="_blank" rel="noopener">model</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a><br>Voc. bleedless 36.95 (vs 36.75), fullness 16.40 (vs 16.26) <a href="https://docs.google.com/spreadsheets/d/1pPEJpu4tZjTkjPh_F5YjtIyHq8v0SxLnBydfUBUNlbI/edit?usp=sharing" target="_blank" rel="noopener">metrics</a> for vocals are enhanced vs the original Mel Kim model. <a href="https://mvsep.com/quality_checker/entry/7585" target="_blank" rel="noopener">SDR</a>-wise it’s a tad lower (10.97 vs 11.02).</li>
+</ul>
+<p><em>Other models</em></p>
+<ul class="dash">
+<li>BS-Polarformer (PoPE) <a href="https://huggingface.co/Aname-Tommy/BS-Roformers/tree/main" target="_blank" rel="noopener">Aname</a> instvoc</li>
+</ul>
+<p>mirror: <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/blob/main/bs_roformer/bs_pope_instvoc_aname.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/blob/main/bs_roformer/bs_pope_instvoc_aname_config.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_zero_gpu" target="_blank" rel="noopener">#2</a> / <a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_zero_gpu_long_quota" target="_blank" rel="noopener">HF</a> inference</p>
+<p>voc. bleedless: 24.54, fullness: 26.22, SDR: 9.25<a href="https://mvsep.com/quality_checker/entry/10433" target="_blank" rel="noopener">’</a></p>
+<p>Fine-tune of the ZFTurbo’s, also decent.</p>
+<p>Bigger fullness than mag v1. According to the model’s card, it might excel well in vocal reverbs and in fullness of both stems.  Metrically it has the same fullness, but worse all other metrics</p>
+<ul class="dash">
+<li>MVSep BS-Roformer vocals from “MVSep Mega 53 Stems” <a href="https://huggingface.co/noblebarkrr/BS-Roformer-MVSep-Mega-53-stems/blob/main/v1/bs_mega_53stem_vocal_mvsep.ckpt" target="_blank" rel="noopener">single model</a> | <a href="https://huggingface.co/noblebarkrr/BS-Roformer-MVSep-Mega-53-stems/blob/main/v1/bs_mega_53stem_vocal_mvsep_config.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://github.com/undef13/splifft/releases" target="_blank" rel="noopener">splifft</a> | MVSepless: <a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_zero_gpu_long_quota" target="_blank" rel="noopener">HF</a> / <a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_cpu" target="_blank" rel="noopener">HF CPU</a> / <a href="https://colab.research.google.com/github/noblebarkrr/mvsepless/blob/epsilon/MVSepLess_Epsilon_Colab_v2.ipynb" target="_blank" rel="noopener">Colab</a> / <a href="https://colab.research.google.com/github/noblebarkrr/mvsepless/blob/dzeta/MVSepLess_Dzeta_Colab.ipynb" target="_blank" rel="noopener">newer</a> (you can pick which stems you want there, but it’s in Russian, and HF doesn’t support auto-translate, but Colab might)</li>
+</ul>
+<p>The model can be muddy, it's small (but rather fast as a single). Don't confuse with the further trained on MVSep in the all-in-one model  (returns only present stems there).</p>
+<p>Might be a retrain from some of the MVSep BS-Roformer vocal models on the site, not sure, but it's only 77MB, so probably very fast, but its performance might be limited.</p>
+<p>Hint: On HF, if you don't check any models from the list after choosing the OG model, all will be processed.</p>
+<p><em>Older models list continues later below</em></p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../best-models/instrumentals-cleaner-and-older/"><small>Previous</small>Instrumentals: cleaner but muddier, and older archs</a><a class="next" href="../../best-models/vocals-tips-and-ensembles/"><small>Next</small>Vocals: tips and ensembles</a></nav>
+      </div>
+      <aside class="toc" id="toc"></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

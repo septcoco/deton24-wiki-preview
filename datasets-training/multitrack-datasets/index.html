@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stems and multitracks for datasets · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="datasets-training/multitrack-datasets">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details open><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node active" href="../../datasets-training/multitrack-datasets/" aria-current="page">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../datasets-training/">Datasets and training</a> <span class="sep">/</span> <span class="cur">Stems and multitracks for datasets</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="stems-and-multitracks-for-datasets">Stems and multitracks for datasets</h1>
+<p><em>Datasets search engine</em></p>
+<p><a href="https://datasetsearch.research.google.com/" target="_blank" rel="noopener"><em>https://datasetsearch.research.google.com/</em></a></p>
+<p><em>Up-to-date list of datasets</em></p>
+<p><a href="https://github.com/Yuan-ManX/ai-audio-datasets-list#music" target="_blank" rel="noopener"><em>https://github.com/Yuan-ManX/ai-audio-datasets-list#music</em></a></p>
+<p><em>33 datasets compilation list:</em></p>
+<p><a href="https://sites.google.com/site/shinnosuketakamichi/publication/corpus" target="_blank" rel="noopener"><em>https://sites.google.com/site/shinnosuketakamichi/publication/corpus</em></a></p>
+<p><em>ZFTurbo’s list (contains duplicates from below):</em><br><a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/issues/40" target="_blank" rel="noopener"><em>https://github.com/ZFTurbo/Music-Source-Separation-Training/issues/40</em></a></p>
+<p><em>Check out also:</em></p>
+<p><a href="https://discord.com/channels/708579735583588363/773763762887852072" target="_blank" rel="noopener"><em>#resources</em></a><em> | </em><a href="https://discord.com/channels/708579735583588363/1286052299931652106" target="_blank" rel="noopener"><em>#datasets</em></a><em> (</em><a href="https://discord.gg/ZPtAU5R6rP" target="_blank" rel="noopener"><em>invite</em></a><em>)</em></p>
+<hr>
+<p><strong>musdb18-hq </strong>(for described errors in the repo <a href="https://sigsep.github.io/datasets/musdb.html#errata" target="_blank" rel="noopener">read</a>)</p>
+<p><a href="https://drive.google.com/file/d/1ieGcVPPfgWg__BTDlIGi1TpntdOWwwdn/view?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/file/d/1ieGcVPPfgWg__BTDlIGi1TpntdOWwwdn/view?usp=sharing</a> (14GB 7z)</p>
+<p><a href="https://zenodo.org/record/3338373#.Yr2x0aQ9eyU" target="_blank" rel="noopener">https://zenodo.org/record/3338373#.Yr2x0aQ9eyU</a> (mirror, 22GB zip, it can be slow at times)</p>
+<p><strong>Slakh2100</strong> (2100 tracks), "mono, guitar + piano, and a LOT of other stems, no vocals</p>
+<p>If we were to ever train a multiple-source Demucs model, it would be greatly helpful”</p>
+<p>“multi-track songs mixed from MIDI using professional sample-based synths. Every track gives you the full mix alongside perfectly isolated, bleed-free stems for synths, bass, drums, and guitars.”</p>
+<p><a href="https://drive.google.com/file/d/1baMOSgbqogexZ5VDFsq3X6hgnIpt_bPw/view" target="_blank" rel="noopener">https://drive.google.com/file/d/1baMOSgbqogexZ5VDFsq3X6hgnIpt_bPw/view</a></p>
+<p><a href="https://github.com/ethman/slakh-utils" target="_blank" rel="noopener">https://github.com/ethman/slakh-utils</a></p>
+<p><a href="https://drive.google.com/file/d/1sxdNk0kekvv8FwDvzNypYe6Nf7d40Iek/view?usp=drivesdk" target="_blank" rel="noopener">https://drive.google.com/file/d/1sxdNk0kekvv8FwDvzNypYe6Nf7d40Iek/view?usp=drivesdk</a></p>
+<p><a href="https://zenodo.org/records/4599666" target="_blank" rel="noopener">https://zenodo.org/records/4599666</a></p>
+<p><strong>Jammit </strong>(<a href="https://drive.google.com/file/d/1yL_ni6ENH9g9gJF4APCNwni7KiJTlZ1k/view?usp=sharing" target="_blank" rel="noopener">torrent</a>)</p>
+<p>"The audio files can't be mixed directly. You need to apply a gain reduction of 0.77499997615814209 (in dB : -2.2139662170837942) on each track to get a perfect mixdown. This factor is about to set a 0dB on the original jammit mixtable."</p>
+<p><strong>MoisesDB</strong><br><a href="https://music.ai/blog/news/introducing-moisesdb-the-ultimate-multitrack-dataset-for-source-separation-beyond-4-stems/" target="_blank" rel="noopener">https://music.ai/blog/news/introducing-moisesdb-the-ultimate-multitrack-dataset-for-source-separation-beyond-4-stems/</a></p>
+<p>"Total tracks: 240</p>
+<p>How often folders exists for track: ('vocals', 239), ('drums', 238), ('bass', 236), ('guitar', 222), ('other_keys', 110), ('piano', 110), ('percussion', 99), ('bowed_strings', 45), ('other', 39), ('wind', 26), ('other_plucked', 7)"</p>
+<p>Script to convert MoisesDB in MusDB18 format:</p>
+<p><a href="https://gist.github.com/kiselecheck/df62174c5d986afcc5875300fd38bf9a" target="_blank" rel="noopener">https://gist.github.com/kiselecheck/df62174c5d986afcc5875300fd38bf9a</a></p>
+<p><strong>Cambridge Multitrack Library</strong></p>
+<p><a href="https://multitracksearch.cambridge-mt.com/ms-mtk-search.htm" target="_blank" rel="noopener">https://multitracksearch.cambridge-mt.com/ms-mtk-search.htm</a></p>
+<p>A nice collection of legally available multitracks.</p>
+<p>"I believe about 2/3rds of musdb18's tracks are taken from this."</p>
+<p>Great dataset for creating stem specific models like acoustic guitars, electric guitars, piano, etc. You will just get the stem file you want and combine the rest</p>
+<p><strong>SPDMX: Public-Domain Multitrack Stem Audio at Scale</strong></p>
+<p>Very big. 2x 743GB: 253,982 songs, 88,403 multitrack songs, mono, FLAC, “scores are cleaned, rendered with open soundfonts and selective MIDI-DDSP”, but it seems like there are no vocals.</p>
+<p><a href="https://pnlong.github.io/SPDMX/" target="_blank" rel="noopener">https://pnlong.github.io/SPDMX/</a></p>
+<p><strong>DAMP-VSEP</strong></p>
+<p><a href="https://zenodo.org/record/3553059" target="_blank" rel="noopener">https://zenodo.org/record/3553059</a></p>
+<p>Smule Digital Archive of Mobile Performances - Vocal Separation</p>
+<p>seems to be a really big dataset of instrumental-amateur vocal-mix with compression and such triplets.</p>
+<p><strong>Metapop</strong></p>
+<p><a href="https://metapop.com/competitions?p=1&amp;status=ended&amp;type=all" target="_blank" rel="noopener">https://metapop.com/competitions?p=1&amp;status=ended&amp;type=all</a></p>
+<p>“Most of them have a click through to download stems. You might need to automate downloads using Simple Mass Downloader browser extension or something. Some are remix competitions, some a production, but all have stems."</p>
+<p><strong>MedleyDB 2.0</strong></p>
+<p><a href="https://medleydb.weebly.com/" target="_blank" rel="noopener">https://medleydb.weebly.com/</a></p>
+<p>Allegedly zenodo access requests processing can take up to 3 months. Later:</p>
+<p>“FYI the MedleyDB folks are approving access requests again (at least I got mine approved, today, after a few weeks).” two of our users received the dataset in the same period.</p>
+<p><strong>V1</strong> is mirrored here:<br><a href="https://huggingface.co/datasets/lamooon/bass/tree/main/dataset" target="_blank" rel="noopener">https://huggingface.co/datasets/lamooon/bass/tree/main/dataset</a></p>
+<p><a href="https://github.com/junyeonglee1111/2026_summer_creative_semester/blob/main/docs/DATASETS.md#%EC%B6%94%EA%B0%80-%ED%9B%84%EB%B3%B4-%EC%9A%94%EC%95%BD-%EA%B8%B0%EC%A1%B4-moisesdbmedleydb-%EC%99%B8" target="_blank" rel="noopener">Potentially more</a> datasets</p>
+<p><strong>Guitar Hero / Rockband stems</strong></p>
+<p><a href="https://remixpacks.ru" target="_blank" rel="noopener">remixpacks.ru</a> / <a href="https://remixpacks.club/" target="_blank" rel="noopener">remixpacks.club</a> (taken down, now it’s under <a href="https://remixpacks.net/" target="_blank" rel="noopener">https://remixpacks.net/</a> address [not sure if the site content is the same)</p>
+<p><a href="https://drive.google.com/file/d/1hQFEqotf1JDraxScCIMOxIDTWqNokiFk/view?usp=sharing" target="_blank" rel="noopener">Python script</a> by MissAllure for downloading stems from: <a href="https://docs.google.com/spreadsheets/d/1BtUSgPffbcaW4bMuGClYi8FGvaYmYyc1p4SkfpNty-U/edit?gid=0#gid=0" target="_blank" rel="noopener">https://docs.google.com/spreadsheets/d/1BtUSgPffbcaW4bMuGClYi8FGvaYmYyc1p4SkfpNty-U/edit?gid=0#gid=0</a> (only 10, but you can change it; saves you from having to open links; written by AI)</p>
+<p>Remix packs master post (removed dead links) - still has like 2000+ stems</p>
+<p><a href="https://drive.google.com/file/d/11NrElQSjrXT_DbTL00r9OeMrrEBral3V/view?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/file/d/11NrElQSjrXT_DbTL00r9OeMrrEBral3V/view?usp=sharing</a></p>
+<p>Torrent:</p>
+<p>or here:</p>
+<p>magnet:?xt=urn:btih:45a805dbd78b8dec796a0a127c4b4d2466ddbb9a</p>
+<p>(list with names:</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1uCWmuAUfvVLonbXp9sQUb9dEODYTHmPAOyvGxulMOCA/edit?usp=sharing" target="_blank" rel="noopener">https://docs.google.com/spreadsheets/d/1uCWmuAUfvVLonbXp9sQUb9dEODYTHmPAOyvGxulMOCA/edit?usp=sharing</a>)</p>
+<p>Renamer - python script</p>
+<p><a href="https://mega.nz/file/gEgwwaaB#BCDDMpl-VcIZDnNYQziyklOV9Vpf43wuc76hsS3JTlw" target="_blank" rel="noopener">https://mega.nz/file/gEgwwaaB#BCDDMpl-VcIZDnNYQziyklOV9Vpf43wuc76hsS3JTlw</a></p>
+<p>Showcase</p>
+<p><a href="https://www.youtube.com/watch?v=95Q31HjU04E" target="_blank" rel="noopener">https://www.youtube.com/watch?v=95Q31HjU04E</a></p>
+<p>Archive.org copy</p>
+<p><a href="https://web.archive.org/web/20230105142738/https://telegra.ph/Remixpacks-Collection-Vol-01-04-12-25" target="_blank" rel="noopener"><del>https://web.archive.org/web/20230105142738/https://telegra.ph/Remixpacks-Collection-Vol-01-04-12-25</del></a></p>
+<p>Or here (but you can’t access all the sections at the bottom and after some time you get “Unable to load” error; probably using the old Manifest uBlock with blocking specific site element would work, not sure):</p>
+<p><a href="https://web.archive.org/web/20230521064118/https://docs.google.com/spreadsheets/d/1_dIFNK3LC8A40YK-qCEHhxOCFIbny7Jv4qPEoOKBrIA/edit" target="_blank" rel="noopener">https://web.archive.org/web/20230521064118/https://docs.google.com/spreadsheets/d/1_dIFNK3LC8A40YK-qCEHhxOCFIbny7Jv4qPEoOKBrIA/edit</a></p>
+<p>(separate downloads)<br>OG subreddit source along with the file was deleted, and back when it was online, probably it was locked from downloading and scrapping it was difficult.</p>
+<p>Q: <a href="https://web.archive.org/web/20230105142738/https://telegra.ph/Remixpacks-Collection-Vol-01-04-12-25" target="_blank" rel="noopener"><del>https://web.archive.org/web/20230105142738/https://telegra.ph/Remixpacks-Collection-Vol-01-04-12-25</del></a> contents list? I don’t want to download all of them just to find one thing (genie in a bottle stems)</p>
+<p>A:</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1eN2-l0OBD3R8AHRGjKuHpxTHbevYi0kg1O7zJZHvylY/edit?usp=drivesdk" target="_blank" rel="noopener">https://docs.google.com/spreadsheets/d/1eN2-l0OBD3R8AHRGjKuHpxTHbevYi0kg1O7zJZHvylY/edit?usp=drivesdk</a></p>
+<p>If there are no seeds, so the torrent is dead, “a major part of these stems are on the songstems telegram chat, including new stems that aren't in these packs”</p>
+<p><a href="https://t.me/+mrluHEcfixwwNzRk" target="_blank" rel="noopener">https://t.me/+mrluHEcfixwwNzRk</a></p>
+<p>“For those that aren't able to d/l the torrents anymore, or just want to d/l some of the remixpacks content,</p>
+<p>I uploaded all 26 collections (~3TB) here: <a href="https://remixpacks.multimedia.workers.dev/" target="_blank" rel="noopener">https://remixpacks.multimedia.workers.dev/</a></p>
+<p>DM me to request username/password.” Bas Curtiz#5667</p>
+<p><a href="https://clubremixer.com/" target="_blank" rel="noopener">https://clubremixer.com/</a> - outrageously big database, probably reuploads from remixpacks too (but on slow Nitroflare or simply paid irc)</p>
+<p><a href="https://songstems.net/" target="_blank" rel="noopener">https://songstems.net/</a> - lots of remixpacks stuff reuploaded from masterposts of clubremixer.com to Yandex (free Nitroflare is 20KB/s)</p>
+<p><del>Mega collection of stems/multitracks (remixpacks - Guitar Hero, Rock Band, OG)</del></p>
+<p><a href="https://docs.google.com/spreadsheets/d/1_dIFNK3LC8A40YK-qCEHhxOCFIbny7Jv4qPEoOKBrIA" target="_blank" rel="noopener"><del>https://docs.google.com/spreadsheets/d/1_dIFNK3LC8A40YK-qCEHhxOCFIbny7Jv4qPEoOKBrIA</del></a></p>
+<p>Rock Band 4 stems (free Nitroflare mirror)</p>
+<p><a href="https://clubremixer.com/rb4-stems/" target="_blank" rel="noopener">https://clubremixer.com/rb4-stems/</a></p>
+<p>Different mixing of the RB tracks was a factor in models trained by the community. “Also, RB tracks never fade out. They are also never brickwalled.”</p>
+<p>“brickwall audio has negative influence on waveform based archs, but on spectrogram based one like all recents one, it doesn't seem to have big impact on results quality” - jarredou</p>
+<p>GH stems from X360 instead of Wii for better quality <a href="https://www.fretsonfire.org/forums/viewtopic.php?f=5&amp;t=57010&amp;sid=3917a8e390f65097f07d69595dd5ba55" target="_blank" rel="noopener">https://www.fretsonfire.org/forums/viewtopic.php?f=5&amp;t=57010&amp;sid=3917a8e390f65097f07d69595dd5ba55</a></p>
+<p>(free registration required, basically content of all zippyshare links of the PDF below:)</p>
+<p>PDF with separate RB3-4 stems description and DL (lots of links are offline as zippyshare is down), page 6 shows some table of content with evaluation progress.</p>
+<p><a href="https://drive.google.com/file/d/1ku9KB0GQGkxh1a6z7Wm2WteMWeCyTkFV/view?usp=sharing" target="_blank" rel="noopener">toaz.info-stemspdf-pr_7a1e446f01c9b1666a9bebe9fd51f419.pdf</a> (reupload)</p>
+<p><em>Others</em>:</p>
+<p>frp.live instrumentals/acapellas</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1NuQV8cfFPehvIwPBUGOMbiC4FSei2p923qC6af5tCV8/" target="_blank" rel="noopener">https://docs.google.com/spreadsheets/d/1NuQV8cfFPehvIwPBUGOMbiC4FSei2p923qC6af5tCV8/</a></p>
+<p>22 instrumental albums and some single tracks (<a href="https://disk.yandex.com/d/Y3qPsnphNoKM2Q" target="_blank" rel="noopener">DL</a>) - hard to align for inversion, even for lossless, sometimes time shifts every verse, possible artefacts/bleeding after inversion to be cleaned further with <a href="../../best-models/debleeding/#debleedingcleaning-vocalsinstrumentalsinverts">models</a>.</p>
+<p>127 hip-hop instrumentals with vocal chops (duplicates from the above), and 80 with scratches or harmonies (<a href="https://buzzheavier.com/bjbhhr92sd8d" target="_blank" rel="noopener">DL</a>)</p>
+<p><em>Gilliaan stems</em> for 4 songs (EDM/Dance/House) and Mainstream Dataset with 20 songs:</p>
+<p><a href="https://drive.google.com/drive/folders/1JbQRMYH9DT_vUHpf4jHwD80eC6VvpDZX" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1JbQRMYH9DT_vUHpf4jHwD80eC6VvpDZX</a></p>
+<p>Mirror (with messages below)</p>
+<p><a href="https://discord.com/channels/708579735583588363/1286052299931652106/1304884347492372580" target="_blank" rel="noopener">https://discord.com/channels/708579735583588363/1286052299931652106/1304884347492372580</a></p>
+<p>50 Produce Like a Pro multitracks<br><a href="https://producelikeapro.com/blog/happy-new-year-2022-3/" target="_blank" rel="noopener">https://producelikeapro.com/blog/happy-new-year-2022-3/</a></p>
+<p><a href="https://producelikeapro.lpages.co/keep-truckin-multitracks-form/" target="_blank" rel="noopener">https://producelikeapro.lpages.co/keep-truckin-multitracks-form/</a></p>
+<p>Potentially more: <a href="https://www.youtube.com/playlist?list=PLnLOmVwRMCqS1ia3o9Vv0nG5sMgcFR9Tc" target="_blank" rel="noopener">https://www.youtube.com/playlist?list=PLnLOmVwRMCqS1ia3o9Vv0nG5sMgcFR9Tc</a></p>
+<p><em>Instrumentals/vocals/stems</em></p>
+<ul class="dash">
+<li>Metal genre dataset</li>
+</ul>
+<p>Contact @33meskvlla33 (iirc 2K unique songs)</p>
+<ul class="dash">
+<li>Mesk 60GB dataset</li>
+</ul>
+<p><a href="https://drive.proton.me/urls/ZFFRW5BRSC#7S8qTF07Cm4d" target="_blank" rel="noopener">https://drive.proton.me/urls/ZFFRW5BRSC#7S8qTF07Cm4d</a></p>
+<p>“This is the new, full version of my dataset. (...) I made it separate into two 30gb RARs.</p>
+<p>This contains 1357 instrumentals and 1648 vocals for a total of 3005 files total.</p>
+<p>Various things were used, such as :</p>
+<ul class="dash">
+<li>official stem packs</li>
+<li>officially released instrumentals</li>
+<li>playthroughs from youtube, to feed compressed files to the model (some of the instrumentals were also mp3 originally but 320 kpbs, these being the Deftones, Catsclaw, Crown Magnetar, Loathe and Cabal instrumentals)</li>
+<li>official stem pack vocals</li>
+<li>inverts of said officially released instrumentals, labeled [METAL-INVERT-VOCALS], cleaned up with 07.2025</li>
+<li>3 BS-Rofo 07.2025 results, these being : DEITY by DIR EN GREY (its there 2 times) and Sonne by Rammstein</li>
+<li>some of my own vocals, labeled [MESK-VOCS]: these were recorded from my phone, some are reverb heavy, but most of these are just me whispering stuff</li>
+<li>some of Kanye West’s ‘Graduation’ vocals (I did say this dataset was kinda weird)</li>
+<li>Isling's vocals he graciously provided me, thank you :D</li>
+<li>some random vocals, labeled [VOCALS-VARIOUS-IDK] and a random sample from Vulvodynia’s ‘Psychosadistic Design’: track ‘Triple OG Slamdown’, labeled [RANDOM-ASS-SAMPLE]</li>
+<li>the entirety of the Extreme Metal Vocals Dataset</li>
+</ul>
+<p>Mistakes found (I’d probably update this message as I go)</p>
+<p>1: there's only a partial output of "Frozen Tomb" by Shadow of Intent, the one with vocals.</p>
+<p>2: vocal track numbered 34 of my stems, A Viscious Reforming of Features is in mono!</p>
+<p>stereo version linked here: <a href="https://drive.proton.me/urls/8FMHAXVJF8#df5xtHLvVP0p" target="_blank" rel="noopener">https://drive.proton.me/urls/8FMHAXVJF8#df5xtHLvVP0p</a></p>
+<p>3: Food for the Maggots has a sample at the beginning, new version without here:</p>
+<p><a href="https://drive.proton.me/urls/Q7A0W1R2DG#pNGOCRMzFuW2" target="_blank" rel="noopener">https://drive.proton.me/urls/Q7A0W1R2DG#pNGOCRMzFuW2</a></p>
+<hr>
+<ul class="dash">
+<li>Here’s a magnet link with some stems:</li>
+</ul>
+<p><a href="https://web.archive.org/web/20200606113408/https://pastebin.com/6bZtpvur" target="_blank" rel="noopener">https://web.archive.org/web/20200606113408/https://pastebin.com/6bZtpvur</a></p>
+<ul class="dash">
+<li>“From the 90s hit maker Moby himself, 500 multitracks (unreleased songs, copyright free):</li>
+</ul>
+<p><a href="https://mobygratis.com/" target="_blank" rel="noopener">https://mobygratis.com/</a>”</p>
+<ul class="dash">
+<li>Official accapellas, instrumentals and stems</li>
+</ul>
+<p><a href="https://infinity101.wolf.usbx.me/filebrowser/share/Q9HHlUB6" target="_blank" rel="noopener">https://infinity101.wolf.usbx.me/filebrowser/share/Q9HHlUB6</a></p>
+<ul class="dash">
+<li>“beatmania the rhythm game makes charts very interestingly because they are all keysounded, but what's interesting is that someone made a chart to reaper project converter</li>
+</ul>
+<p>and essentially it just gives you stems. I think people could probably export a shit ton of electronic stems and improve models because there are a LOT of bms charts” <a href="https://discord.com/channels/708579735583588363/1286052299931652106/1368998765507252254" target="_blank" rel="noopener">src</a></p>
+<ul class="dash">
+<li>Lots of instrumentals (sometimes with backing vocals) - <a href="https://warnermusic.disco.ac/playlist-new/13287836?date=20230412&amp;user_id=871447&amp;signature=WiCwv1XExpGMH98TrQ9f9HKdK7M%3Ab6EnfZ2f" target="_blank" rel="noopener">click</a></li>
+<li>The Spheres Dataset</li>
+</ul>
+<p>(orchestral)</p>
+<p><a href="https://zenodo.org/records/17347681" target="_blank" rel="noopener">https://zenodo.org/records/17347681</a></p>
+<ul class="dash">
+<li>Metal dataset</li>
+</ul>
+<p><a href="https://zenodo.org/records/8406322" target="_blank" rel="noopener">https://zenodo.org/records/8406322</a></p>
+<p>760 audio excerpts from 1 to 30 seconds in mono.</p>
+<p>“iirc, the audio samples can be very short, it may need pre-processing (merging multiple samples in 1 file) to be used for training”-  jarredou</p>
+<p>I think mesk did the job already for his dataset (it’s uploaded later below).</p>
+<p>Around a hundred of Eminem’s acapellas leaked:</p>
+<p><a href="https://drive.google.com/drive/folders/141t33Qa2h3rEi2T0lYokvBPiiDBbC6dQ" target="_blank" rel="noopener">https://drive.google.com/drive/folders/141t33Qa2h3rEi2T0lYokvBPiiDBbC6dQ</a></p>
+<p>Official and unofficial Eminem instrumentals (single links):</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1x9tTOOqH5WpKOoptdQzABSN_x8oZbMgzIGlGH9w1IKA/edit?gid=965054462#gid=965054462" target="_blank" rel="noopener">https://docs.google.com/spreadsheets/d/1x9tTOOqH5WpKOoptdQzABSN_x8oZbMgzIGlGH9w1IKA/edit?gid=965054462#gid=965054462</a></p>
+<p>Justice (electronic duo) stems</p>
+<p><a href="https://archive.org/download/justice-stems" target="_blank" rel="noopener">https://archive.org/download/justice-stems</a></p>
+<p>Mesk’s metal dataset, full:</p>
+<p><a href="https://drive.google.com/drive/folders/1ajlzmyAuX-fsiKiaypN8y2GT8EYBAws5?usp=drive_link" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1ajlzmyAuX-fsiKiaypN8y2GT8EYBAws5?usp=drive_link</a></p>
+<p>“this has 1982 instrumentals and 1807 vocals</p>
+<p>Credit to both me and bascurtiz (...) if you decide to use it for various projects. Most of the dataset contents is from his part.</p>
+<p>all things titled with my name were 100% legally bought stems.”</p>
+<p><a href="https://multitracks.pages.dev/" target="_blank" rel="noopener">https://multitracks.pages.dev/</a> (only a list, no DL links)</p>
+<p>English and Spanish multitracks</p>
+<ul class="dash">
+<li>Around 30GB of T.Swft stems (<a href="https://mega.nz/file/o8wRmZBR#1-XGfJ-051o8JUL10wRth4dskPnvI7jf6qc22zloZ0w" target="_blank" rel="noopener">1</a> (not necessarily a mirror) | <a href="https://mega.nz/folder/JPtSFLTB#8IQTBnSgUnnwwWBKvt_VCA" target="_blank" rel="noopener">2</a>)</li>
+</ul>
+<p>Orchestra:</p>
+<p><a href="https://www.upf.edu/web/mtg/phenicx-anechoic" target="_blank" rel="noopener">https://www.upf.edu/web/mtg/phenicx-anechoic</a></p>
+<p><a href="https://web.archive.org/web/20241209233028/https://www.lam.jussieu.fr/Projets/index.php?page=AVAD-VR" target="_blank" rel="noopener">https://web.archive.org/web/20241209233028/https://www.lam.jussieu.fr/Projets/index.php?page=AVAD-VR</a></p>
+<p><a href="https://www.openair.hosted.york.ac.uk/?page_id=310" target="_blank" rel="noopener">https://www.openair.hosted.york.ac.uk/?page_id=310</a></p>
+<p><a href="https://zenodo.org/records/4955282" target="_blank" rel="noopener">https://zenodo.org/records/4955282</a></p>
+<ul class="dash">
+<li><em>Expressive Anechoic Recordings of Speech (</em><strong><em>EARS</em></strong><em>) dataset.</em></li>
+</ul>
+<ul>
+<li><strong>100 h</strong> of speech data from <strong>107 speakers</strong>
+</li>
+<li>high-quality recordings at <strong>48 kHz</strong> in an anechoic chamber
+</li>
+<li><strong>high speaker diversity</strong> with speakers from different ethnicities and age range from 18 to 75 years
+</li>
+<li><strong>full dynamic range</strong> of human speech, ranging from whispering to yelling
+</li>
+<li>18 minutes of <strong>freeform monologues</strong> per speaker
+</li>
+<li>sentence reading in <strong>7 different reading styles</strong> (regular, loud, whisper, high pitch, low pitch, fast, slow)
+</li>
+<li>emotional reading and freeform tasks covering <strong>22 different emotions</strong> for each speaker
+</li></ul>
+<p><a href="https://github.com/facebookresearch/ears_dataset" target="_blank" rel="noopener">https://github.com/facebookresearch/ears_dataset</a></p>
+<p>DL:</p>
+<p><a href="https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p001.zip" target="_blank" rel="noopener">1</a> | <a href="https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p002.zip" target="_blank" rel="noopener">2</a> | <a href="https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p003.zip" target="_blank" rel="noopener">3</a> | <a href="https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p104.zip" target="_blank" rel="noopener">4</a> | <a href="https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p105.zip" target="_blank" rel="noopener">5</a> | <a href="https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p106.zip" target="_blank" rel="noopener">6</a> | <a href="https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p107.zip" target="_blank" rel="noopener">7</a> “The dataset is made of 107 zip files that you can download one by one manually”</p>
+<p>“What is great with this dataset is that it was recorded in anechoic chamber, so no reverb, no echo, with high-end hardware. You can use it as baseline for reverb removal, speech enhancing, etc...” jarredou</p>
+<p>Sites (for general search):</p>
+<p>Multitracks’ section of rutracker (requires free account):</p>
+<p><a href="https://rutracker.org/forum/tracker.php?f=2492" target="_blank" rel="noopener">https://rutracker.org/forum/tracker.php?f=2492</a></p>
+<p>“You can just go here <a href="https://rutracker.org/forum/tracker.php?f=1674" target="_blank" rel="noopener">https://rutracker.org/forum/tracker.php?f=1674</a> (sample libraries category) and type the instrument you want, it will pop all the sample packs.</p>
+<p>Maybe add "loop" to the search too, will filter out some weird packs”</p>
+<p>Seems 'acapella tools' or 'instrumental tools' are good key-words to search for.</p>
+<p>Multitracks/multitrack queries on The Pirate Bay</p>
+<p><a href="https://thepiratebay.org/search.php?q=multitrack&amp;all=on&amp;search=Pirate+Search&amp;page=0&amp;orderby=" target="_blank" rel="noopener">https://thepiratebay.org/search.php?q=multitrack&amp;all=on&amp;search=Pirate+Search&amp;page=0&amp;orderby=</a></p>
+<p><a href="https://thepiratebay.org/search.php?q=multitracks&amp;all=on&amp;search=Pirate+Search&amp;page=0&amp;orderby=" target="_blank" rel="noopener">https://thepiratebay.org/search.php?q=multitracks&amp;all=on&amp;search=Pirate+Search&amp;page=0&amp;orderby=</a></p>
+<p><a href="https://sharemania.us/forums/instrumentals-karaoke-lossless.143/" target="_blank" rel="noopener">sharemania.us</a></p>
+<p>You’ll probably find something useful there too (at least 160 lossy/261 lossless, big packs of stems from labels and whole albums with stems)</p>
+<p>Some are covers of original tracks, but that shouldn't matter, since they represent the same.</p>
+<p>This is on Deezer, but u might find others on Tidal.</p>
+<p>There’s also some stuff available on Soulseek (P2P service)</p>
+<p><a href="https://promodj.com/tools" target="_blank" rel="noopener">https://promodj.com/tools</a></p>
+<p>There is a lot of filtered trash, but you can also find official acapellas.</p>
+<p><a href="https://www.acapellas4u.co.uk/" target="_blank" rel="noopener">https://www.acapellas4u.co.uk/</a></p>
+<p>Collection of 40K instrumentals and accapellas (lossy, rather avoid using such files for training, and search for lossless if possible)</p>
+<p><a href="https://isolated-tracks.com/" target="_blank" rel="noopener">https://isolated-tracks.com/</a></p>
+<p>Multitracks. Looks like paid, but it has also few pages with some free ones (e.g. Fleetwood Mac, not sure if free) “They’re 16kHz mp3s re-encoded to 48kHz”, the same for:</p>
+<p><a href="https://backtracks4all.com/" target="_blank" rel="noopener">https://backtracks4all.com/</a></p>
+<p><a href="https://www.multitracks.com/" target="_blank" rel="noopener">https://www.multitracks.com/</a></p>
+<p>This is also paid, but it has less known music</p>
+<p>“those are covers from famous songs, but all in multitracks.</p>
+<p>And from what I've listened to so far, is that they are pretty conservative.</p>
+<p>The vocals all seem to be dry and none seem to contain bleed so far.</p>
+<p>Also, the instrument stems are proper / not mixed up with other instrumentals.</p>
+<p>The stems are the exact same duration.</p>
+<p>All in all, a solid dataset right off-the-bat imo.</p>
+<p>I should've calculated it prior, what the better subscription was, the 10GB or 20GB a day one vs. price vs. content approx. in total.</p>
+<p>52mb (wav) * 12 (multitracks) = 624mb per song</p>
+<p>4.766 songs * 624 = 2973984 mb = 2.97tb</p>
+<p>weekly limit = 70gb * 4 (weeks) = 280gb = 280000mb</p>
+<p>2973984 / 280000 = 10,6 weeks in total.</p>
+<p>10,6 / 4 = 2,65 so 3 months x $30 = 90 bucks”</p>
+<p><a href="https://www.epidemicsound.com/music/search/" target="_blank" rel="noopener">https://www.epidemicsound.com/music/search/</a></p>
+<p>Can be ripped. Some tracks there will be a subject to rule out due to bleeding. Plenty of genres. Might be good for diverse dataset.</p>
+<p><a href="https://bleep.com/stream/stems" target="_blank" rel="noopener">https://bleep.com/stream/stems</a></p>
+<p>Looks like official stems for sale. ~45 songs in total.</p>
+<p><strong>FullSOL</strong> (only for premium users; min. 200EU for year)</p>
+<p><a href="https://forum.ircam.fr/projects/detail/fullsol/" target="_blank" rel="noopener">https://forum.ircam.fr/projects/detail/fullsol/</a></p>
+<p>19,91 GB of audio samples. No percussion.</p>
+<p>Instruments: Bass Tuba, Horn, Trombone, Trumpet in C, Accordion, Harp, Guitar, Violin, Viola, Violoncello, Contrabass, Bassoon, Bb Clarinet, Flute, Oboe, Alto Saxophone</p>
+<p>(jarredou has it)</p>
+<ul class="dash">
+<li>IV otuA tfehT dnarG Layers and stems</li>
+</ul>
+<p><a href="https://imgur.gg/f/nxehoDV" target="_blank" rel="noopener">https://imgur.gg/f/nxehoDV</a> (actually no one checked what's exactly inside)</p>
+<p><strong><em>Vocals/speech</em></strong></p>
+<p><strong>MedleyVox dataset </strong>(for separating different singers)<strong> </strong>of which they refrain from releasing the model for (and Cyrus eventually did it single-handedly):</p>
+<p><a href="https://github.com/CBeast25/MedleyVox" target="_blank" rel="noopener">https://github.com/CBeast25/MedleyVox</a> (13 different singing datasets of 400 hours and 460 hours of LibriSpeech data for training)</p>
+<p><a href="https://zenodo.org/record/7984549" target="_blank" rel="noopener">https://zenodo.org/record/7984549</a></p>
+<p>k_multisinger (data folder struct reconstructed to male/female subfolder only. and not includes labels)</p>
+<p>for train RoFormer Chorus male/female separator:</p>
+<p><a href="https://drive.google.com/file/d/18evyY82ec4IdNT2z8q76zm30EWhfc-9j/view?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/file/d/18evyY82ec4IdNT2z8q76zm30EWhfc-9j/view?usp=sharing</a></p>
+<p>k_multitimbre a.k.a. K_multitembre (Original Folder Struct):</p>
+<p><a href="https://drive.google.com/file/d/1Ic4P8gCGwbLshR118N8V3tbAU-D9Us-i/view?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/file/d/1Ic4P8gCGwbLshR118N8V3tbAU-D9Us-i/view?usp=sharing</a></p>
+<p>Potentially more here:</p>
+<p><a href="https://sites.google.com/site/shinnosuketakamichi/home" target="_blank" rel="noopener">https://sites.google.com/site/shinnosuketakamichi/home</a></p>
+<p>Be aware that the only one MedleyVox dataset which remains unobtainable to this day is TONAS, but it’s small, esp. compared to the Korean datasets. Besides this one, queer and Cyrus have them all on our Discord, but they’re huge. Ksinger and Ktimbre take ~300GB unzipped for both.</p>
+<p>ChoralSynth dataset</p>
+<p><a href="https://zenodo.org/records/10137883" target="_blank" rel="noopener">https://zenodo.org/records/10137883</a></p>
+<ul class="dash">
+<li>screaming, cheering, applause, whistling, mumble, etc... dataset by jarredou’s (@rigo2) “collected from all the sources I've found, to help model creation:</li>
+</ul>
+<p>+5000 stereo wav files, 44100hz</p>
+<p>~37 hours of audio data”</p>
+<p>Hit him on Discord for the link</p>
+<ul class="dash">
+<li>”Ultimate <strong>laugh</strong> tracks for sitcoms, game shows, talk shows, and comedy projects (available on Amazon Music and Apple Music (<a href="https://mega.nz/file/1Nsh1YZa#laCLTYV1Rx_LpMQX63hT4hk_76ajw0sOLrVfqjLt42Y" target="_blank" rel="noopener">ripped</a>, YT upload has similarly looking spectrograms)</li>
+<li>Laughter-Crowd Dataset #2.zip <a href="https://terabox.com/s/1xLuZWvpGX0LTQypO1p7u_g" target="_blank" rel="noopener">https://terabox.com/s/1xLuZWvpGX0LTQypO1p7u_g</a></li>
+<li>There is 768.44 GB of K-pop stems somewhere in the wild (maybe ask .mikeyyyyy)</li>
+</ul>
+<p>Gabox <a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/blob/main/docs/dataset_types.md#type-4-musdb-aligned" target="_blank" rel="noopener">type 4</a> karaoke dataset V2 (21GB)</p>
+<p>(thanks dca100fb8)</p>
+<p><a href="https://gofile.io/d/bUkLAE" target="_blank" rel="noopener">https://gofile.io/d/bUkLAE</a></p>
+<p>“Some vocals have inst bleed, if someone is willing to help it'd be much appreciated (...)</p>
+<p>my dataset "other" folder vocals are private”</p>
+<ul class="dash">
+<li>dca100fb8’s WIP Karaoke dataset (30.2GB, 674 pairs)</li>
+</ul>
+<p>New re-up: <a href="https://gofile.io/d/khmSN6" target="_blank" rel="noopener">https://gofile.io/d/khmSN6</a></p>
+<p>“I apologize for the mistakes in this dataset, there ARE errors like duplicate songs, BVinsts without vocals at all, or LV stems with noise/bleed, or even low quality files, if someone is able to clean this dataset, it would be appreciated. Also I'm aware it has double leads (double stack - 2 lead vocals sang together in mono center channel, layered) which prob shouldn't be kept in the data as it could confuse the AI, while other songs from the list clearly separate lead vocals (thanks gilliaan for noticing), thank you for your comprehension”</p>
+<ul class="dash">
+<li>RawStems</li>
+</ul>
+<p><a href="https://huggingface.co/datasets/yongyizang/RawStems" target="_blank" rel="noopener">https://huggingface.co/datasets/yongyizang/RawStems</a> (DL)</p>
+<p><a href="https://github.com/yongyizang/music-source-restoration/blob/main/preprint.pdf" target="_blank" rel="noopener">https://github.com/yongyizang/music-source-restoration/blob/main/preprint.pdf</a> (paper)</p>
+<p>“A dataset annotation of 578 songs with unprocessed source signals organized into 8 primary and 17 secondary instrument groups, totaling 354.13 hours. To the best of our knowledge, RawStems is the first dataset that contains unprocessed music stems with hierarchical categories”.</p>
+<ul class="dash">
+<li><a href="https://sonovox.ai/products/demo-vocal-dataset" target="_blank" rel="noopener">https://sonovox.ai/products/demo-vocal-dataset</a></li>
+</ul>
+<p>“A free demo pack — 50 full vocal stem packs, <strong>dry </strong>WAV, AI-ready. Completely free to download”.</p>
+<p><strong>DnR </strong>(speech, music, effects)</p>
+<p><em>Divide and Remaster v3: Multilingual Validation &amp; Test Set</em></p>
+<p><a href="https://zenodo.org/records/12658755" target="_blank" rel="noopener">https://zenodo.org/records/12658755</a></p>
+<p>“but there are a bunch of other versions of v3 for specific languages, I'm not sure what is the difference.</p>
+<p>There are separate versions for English, Spanish, French, etc.</p>
+<p><a href="https://zenodo.org/communities/opencass/records?q=&amp;l=list&amp;p=1&amp;s=10&amp;sort=newest=" target="_blank" rel="noopener">https://zenodo.org/communities/opencass/records?q=&amp;l=list&amp;p=1&amp;s=10&amp;sort=newest=</a>”</p>
+<p>In fact, you can train on validation too, but it’s not necessary anymore as the dataset was published already:</p>
+<p><a href="https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Getting-the-Dataset" target="_blank" rel="noopener">https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Getting-the-Dataset</a></p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../datasets-training/"><small>Previous</small>Datasets and training</a><a class="next" href="../../datasets-training/sfx-datasets/"><small>Next</small>SFX datasets</a></nav>
+      </div>
+      <aside class="toc" id="toc"></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

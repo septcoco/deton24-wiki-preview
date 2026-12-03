@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Phantom center and mid channel extraction · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="best-models/phantom-center">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details open><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node active" href="../../best-models/phantom-center/" aria-current="page">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../best-models/">Best models</a> <span class="sep">/</span> <span class="cur">Phantom center and mid channel extraction</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="phantom-center-and-mid-channel-extraction">Phantom center and mid channel extraction</h1>
+<p>Similarity/Phantom Center/Mid channel Extractor</p>
+<p>“It extracts the phantom centre. I.e. what you hear as being in front of you in stereo audio” “Very useful for older mixes. Like 60s songs with hard panning”.</p>
+<p>“It exports what feels like it is in the center, so all the effects like reverb, delay, wide synths, panned drums all go to the wide stem”</p>
+<p>Current models are better than what EQs and some phantom center plugins allow (<a href="https://mvsep.com/quality_checker/entry/9890" target="_blank" rel="noopener">metrics</a> of the Bertom plugin (jarredou), which is claimed to have decorrelated sides - Sam Hocking).</p>
+<p>As for gilliaan’s models: “All of them sound way more natural than the algorithms we have, and are now my go to for anything regarding center and similarity extraction.”<br>“Audacity [or Ableton] can't do the job, it sounds more full but it's definitely not precise, it's not isolating the true center from a mathematical perspective. (...) No DSP algorithm can truly isolate the center” - gilliaan</p>
+<p>You would think: "Oh, If I extract the center channel, then the model has less audio to dig through, and the desired stem (vocals or bass or whatever) is overlapping with less useless audio and therefore is more audible, cleaner sounding. Therefore separation will be better, YAY!"</p>
+<p>But this stopped being the case for well over 2 years now” and since the release of modern models like BS-Roformers, BS-Roformer SW, or fine-tuned Demucs bass model on MVSep - Vinctekan</p>
+<p>Other working use cases described later below under the old models section by Vinctekan.</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1uWOC4XtIYHila7OeuX4N13RFBT4ZN9Dh4TfFQbS9R0M/edit?usp=sharing" target="_blank" rel="noopener">Metrics of various models by gilliaan</a> | <a href="https://mvsep.com/quality_checker/leaderboard/phantom_center/" target="_blank" rel="noopener">MVSep laderboard</a></p>
+<p>(evaluation for phantom center models was later added on MVSep)</p>
+<p>Most important for that kind of model are two metrics “bleedless and aura_mrstft,</p>
+<p>Why is bleedless the most important?</p>
+<p>If the side bleeds into the mid, that's a task failure. This is the primary quality indicator.</p>
+<p>aura_mrstft is more perceptually relevant than SDR for musical content imo, so that one too” - gilliaan</p>
+<p><em>The list</em><br><em>(sorted mostly by the best)</em></p>
+<ul class="dash">
+<li><a href="https://github.com/gilliaangilliaan/PhantomSplit/releases/tag/1.0.0" target="_blank" rel="noopener">PhantomSplit</a> by giliaan (centerwide model in an open-sourced software) | <a href="https://mvsep.com/quality_checker/entry/11296" target="_blank" rel="noopener">metrics</a></li>
+</ul>
+<p>“I outdid myself. best phantom center extractor model ever.</p>
+<p>Small windows app that splits a song into a mono center and a wide (side) track. It runs my new BS spatial Roformer v4 model, SDR 21.4 on centerwide.</p>
+<p>Why a software instead of a normal model release: v4 is a modified version of BS-Roformer (i added a spatial head to the architecture), so</p>
+<p>the checkpoint is incompatible with UVR or MSST (yet). The stock BS-Roformer code can't load it, so for now the only way to run it is with my own code, and I packed that into an app so anyone can use it.</p>
+<p>[It] can do a single file, a whole folder, or a folder of stems that it mixes back down, a flat mode, and TTA if you want a bit more quality for 2x the time. highly recommended to check tta on. the installer installs everything for you automatically.” - gilliaan</p>
+<p>“This model is nice at getting backing vocals but not in a karaoke way. It gets like the backing vocals that are kinda buried in the song.</p>
+<p>Like Rihanna's "Work" which the wide stem cleanly catches the male BGV in 2:05-2:10” - squid</p>
+<ul class="dash">
+<li>centerwide_v3 Mel-Roformer duality <a href="https://huggingface.co/gilliaan/CenterWide-Models/resolve/main/MelbandRoformer/gilliaan_melroformer_centerwide_v3.ckpt" target="_blank" rel="noopener">model</a> by gilliaan | <a href="https://huggingface.co/gilliaan/CenterWide-Models/resolve/main/MelbandRoformer/gilliaan_melroformer_centerwide_v3.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://mvsep.com/quality_checker/entry/10390" target="_blank" rel="noopener">metrics</a> | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a>.</li>
+</ul>
+<p>It sounds better than the <a href="../../best-models/phantom-center/">older</a> MDX23C model below, despite worse SDR which:</p>
+<p>“can actually generate frequencies, which is why it scores such a high SDR. But those frequencies don't necessarily reflect the original source material” and it had phasing issues - gilliaan. <a href="https://discord.com/channels/708579735583588363/708580573697933382/1545753910294220830" target="_blank" rel="noopener">More</a>.</p>
+<ul class="dash">
+<li>CenterWide MDX23c dual fullness a.k.a. v2e <a href="https://huggingface.co/gilliaan/CenterWide-Models/resolve/main/MDX23C/gilliaan_mdx23c_centerwide_v2e.ckpt" target="_blank" rel="noopener">model</a> by gilliaan | <a href="https://huggingface.co/gilliaan/CenterWide-Models/resolve/main/MDX23C/gilliaan_mdx23c_centerwide_v2e.yaml" target="_blank" rel="noopener">config</a> | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">MK Colab fork #2</a> |</li>
+</ul>
+<p><a href="https://mvsep.com/quality_checker/entry/10151" target="_blank" rel="noopener">Metrics</a> (the biggest center SDR) | “Trained using 2x more data over v1.</p>
+<p>The best overall, best SDR... best fullness (across SOTAs, not scripts),<br>sounds like it's actually catching center/wide with more precision. It's also less noisy.</p>
+<p>Even better SDR with this config on: batch_size: 16 - overlap: 16 - use_tta: true” - <a href="https://mvsep.com/quality_checker/entry/10152" target="_blank" rel="noopener">metrics</a></p>
+<p>Q: “It leaves some pretty wicked noise with one of my test files”</p>
+<p>A: “the model was only trained on lossless material (you lose a lot of stereo infos when you compress it to mp3, sometimes the stereo can even become mono...)”</p>
+<p>Q: “You filtered the song with my model, then put back both outputs and inverted it to the original?”<br>A: “it's a dual model, meaning there's always going to be some leftover when you do this, both the outputs together don't equal the input (...) if you really don't want this artefact, u can still use v1 which is not a dual model” - gilliaan</p>
+<ul class="dash">
+<li>Ensemble Avg/Avg of SCNet V2 by gilliaan + gilliaan_mdx23c_centerwide_v2e</li>
+</ul>
+<p>SDR center: 19.38, wide: 19.68, <a href="https://mvsep.com/quality_checker/entry/10184" target="_blank" rel="noopener">full metrics</a></p>
+<p>“I find it really good in an ensemble (...) it adds back some fullness and sounds better”</p>
+<p>Out of the four currently evaluated ensembles - it currently holds the highest center SDR (<a href="https://mvsep.com/quality_checker/leaderboard/phantom_center/?sort=center" target="_blank" rel="noopener">click</a>).</p>
+<ul class="dash">
+<li>CenterWide MDX23c V3beta <a href="https://huggingface.co/gilliaan/CenterWide-Models/blob/main/MDX23C/gilliaan_mdx23c_centerwide_v3beta.ckpt" target="_blank" rel="noopener">model</a> (<a href="https://huggingface.co/gilliaan/CenterWide-Models/blob/main/MDX23C/gilliaan_mdx23c_centerwide_v3beta.yaml" target="_blank" rel="noopener">yaml</a>) by gilliaan | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a> by Squid</li>
+</ul>
+<p>“The model sounds like shit that's why i did not make an announcement, melband's v3 is still the best.<br>The only advantage of this model is that it's completely noiseless, since I only used a single subband, but the sound is clearly too muddy and it's also hallucinating frequencies, just like all my other MDX23C models” - gilliaan</p>
+<ul class="dash">
+<li>(old) <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/mdx23c/mdx23c_mid_side_gilliaaan.ckpt" target="_blank" rel="noopener">MDX23c Phantom Center model by gilliaan</a> | <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/blob/main/mdx23c/mdx23c_mid_side_gilliaaan_config.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/deton24/Music-Source-Separation-Training-listra92-fork/blob/main/Music_Source_Separation_Training_%28Colab_Inference%29.ipynb" target="_blank" rel="noopener">MK fixed Colab</a> | <a href="https://github.com/noblebarkrr/mvsepless/" target="_blank" rel="noopener">mvsepless Colab</a> | <a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_zero_gpu" target="_blank" rel="noopener">HF</a> | MVSEP</li>
+</ul>
+<p>This single model below actually turned out to be better than the ensemble suggested earlier below. Recommended settings:</p>
+<p>Overlap 16 with batch_size 16 and TTA</p>
+<p>“It sounds extremely good” - gilliaan. <a href="https://mvsep.com/quality_checker/entry/9895" target="_blank" rel="noopener">Metrics</a>.</p>
+<p>UVR doesn't support batch_size and TTA, only <a href="../../tools/msst/">MSST</a>.</p>
+<p>“You can run this with a 6GB [NVIDIA] VRAM card. I processed the 27 mins test set on a 6GB card using these parameters, only took me 10 mins (...) most models i released were mostly trained on white noise (...) smaller chunk sizes for centerwide models also helps a lot because it doesn't need a big context, it just needs to understand a very simple math task, it's not about audio (...) l’ve tried with bigger chunk_size and it peaked at SDR 16, while this one with smaller [one] peaked at 19.” - gilliaan. So the value in the model’s config was tested to be good enough.</p>
+<ul class="dash">
+<li><a href="../../uvr/manual-ensemble/">Ensemble</a> (Avg) of gilliaan’s<strong> BSv1 + SCNet Dual XL + MDX23C</strong> models “together, and there are literally zero artifacts. Invert both stems against each other and there's no muddiness whatsoever. Separation is at least 98% in my book, that's as close to perfect as I've heard from any of these.</li>
+</ul>
+<p>Use the ensemble and only the ensemble [<a href="https://mvsep.com/quality_checker/entry/9864" target="_blank" rel="noopener">Metrics</a> | <a href="https://drive.google.com/drive/folders/1cMs-53vA40GP30QWc3CbwMx48ARxnqRZ" target="_blank" rel="noopener">examples</a>]. (...)</p>
+<p>“Every single model has its own artifact. But when you throw all three together they cancel each other out completely. Zero artifacts. None.</p>
+<p>(...) Side note: this will probably be one of the best pre-processing tools for vocal extraction too.” - gilliaan</p>
+<p>For all of the models to appear in the Ensemble menu in UVR, you need to edit targets in the yaml to vocals/other.</p>
+<ul class="dash">
+<li>SCNet CenterWide v2 by gilliaan <a href="https://huggingface.co/gilliaan/CenterWide-Models/blob/main/SCNet/gilliaan_scnet_centerwide_v2.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/gilliaan/CenterWide-Models/blob/main/SCNet/gilliaan_scnet_centerwide_v2.yaml" target="_blank" rel="noopener">config</a> (gilliaan_scnet_centerwide_v2) | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>SDR center: 18.17, wide: 18.05, <a href="https://mvsep.com/quality_checker/entry/10183" target="_blank" rel="noopener">full metrics</a>.</p>
+<p>“Better SDR over the previous one, worse SDR than the MDX23C v2e (...)</p>
+<ul class="dash">
+<li>(old) SCNet XL IHF CenterWide Phantom Extraction Dual model by gilliaan</li>
+</ul>
+<p>(<a href="https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/scnet/scnet_mid_side_gilliaaan.ckpt" target="_blank" rel="noopener">Model</a> | <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/blob/main/scnet/scnet_mid_side_gilliaaan_config.yaml" target="_blank" rel="noopener">yaml</a> |  <a href="https://mvsep.com/quality_checker/entry/9843" target="_blank" rel="noopener">Metrics</a> | <a href="https://mvsep.com/quality_checker/leaderboard/phantom_center/" target="_blank" rel="noopener">Leaderboard</a> | <a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY?usp=drive_link" target="_blank" rel="noopener">MK Colab</a>)</p>
+<p>“Sounds fuller, but also less precise than the BS Roformer version, also scores higher SDR than the BS version.</p>
+<p>I recommend using overlap 16 because SCNet is quite noisy.” - gilliaan</p>
+<p>In order to make this model work in UVR, you need to set target instruments to null in the yaml (<a href="https://discord.com/channels/708579735583588363/708580573697933382/1491898853694246923" target="_blank" rel="noopener">ready yamls</a> | <a href="https://drive.google.com/drive/folders/1wL1zeVNpdDeZeq6lJEDN2B3QGzni_HKr" target="_blank" rel="noopener">mirror</a>)</p>
+<p>“while addresses the inconsistencies between the 2 previous models [BS and Mel], it's consistency does not make neither of the 2 models completely obsolete yet. While I'm still in the early stages of testing with this model, I have already encountered one instance where the Mel-Band still preserves the center a little better. Despite that, this is still now my go to model that I will be pointing people towards when asking about Center Channel Extraciton.” - Vinctekan</p>
+<p>gilliaan: “Phantom center single stem extractor trained on a custom synthetic dataset of 2000+ 4 mins songs. This model is trained to isolate only the correlated center content, so hard-panned signals stay in the wide output and don't leak into the center. This model was trained on center and wide, dual model. And is a fullness model.”</p>
+<ul class="dash">
+<li>BS-Roformer Phantom Center extraction <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/bs_roformer/bs_mid_side1_gilliaaan.ckpt" target="_blank" rel="noopener">model</a> v1 | <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/blob/main/bs_roformer/bs_mid_side1_gilliaaan_config.yaml" target="_blank" rel="noopener">yaml</a> by gilliaan (single stem) | MK <a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY?usp=drive_link" target="_blank" rel="noopener">Colab</a> | MVSEP</li>
+</ul>
+<p>In order to make this model work in UVR, you need to delete the whole: mlp_expansion_facfor, skip_connection, use_torch_checkpoint lines from the yaml (<a href="https://discord.com/channels/708579735583588363/708580573697933382/1491898853694246923" target="_blank" rel="noopener">here</a> are ready modified configs)</p>
+<p>"This model was only trained on center. (...)</p>
+<p>it's a lot better than the 2 previous Melband Roformers I've released. BS Roformer understood the task better. The residual stem (wide) sounds good as well, even though it's more on the bleedless side. For reference, we went from 10.2 SDR up to 16.9 SDR. This is a big jump. (...) trained on a custom synthetic dataset of 2000+ 4 mins songs. this model is trained to isolate only the correlated center content, so hard-panned signals stay in the wide output and don't leak into the center” - gilliaan</p>
+<p>Despite much higher SDR than the Mel below “the model generally was so aggressive in removing the stereo signal from the center, that is started taking away from the center channel itself, to the point that on multiple occasions, the center channel would just become COMPLETELY SILENT OUT OF NOWHERE (one example of this is the bass guitar in the center channel for Metallica - The Call of Ktulu).  This was shocking, and it made me switch back to the Mel-Band model on quite a few songs. Despite that, this still became my first choice for center extraction when it came out” - Vinctekan</p>
+<ul class="dash">
+<li>Mel-Roformer dual phantom center model by gilliaan <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/mel_band_roformer/mbr_mid_side_gilliaaan.ckpt" target="_blank" rel="noopener">MonoStereo_Dual_Beta2</a> | <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/blob/main/mel_band_roformer/mbr_mid_side_gilliaaan_config.yaml" target="_blank" rel="noopener">yaml</a> | MK <a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY?usp=drive_link" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>It has better metrics than the beta 1. <a href="https://discord.com/channels/708579735583588363/708580573697933382/1482589903253409982" target="_blank" rel="noopener">More info</a>.</p>
+<p>"Isolates the sides better than every other center extraction model I've tried" - pezz23</p>
+<p>"the model is not good concerning the center stem" - gilliaan</p>
+<p>“While it may not have been the most aggressive at separating side channel audio from the center channel, it was really good at preserving the center channel without it bleeding into the side stem. Despite the low metric's, that is what made it special for me, and why I still do at least 1 run on every new audio.” - Vinctekan</p>
+<p>Usage description in beta1 section later below.</p>
+<p>Not sure if it's beta 2 or 1 at this point. the<a href="https://huggingface.co/gilliaan" target="_blank" rel="noopener"> new gilliaan repo</a> has completely different hash for both v1 and v2 MBR models, but both are 870MB.</p>
+<p>Judging by config changes, it’s also a duality model, but with changes to only stem names (mid instead of center and wide instead of side).<br>Both v1 and v2 derived from the same old Mel-Band-Roformer-MonoStereo-Duality gilliaan repo folder. There weren’t more Mel models than v1 and v2, and also besides duality, so maybe the linked one was just reprocessed lightly for some reasons to just work with mvsepless better like the modified config. I assume it’s v2, but if you want the current Mel Beta 2 in the new repo, it’s <a href="https://huggingface.co/gilliaan/CenterWide-Models/resolve/main/MelbandRoformer/gilliaan_melroformer_centerwide_v2.ckpt" target="_blank" rel="noopener">here</a> (<a href="https://huggingface.co/gilliaan/CenterWide-Models/blob/main/MelbandRoformer/gilliaan_melroformer_centerwide_v2.yaml" target="_blank" rel="noopener">yaml</a>).</p>
+<ul class="dash">
+<li>gilliaan BS-Roformer <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/bs_roformer/bs_mid_side2_gilliaaan.ckpt" target="_blank" rel="noopener">model</a> v2 | <a href="https://huggingface.co/noblebarkrr/mvsepless_resources/blob/main/bs_roformer/bs_mid_side2_gilliaaan_config.yaml" target="_blank" rel="noopener">yaml</a> Phantom Center extraction (single stem) | <a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY?usp=drive_link" target="_blank" rel="noopener">MK Colab</a><br>You might try out using <a href="../../tools/msst/">MSST</a> instead of UVR. We had at least one <a href="https://discord.com/channels/708579735583588363/1497588126736974036/1499700186497421362" target="_blank" rel="noopener">report</a> with this model that UVR gave more bleeding despite using the same settings.</li>
+</ul>
+<hr>
+<p><em>Older models</em></p>
+<p><em>(should be outperformed by the above)</em></p>
+<ul class="dash">
+<li>(old) gilliaan_MonoStereo_Dual_Beta1 Mel-Roformer <a href="https://huggingface.co/gilliaan/CenterWide-Models/blob/main/MelbandRoformer/gilliaan_melroformer_centerwide_v1.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/gilliaan/CenterWide-Models/blob/main/MelbandRoformer/gilliaan_melroformer_centerwide_v2.yaml" target="_blank" rel="noopener">yaml<del> </del></a></li>
+</ul>
+<p>It has much higher SDR and aura_mrstft than the 71.99 below, with a bit lower bleedless.</p>
+<p>“Phantom center dual extractor (...) trained to isolate only the correlated center content, so hard-panned signals stay in the side output and don't leak into the center. (...) [And for]</p>
+<p>Hard-panned correlated signal: The same signal in mid and in side, but the side version is hard-panned 100% to one channel (L or R). This represents mono recordings doubled to one side. very common in 60s music and some modern productions with somewhat panned frequencies.</p>
+<p>When mid.flac and side.flac contain the same signal but the side version is hard-panned to one channel only, the model outputs mid fullness of ~97 (everything dumped into mid) and side SDR near 0. It treats the correlation as a signal to route everything to center, ignoring the spatial asymmetry entirely. (...).</p>
+<p>Bleedless/Fullness are on the same level.</p>
+<p>On my validation set it scores higher SDR than what's currently out there.</p>
+<p>Training insights</p>
+<p>“SCNet v1 was a finetune of SCNet XL IHF, mdx23c v1 was also a finetune, turns out fine-tuning ain't really working out for the task, I do like to train from scratch because I have a 5000 tracks dataset, and I don't want the model to inherit something bad from the original model in fine-tuning, ofc it takes a bit more time but it definitely gives better metrics” - gilliaan</p>
+<p>Vinctekan write-up about phantom center (<a href="https://discord.com/channels/708579735583588363/708912597239332866/1490411266257322134" target="_blank" rel="noopener">full</a>):</p>
+<p>My proposed solution:</p>
+<p>“Mix and match between the 3 models [BS/Mel/SCNet] to maximize the center/wide stem to your liking. This will require either ensembling the 3 outputs, or even better: editing and mixing the best results by hand in order to create your own Center or Wide SUPERSTEM. (...)</p>
+<p>Here are my observations:</p>
+<ul class="dash">
+<li>The quality of separation for the center audio, depends a lot on the general VOLUME of the center audio.</li>
+<li>If it's loud in the mix, it works marvelously.</li>
+<li>However, the quieter it gets, the separation quality drops with it. This has always been the general pattern with audio separation models of any kind: If it's loud, the separation quality is high, if it's quiet, the quality is low. These center extraction models, are no different.”</li>
+</ul>
+<p>More use cases for these models:</p>
+<p>“- Similarity extraction</p>
+<ul class="dash">
+<li>Similarity between channels from a Dolby Atmos/Surround release of a song/album (example: Metallica - 72 Seasons, Black Album)</li>
+<li>Similarity between a remaster/remix/re-recording of a song/album and it's original version (example: Meshuggah - Nothing album)</li>
+<li>If there is a copy and pasted stem inside a song, whether it's in a verse/chorus. If the 2 instances of the duplicated parts are lined up, 1st instance on the left, 2nd instance on the right. Then it makes for very good similarity extraction, and it handles even quiet similarity way better than traditional center channel extraction somehow. While it's not immune to the "quiet = poor quality" problem, it handles it objectively better. (example: Dragonforce, these guys would've definitely stopped being a band after Sonic Firestorm if copy+paste didn't exist in a DAW)” - Vinctekan</li>
+<li>2048 MDX23C <a href="https://drive.google.com/drive/folders/1KHEnvsrvvIDlO-pBT-Hw8UKKebpJCyTe?usp=sharing" target="_blank" rel="noopener">models</a> by wesleyr36/drypaintdealerundr | <a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/issues/1#issuecomment-2417116936" target="_blank" rel="noopener">info</a></li>
+</ul>
+<p>The 71.99 model variant has currently the biggest measured bleedless metric.</p>
+<p>Can be used on MVSEP (in Experimental section) and x-minus.pro (option Extract backing vocals) or using ZFTurbo inference CML <a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/" target="_blank" rel="noopener">code</a> (it doesn’t work in the OG MDX23C inference code and in UVR).</p>
+<p>“This model is similar to the Center Channel Extractor effect in Adobe Audition or Center Extract in iZotope RX [and Audacity/Bertom], but works better.</p>
+<p>Although it does not isolate vocals, it can be useful.” Aufr33</p>
+<p>“The main thing I trained it for was to be used in a similarity extractor, since the original also used an AI model</p>
+<p>The steps for that being:</p>
+<p>1. Take the L channel from Audio_1 and the L channel from Audio_2 and merge them into a stereo file.</p>
+<p>2. Run that through the model</p>
+<p>3. Repeat for R channels</p>
+<p>4. Merge the L and R channels back together, and you have the similarity, assuming the audio files were perfectly aligned.”<br>It was trained in a period of 6 days on Quadro RTX 4000</p>
+<p>“Some bits were better on the model, others on [the] Audacity's [Vocal and Center Isolation feature]”</p>
+<ul class="dash">
+<li>Dry Paint Dealer Undr (a.k.a. wesleyr36)</li>
+</ul>
+<p>HTDemucs Similarity/Phantom Centre Extraction model:</p>
+<p><a href="https://drive.google.com/drive/folders/10PRuNxAc_VOcdZLHxawAfEdPCO6bYli3?usp=sharing" target="_blank" rel="noopener">GDrive</a> / <a href="https://huggingface.co/jarredou/HTDemucs_Similarity_Extractor_by_wesleyr36/tree/main" target="_blank" rel="noopener">HF</a> (mirror) / <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> (it tends to be more “correct” in center extraction than the MDX23C model below)</p>
+<p>That Demucs model won’t work with UVR giving bag_num error even with the yaml prepared in the same way as for Inagoy Drumsep and after renaming ckpt to th (it’s probably because it needs ZFTurbo inference code it was trained with).</p>
+<ul class="dash">
+<li>SCNet Similarity/Phantom Centre Extraction model by Dry Paint Dealer Undr</li>
+</ul>
+<p><a href="https://drive.google.com/drive/folders/1CM0uKDf60vhYyYOCg2G1Ft4aAiK1sLwZ?usp=sharing" target="_blank" rel="noopener">https://drive.google.com/drive/folders/1CM0uKDf60vhYyYOCg2G1Ft4aAiK1sLwZ?usp=sharing</a></p>
+<p>"one thing with SCNet.</p>
+<p>If you process the song twice, once with the phase inverted, re-invert the phase and then mix together you will cancel most of the noise" - dry paint dealer</p>
+<p>“overlap &gt;2 also helps improve the buzzing noise, but vocal residues not so much" - becruily</p>
+<ul class="dash">
+<li>Melband Roformer Similarity/Phantom Centre Extraction <a href="https://drive.google.com/drive/folders/1uJP5OQuChCQVY4CVB1Ju3nxBskE-dYzy?usp=sharing" target="_blank" rel="noopener">models</a> (beta) + LoRA<br>by wesleyr36/drypaintdealerundr</li>
+</ul>
+<p>“results are relatively clean but sound a bit filtered at times, comes with 2 LoRA checkpoints for frazer's <a href="https://github.com/fmac2000/Music-Source-Separation-Training-Models/tree/lora" target="_blank" rel="noopener">LoRA repo</a>”</p>
+<ul class="dash">
+<li>SCNet difference/sides models by Dry Paint Dealer Undr <a href="https://drive.google.com/drive/folders/1ZSUw6ZuhJusv7HE5eMa-MORKA0XbSEht?usp=sharing" target="_blank" rel="noopener">DL</a></li>
+<li>Two BS-Roformer Phantom Center/Similarity extraction models by drypaintdealerundr - previously unreleased from some training sessions from September or October 2025. <a href="https://drive.google.com/drive/folders/1jSQ3FdbQOjC6PnIWmqMByPmlK482iAKT?usp=sharing" target="_blank" rel="noopener">DL</a></li>
+</ul>
+<p>a) 12.95 ep52 “deg_tweaks”</p>
+<p>b) 14.33 ep25</p>
+<p><em>VR6 models don’t work in UVR:</em></p>
+<ul class="dash">
+<li>iter41_l1_loss <a href="https://drive.google.com/file/d/12xKwmRpig-dGdHJoPLM2oV9LniWWC0MR/view?usp=sharing" target="_blank" rel="noopener">model</a> for <a href="https://github.com/tsurumeso/vocal-remover/releases" target="_blank" rel="noopener">VR v6.0.0b4</a> - similarity/phantom centre extractor by wesleyr36/drypaintdealerundr,</li>
+</ul>
+<p>“I think this arch makes for a much better similarity extractor</p>
+<p>(make sure to use the complex flag when running this model --complex or -X)”</p>
+<p>Compared to MDX23C models below, VR6 ones were trained on a limited dataset, but they can still perform better.</p>
+<ul class="dash">
+<li>4096 <a href="https://drive.google.com/drive/folders/1RMkUa6iMvJ0gW0LIMq_OofGiZDA5snKK?usp=sharing" target="_blank" rel="noopener">model</a> for <a href="https://github.com/tsurumeso/vocal-remover/releases" target="_blank" rel="noopener">VR v6.0.0b4</a> by wesleyr36/drypaintdealerundr (it should perform better than the MDX23C 2048 model below)</li>
+</ul>
+<p>“must be run not only with -X or --complex but also --n_fft 4096 --hop_length 2048 or -f 4096 -H 2048”</p>
+<p>VS 2048 - “pros: less bleed</p>
+<p>cons: less complete results as a similarity extractor</p>
+<p>it seems to benefit from running the centre channel results back through the model for more complete results just like the original similarity extractor for more complete results although with the trade-off of more bleed</p>
+<p>you end up with overall more bleed than the other model but with even more complete results”</p>
+<p>Usage for <a href="https://github.com/tsurumeso/vocal-remover/releases" target="_blank" rel="noopener">VR v6.0.0b4</a>:</p>
+<p><code>python inference.py -i path/to/an/audio/file --gpu 0 -P path/to/model.pth -X -f 4096 -H 2048 -o folder/you/wish/to/save/to</code><br>you can just drag a file/folder into the terminal/CMD to get the path too if that's more convenient</p>
+<p>The command for Nvidia GPU, but CPU inferencing should be possible too.</p>
+<ul class="dash">
+<li>Mel-Roformer de-reverb by anvuew (a.k.a. v2/19.1729 SDR) | <a href="https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/main/dereverb_mel_band_roformer_anvuew_sdr_19.1729.ckpt" target="_blank" rel="noopener">DL</a> | <a href="https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/main/dereverb_mel_band_roformer_anvuew.yaml" target="_blank" rel="noopener">config</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | MVSEP</li>
+</ul>
+<p>(it can serve also as a phantom center model, removing sides)</p>
+<ul class="dash">
+<li>Older VR model by HV Colab (Colab fixed 16.02.24)</li>
+</ul>
+<p><a href="https://colab.research.google.com/drive/1WP5IjduTcc-RRsvfaFFIhnZadRhw-8ig?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/1WP5IjduTcc-RRsvfaFFIhnZadRhw-8ig?usp=sharing</a></p>
+<p>Don’t forget to click cell with dependencies after mounting</p>
+<p>If you want to use the repo locally, use just this <a href="https://drive.google.com/drive/folders/1PUYK2QDT8moe6EOugDu0kROV11XlZjnx?usp=sharing" target="_blank" rel="noopener">fix</a></p>
+<p>"If you have two language track it'll remove the vocals, but not its adlibs"</p>
+<p>"It works like invert but instead of mixing the inverts together, it removes the difference and leaves the ones that sound the same"</p>
+<p>It uses a specifically trained model on 100 pairs.</p>
+<ul>
+<li>Sadly, “It's like a downgrade of Audacity Vocal and Center Isolation feature” - it’s muddier
+</li></ul>
+<p>Audacity can be used in browser at:</p>
+<p><a href="https://wavacity.com/" target="_blank" rel="noopener">https://wavacity.com/</a></p>
+<p>The option in version prior 3.5.0 is located in:</p>
+<p>Effect&gt;Special&gt;Vocal Reduction and isolation</p>
+<p>on 2.x: Effect&gt;Vocal Reduction and isolation (at the very bottom)</p>
+<p>3.5.0 or later: downloadable as Nyquist plugin from <a href="https://plugins.audacityteam.org/nyquist-plugins/effect-plugins/filters-and-eq#vocal-reduction-and-isolation" target="_blank" rel="noopener">here</a></p>
+<p>“Adobe Audition works similarly, but you can actually tweak a lot of settings. But the difference is pretty much non-existent. Or any better for that matter. Similar way. Even with Audacity, Adobe Audition, and PEEL [3d Audio Visualize], we are still not quite there yet.</p>
+<p>Currently, Audacity, and maybe Waves Stereo Center plugin have the best capabilities, but they still aren't perfect.” Vinctekan</p>
+<p>Sadly, it turns out that all the three solutions can sound worse than current models for the use case of getting rid of dubbing in movies.</p>
+<p>It can be used with window size 768 on CPU as well. Probably the lowest supported for GPU is 272 (352 was set, and 320 is possible too), but probably it won't change here much.</p>
+<p>One of the use cases of Audacity method to get lead vocals (in 2021) was by obtaining e.g. main vocals from vocal or BVE model, and processing that stem with these settings:</p>
+<p>Audacity&gt;Effect&gt;Vocal reduction and isolation&gt;</p>
+<p>on action, make it Isolate Center</p>
+<p>Strength: 1.1 or 1.6</p>
+<p>Then click OK. That effect must go on the vocal part. If you use center isolation, low/high cut will be ignored</p>
+<p>“Q: wouldn’t it be possible to extract anything that is panned to a specific point yk like extract anything that is panned 100% exactly, or anything that is panned 80% or 50% etc, would that not be possible?</p>
+<p>A: Mashtactic does that since almost 20 years now (coupled with dynamics and EQ filtering)</p>
+<p><a href="https://www.youtube.com/watch?v=0lDAY0va4VE" target="_blank" rel="noopener">https://www.youtube.com/watch?v=0lDAY0va4VE</a></p>
+<ul class="dash">
+<li>zplane has released a clone recently, but it doesn't have the transient/sustain filtering iirc” (isling/jarredou)</li>
+<li>Also, you can use: AudioSourceRE RePAN for center extraction as well (IntroC)</li>
+<li>Or less complex donationware: Bertom Phantom Center (sometimes it’s better, sometimes worse than the Dry's MDX23C model). <a href="https://mvsep.com/quality_checker/entry/9890" target="_blank" rel="noopener">Metrics</a><br>“claims to not use basic mid/side processing to extract the center so probably uses decorrelation on the sides instead of mid/side processing which by its nature negatively correlates them. The net result of Bertom is the sides are decorrelated from the center and so are maintained more strongly in the stereo field.” - Sam Hocking</li>
+</ul>
+<p>“I've used it in mixes to help carve out some low-end centre channel space” -drypaintdealerundr</p>
+<ul class="dash">
+<li><a href="https://aom-factory.jp/products/stereo-imager-d/" target="_blank" rel="noopener">AOM Stereo Imager D</a> “turn off auto-gain &amp; turn down center”</li>
+<li><a href="https://github.com/junh1024/junh1024-Documents/blob/master/Audio/How%20to%20extract%20Backing%20Vocals.md#fft-imaging-extract-out-of-phase" target="_blank" rel="noopener">Reaper guide</a><br>- TrueMidSide plugin by Raising Jake Studios</li>
+<li>Leapwing CenterOne - worse center SDR than Bertom; “full sounding but in other ways [than models]” - gilliaan; might be feasible for mastering - Rongo</li>
+</ul>
+<p>Fender Studio Pro Phantom Center - “it's like a hidden feature. You can to go to the add inserts section, add a splitter and have it be a 3 channel sides splitter, this will separate left right and center” - straturkoise</p>
+<p><em>Hints on using similarity models</em></p>
+<p>Q: “Hi there! I have a question regarding audio separation in movies. I have an old movie with a stereo track in English, and a mono (!) track in French. I couldn't for the life of me find anything better than mono for my native language, which is a shame (even a source with supposedly stereo French is actually mono, you hear it right away).</p>
+<p>So I'm willing to try and use the English track to reinject some stereo in the background, to widen the music and sfx at least (the voices being centered don't bother me). i.e. I could separate the voices from the rest in both languages, then mix the French voices with the English sfx and music. Whatever artifacts remaining could blend enough that it wouldn't be noticeable... Maybe...</p>
+<p>How would you guys go about it? I've used UVR in the past but only on music, not movies – and it was months ago. Also my GPU is old (Nvidia GTX 970 with 4 GB VRAM) so this might be a limitation. Thanks for any advice you can give me!”</p>
+<p>A: “If the French rip is a downmix between stereo channels, then you don't have to separate dialogue in the French rip.  Only separate the vocals in the English version, encode it to mid/side, replace the mid channel with the French rip, decode back to stereo, and you're done. English vocal separation will get rid of the stereo bits from the side channel, so you won't be hearing both languages at once. Obv you have to align the sources too, which can be tricky if there are any changes in timing between the versions. If the French rip is only a single channel from stereo source, then do your way of isolating both languages.</p>
+<p>Instead of using your own GPU you can send your audio file to <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab </a>and use smth like Mel-Roformer v1e with default settings.” (introC)</p>
+<p>Q: What difference do you mean with "a downmix between stereo channels" and "a single channel from source stereo"? It seems the same thing to me but I may be missing sth obvious.</p>
+<p>A: A single channel is either left or right, downmix is an average of left and right</p>
+<p>Q: Then I guess what I have is a downmix?</p>
+<p>A: Not sure, you need to check. I can check if you want, sent the English and mono audio. But basically, align the tracks, downmix the English track and check for null when mixing with the French mono track. If it isn't null, then it's not a downmix (or the audio tracks have other differences)</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../best-models/separating-people/"><small>Previous</small>Separating people in a recording</a><a class="next" href="../../best-models/multi-stem/"><small>Next</small>4-6 stems</a></nav>
+      </div>
+      <aside class="toc" id="toc"></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

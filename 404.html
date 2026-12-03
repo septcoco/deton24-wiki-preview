@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Page not found · deton24's guide (wiki preview)</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #fff; color: #0f172a;
+         font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  @media (prefers-color-scheme: dark) { body { background: #0f121a; color: #f3f5f7; } }
+  main { max-width: 440px; padding: 24px; text-align: center; }
+  h1 { font-size: 26px; margin: 0 0 10px; }
+  p { color: #64748b; line-height: 1.6; }
+  a { color: #15803d; font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Page not found</h1>
+  <p>This address is not part of the wiki preview.</p>
+  <p><a id="home" href="/">Go to the home page</a></p>
+</main>
+<script>
+  // GitHub project sites live under /<repo>/, so the home page is the first path segment there.
+  var parts = location.pathname.split('/').filter(Boolean);
+  if (/\.github\.io$/i.test(location.hostname) && parts.length) document.getElementById('home').href = '/' + parts[0] + '/';
+</script>
+</body>
+</html>

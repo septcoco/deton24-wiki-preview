@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>De-reverb · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="restoration/de-reverb">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details open><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node active" href="../../restoration/de-reverb/" aria-current="page">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../restoration/">Restoration</a> <span class="sep">/</span> <span class="cur">De-reverb</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="de-reverb">De-reverb</h1>
+<ul class="dash">
+<li><a href="https://huggingface.co/gilliaan/Stem-Separation-Models/resolve/main/DeEffect/BandSplitRoformer/gilliaan_bsroformer_deeffect_v1beta.ckpt" target="_blank" rel="noopener">gilliaan_bsroformer_deeffect_v1beta</a> | <a href="https://huggingface.co/gilliaan/Stem-Separation-Models/resolve/main/DeEffect/BandSplitRoformer/gilliaan_bsroformer_deeffect_v1beta.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">Colab</a> | <a href="https://mvsep.com/home?sep_type=138" target="_blank" rel="noopener">MVSEP</a> | <a href="https://nextgen.uvronline.app/experimental/#model=bs_roformer_deeffect_gilliaan_v1beta" target="_blank" rel="noopener">uvronline</a></li>
+<li>anvuew BS-Roformer dereverb 22.5050 (dereverb_bs_roformer) a.k.a. “DeReverb stereo by anvuew” on MVSep or” | <a href="https://huggingface.co/anvuew/dereverb_bs_roformer/tree/main" target="_blank" rel="noopener">DL</a> | uvronline. New 2026 model. Probably the best for now.</li>
+</ul>
+<p>“Very interesting model, sounds like the Mel-Roformer one, but even more aggressive, it's good” it works on “reverb effect on vocals” at least - isling</p>
+<p>“Sounds cleaner than the `mono sdr 20.4029` one” - rainboomdash</p>
+<p>“The dataset is the same as Mel, all reverb is generated by VST plugins and includes Waves IR1 presets. So it depends on whether you consider IR1 to be room reverb” - anvuew</p>
+<p>“anvuew fixed an issue that was causing it to not perform as well as it could - an alignment bug during training (...)</p>
+<p>I guess the one labeled "mono" was also after the bug was fixed” - rainboomdash</p>
+<ul class="dash">
+<li>Mel-Roformer de-reverb by anvuew v2 (a.k.a. 19.1729 SDR) | <a href="https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/main/dereverb_mel_band_roformer_anvuew_sdr_19.1729.ckpt" target="_blank" rel="noopener">DL</a> | <a href="https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/main/dereverb_mel_band_roformer_anvuew.yaml" target="_blank" rel="noopener">config</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | MVSEP<br>Former best de-reverb model.</li>
+</ul>
+<p>“anvuew's models can remove reverb effect only from vocals, “captures early reflections a little”. Old FoxyJoy's model works with a full track [regular songs].”</p>
+<p>“sort of reminds of RX11 dialogue dereverb results but doesn't destroy singing voices”<br>“perfect for rvc”<br>Both BS and Mel variant “will also remove harmonies or vocal effects that are not in the center channel.”<br>“it works sort of like <a href="../../best-models/phantom-center/">that</a> phantom center model, removing sides basically”<br>Sometimes "noreverb" stem might get empty (e.g. on MVSEP, but similar issues was fixed already once there).</p>
+<p>“reminds me of the equivalent de-reverb MDX model (...) cleaner in some ways, though slightly more filtered and aggressive.”</p>
+<p>“it's EXTREMELY aggressive, like very aggressive, it seems kinda muddy at a lot of parts, almost NO reverb bleed, it also caught so many effects and removed them (good thing) which is actually insane! I also noticed that when it gets breathy or like it has falsetto, it seems to remove a lot of it, it's very weird at the breathy-ish parts of it lol, will be using this mainly if there are heavy vocal effects I want removing” - isling<br>In fact, it was “fine-tuned from Kim's Mel” - anvuew.</p>
+<p>To make 19.1729 work with UVR, delete “linear_transformer_depth: 0” from the YAML file, copy the model to MDX_Net_Models and config to model_data\mdx_c_configs.</p>
+<ul class="dash">
+<li>Dango Reverb Remover - <a href="https://tuanziai.com/en-US/de-reverb" target="_blank" rel="noopener">click</a> (“it's very similar to [RX11] dialogue isolate good/real-time set to 5. Yeah, it's like listening to the same inference files” John; probably also works in mono, you can get 30 seconds for free) but for other purposes, even older FoxyJoy’s models can give better results</li>
+</ul>
+<p>Other models than the Dereverb Room below “tend to be more aggressive. But if they aren't working, add some reverb to your input file (make sure the reverb you add is stereo and at least roughly matches the character of the original reverb). That should trick the model into giving you a drier signal. The louder your added reverb is, the more aggressive the separation will be, so it's kind of a trade-off and takes some trial and error” - Musicalman</p>
+<ul class="dash">
+<li>anvuew BS-Roformer Dereverb Room <a href="https://huggingface.co/anvuew/dereverb_room" target="_blank" rel="noopener">model</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | MVSEP<br>(doesn’t work in UVR - it's a mono model, use <a href="../../tools/msst/">MSST</a>, if you have stereo errors using MSST on stereo files, update MSST [git clone and git pull commands] or see instructions later below.</li>
+</ul>
+<p>“Specifically for mono vocal room reverb.” as most vocals are recorded in mono.</p>
+<p>In most cases, it only decreases the reverb from the room, and doesn't remove it entirely, but there are exceptions. On songs, it can only decrease it.</p>
+<p>Not that long inference compared to other Roformers.</p>
+<p>“Really liking the fullness in the no reverb stem. Virtually all de-reverb Roformers I've tried sound muddy, but this one is just the opposite. (...) Other noises may interfere, and in my experience, makes the model underestimate the reverb. [The previous anvuew’s mono model] is way different [from] this one in every way. So, like I say, [it's] worth a shot.” - Musicalman</p>
+<ul class="dash">
+<li>Gabox Lead Vocal Mel-Roformer de-reverb | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/experimental/Lead_VocalDereverb.ckpt" target="_blank" rel="noopener">DL</a> | <a href="https://huggingface.co/GaboxR67/MelBandRoformers/blob/main/melbandroformers/karaoke/karaokegabox_1750911344.yaml" target="_blank" rel="noopener">config</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></li>
+</ul>
+<p>“just use it on the mixture” - Gabox’</p>
+<p>“I’ve had great results on vocals with heavy delay” - 5b</p>
+<ul class="dash">
+<li>anvuew <a href="https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/main/dereverb_mel_band_roformer_mono_anvuew_sdr_20.4029.ckpt" target="_blank" rel="noopener">dereverb_mel_band_roformer_mono_anvuew_sdr_20.4029</a> model | <a href="https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/main/dereverb_mel_band_roformer_anvuew.yaml" target="_blank" rel="noopener">yaml</a> | x-minus<br>“supports mono, but ability to remove bleed and BV is decreased” “separates reverb better than [the] v2” below iirc a.k.a. “less aggressive” 18.8.</li>
+<li>Sucial Mel-Roformer dereverb/echo model #3 called “fused”: <a href="https://huggingface.co/Sucial/Dereverb-Echo_Mel_Band_Roformer/blob/main/dereverb_echo_mbr_fused_0.5_v2_0.25_big_0.25_super.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/Sucial/Dereverb-Echo_Mel_Band_Roformer/blob/main/config_dereverb_echo_mbr_v2.yaml" target="_blank" rel="noopener">yaml</a><br>“more effective in removing large reverb”</li>
+</ul>
+<p>“Specifically targeting large reverb removal. After training, I combined these two models with my v2 model through a blending process, to better handle all scenarios. At this stage, I am still unsure whether my new models outperform the anvuew's v2 model overall [besides large reverbs].” <a href="https://huggingface.co/Sucial/Dereverb-Echo_Mel_Band_Roformer" target="_blank" rel="noopener">More</a></p>
+<ul class="dash">
+<li>De-reverb MVSep Team (2026.07, BSRoformer) located <a href="https://mvsep.com/home?sep_type=22&amp;add_opt1=9&amp;add_opt2=1" target="_blank" rel="noopener">here</a> on the site | <a href="https://discord.com/channels/708579735583588363/911050124661227542/1523793225977040957" target="_blank" rel="noopener">metrics</a></li>
+</ul>
+<p>“It's a universal model, so you can remove reverberation from any stem or vocal track. Currently, it gives the best results for both of our validation datasets.</p>
+<p>Compared to anvuew room model it did nothing to the room echo - real_dyeu_kami</p>
+<p>“I used it on an orchestral track (Ba'ku Village from Star Trek Insurrection), and it worked great. Lower volume reverb seems normal to me, as it's usually a distant reflection off walls etc.” - fal_2067</p>
+<p>“I tried it on a full song at first just to see and the result was suuuuper quiet and not really accurate.</p>
+<p>So then I tried it on a vocal track just now.</p>
+<p>Once again the reverb is like 36db quieter than the vocals.</p>
+<p>I can hear so much reverb in the dry part in my examples” - dynamic64</p>
+<ul class="dash">
+<li>anvuew Mel v2 “less aggressive” variant - a bit lower SDR 18.8 | <a href="https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/main/dereverb_mel_band_roformer_less_aggressive_anvuew_sdr_18.8050.ckpt?download=true" target="_blank" rel="noopener">DL</a> | <a href="https://huggingface.co/anvuew/dereverb_mel_band_roformer/blob/main/dereverb_mel_band_roformer_anvuew.yaml" target="_blank" rel="noopener">config</a> | MVSEP</li>
+<li><a href="https://huggingface.co/inworld/voice-isolator" target="_blank" rel="noopener">inworld/voice-isolator</a></li>
+</ul>
+<p>“This has potential for speech separation anyway, haven't tried with sung vocals yet. Does a pretty good job at de-reverb and SFX removal. (...)</p>
+<p>For heavy noise I'd probably run through a music sep model first eg. denoise model or moderately full vocal model, then use this voice isolator to finish cleanup. Does a pretty good job at dereverb and sfx removal.” - Musicalman</p>
+<p><em>Older</em><br><em>VR </em><a href="https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models" target="_blank" rel="noopener"><em>models</em></a></p>
+<p>(added to UVR 5 (GUI), works in NotEddy’s <a href="../../tools/free-online-sites/">Colab</a>)</p>
+<ul class="dash">
+<li>UVR-DeEcho-DeReverb (213 MB) - “it removes reverb, not echo” but you could try it if everything above fails<br>“use an aggression of 3.0 -5.0 and nothing more than that.” e.g. 4 (0.4 in some CLI code Colabs).<br>“Results have a frequency ceiling around 17540 Hz and a very high pitched noise above 22000 Hz, you might want to upscale your results with HQNizer or Apollo Model” - <a href="https://docs.google.com/document/d/1GLWvwNG5Ity2OpTe_HARHQxgwYuoosseYcxpzVjL_wY/edit?tab=t.0#heading=h.i7mm2bj53u07" target="_blank" rel="noopener">more</a>. Or use <a href="../../tips/tips-1-23/">point #4</a> to slow down the audio and revert it back.</li>
+</ul>
+<p><strong><em>MDX</em></strong><em> model</em> (less aggressive than those at the top)</p>
+<p>“I use it when there's not so much reverb, but if it's more intense I will choose VR-Arch DeEcho”</p>
+<p>&gt; FoxyJoy's dereverb V2 - works only with stereo (available in UVR's download center and Colab (or eventually via <a href="https://www.mediafire.com/file/spgazgyafo1pmrv/Reverb_HQ_By_FoxJoy.onnx/file" target="_blank" rel="noopener">this</a> dl link [dead]); capable of removing reverb from mixtures, not just vocals, but it can spoil singing in acapellas or sometimes removes delay or piano too). “I do think [that] MDX is noticeably more accurate [than VR DeEcho-DeReverb]”</p>
+<p>"(the model is also on X-minus) Note that this model works differently from the UVR GUI. I use the rate change (but unlike Soprano mode only by 1 semitone). This extends the frequency response and shifts the MDX noise to a higher frequency range." It's 11/12 of the speed so x 0.917, but actually something else goes on here:</p>
+<p>(Anjok)</p>
+<p>"The input audio is stretched to 106%, and lowered by 1 semitone using resampling. After AI processing, the speed and pitch of the result are restored."</p>
+<p>You'll find slowing down method explained further in "tips to enhance separation"</p>
+<p>"De-echo is superior to de-reverb in every way in my experience"</p>
+<p>“VR DeEcho DeReverb model removes both echo and reverb and can also remove mono reverb while MDX reverb model can only remove stereo reverb”</p>
+<p>"You have to switch [main stem/pair] to other/no other instead of vocal/inst" in order to ensemble de-echo and de-reverb models.</p>
+<p><em>Newer than MDX above </em></p>
+<ul class="dash">
+<li>UVR Dereverb model by Aufr33 &amp; jarredou for uvronline.app premium | <a href="https://mega.nz/file/CFRBHLRK#uhRexQFJVo8_Owr8x9sEEohDcCNZbl3UgeX5eyD7IFA" target="_blank" rel="noopener">Model files</a> | <a href="https://imgur.com/a/dZAJwef" target="_blank" rel="noopener">settings</a> (PS: Dry, Bal: 0, VR 5.1, Out: 32/128, Param: 4band_v4_ms_fulband)</li>
+</ul>
+<p>Copy model file to Ultimate Vocal Remover\models\VR_Models (json config is probably already present in lib_v5\vr_network\modelparams and has the same checksum).</p>
+<ul class="dash">
+<li>MDX23C UVR Dereverb model a.k.a 6.9096 | uvronline.app premium | <a href="https://a19p.uvronline.app/public/dereverb_mdx23c_sdr_6.9096.ckpt" target="_blank" rel="noopener">Model files</a> | <a href="https://drive.google.com/file/d/1dQHfce4VKYSmWZ3IgIj4SZq_uTicD4At/view?usp=sharing" target="_blank" rel="noopener">config</a></li>
+</ul>
+<p>(by Aufr33 &amp; jarredou)</p>
+<p>Seems to pick up room reverb. Previous Foxy’s model sometimes cut “way too much” than this model.</p>
+<p>Copy model file to Ultimate Vocal Remover\models\MDX_Net_Models and yaml config to \model_data\mdx_c_configs subfolder.</p>
+<p>Bas Curtiz’ conclusion on both:</p>
+<ul class="dash">
+<li>MDX23C “seems to be cleaner, takes the reverb away, also between the words,</li>
+</ul>
+<p>whereas (U)VR leaves a little reverb</p>
+<ul class="dash">
+<li>VR “seems to sound more natural, maybe therefore actually.</li>
+<li>MDX23C tends to 'pinch' some stuff away to the background, which sounds unnatural.</li>
+</ul>
+<p>“This is just based on my experience with 3 songs/comparisons, but both points are a pattern.</p>
+<p>Overall, they're both great when you compare them against the original reverbed/untouched vocals.” showcase <a href="https://discord.com/channels/708579735583588363/708580573697933382/1279223128848863338" target="_blank" rel="noopener">video</a>.</p>
+<ul class="dash">
+<li>To enhance the result if necessary, you can use more layers of models to dereverb vocals, e.g.:</li>
+</ul>
+<p>Demucs + Karaoke model + De-reverb HQ (by FoxyJoy)</p>
+<p>"works wonders on some of this stuff".</p>
+<p>“Originally I inverted with instrumentals then I ran through deecho dereverb at 10 aggression then demucs_ft then kim vocal 2 then uvr 6_ at 10 aggression and finally deecho normal” (isling)</p>
+<ul class="dash">
+<li>For room reverb check out:</li>
+</ul>
+<p>Reverb HQ</p>
+<p>then</p>
+<p>De-echo models (J2)</p>
+<p>“From my experience, De-Reverb HQ specifically only really works when the sound is panned in the center of the stereo field perfectly with no phase differences or effects or anything that could cause the sound to be out of phase in certain frequencies.</p>
+<p>If the sound doesn't fit that criteria, it only accurately produces the output of whatever’s in the mid”</p>
+<p>“I noticed that in some cases the DeEcho normal worked better than the aggressive, which was weird. That's why I ran through both, so to remove as much as possible.”</p>
+<ul class="dash">
+<li>For removing reverb bleed left over in the left and right channels of a 5.1 mix from TV shows/movies check out:</li>
+</ul>
+<p>Melband Roformer on MVSEP</p>
+<ul class="dash">
+<li><a href="https://twoshot.app/model/36" target="_blank" rel="noopener">https://twoshot.app/model/36</a> (AI, paid)</li>
+</ul>
+        </article>
+        <nav class="pager"><a class="prev" href="../../restoration/"><small>Previous</small>Restoration</a><a class="next" href="../../restoration/de-reverb-apps-and-de-echo/"><small>Next</small>Free de-reverb apps and de-echo</a></nav>
+      </div>
+      <aside class="toc" id="toc"></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

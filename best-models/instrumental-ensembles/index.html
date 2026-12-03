@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Instrumental ensembles · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="best-models/instrumental-ensembles">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details open><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node active" href="../../best-models/instrumental-ensembles/" aria-current="page">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../best-models/">Best models</a> <span class="sep">/</span> <span class="cur">Instrumental ensembles</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="instrumental-ensembles">Instrumental ensembles</h1>
+<p>(for instrumentals; check out also <a href="../../uvr/manual-ensemble/#daw-ensemble">DAW ensemble</a> with the below)</p>
+<p>If you find some phase fixer results (e.g. ensembled) unsatisfactory, use the Phase Fixer <a href="https://colab.research.google.com/drive/1CMnVdG1DqF9FHJrw9d3pYW20qadikfTP" target="_blank" rel="noopener">Colab</a> - it's tweaked for better results than UVR and standalone scripts.</p>
+<p>Phase fixing <a href="../../uvr/phase-fixer/">instructions</a> | Ensemble <a href="../../uvr/manual-ensemble/">instructions</a> | Ensembles <a href="../../best-models/vocals-tips-and-ensembles/#ensembles">for vocals</a>.</p>
+<ul class="dash">
+<li>Iterative <a href="https://colab.research.google.com/github/Qupci/Iterative-Ensemble/blob/main/Iterative_Ensemble.ipynb" target="_blank" rel="noopener">Colab</a> by IntroC - <a href="../../tools/iterative-ensemble-colab/">click</a> (it uses V1e, Resurrection, Revive3e, SCNet, and MVSep BS-Rofomer 2025.07 via API)</li>
+</ul>
+<p>Note: For now you can just use Deux [or maybe even paid BS becruily 124 on MVSEP) alone because if you ensemble it e.g. with Flowers or HyperACE or SCNet, these models are usually greatly inferior at preserving instruments, so if you mix a model that for example keeps some instrument like didgeridoo (such as deux) but the other model doesn't, you are going to get only 50% of the instrument in the ensemble result, and that's not good - dca100fb8</p>
+<p>These recommendations are for batch processing purposes, if the user just wants to do it for some songs only, then phase fixer could be applied to Flowers or HyperACE before ensembling with deux, but it's a pain to do in bulk.</p>
+<p>Max FFT and Max Spec below can be treated interchangeably/equal</p>
+<p><em>Suggestions and quotations by dca100fb8 (if not said otherwise, further redacted):</em></p>
+<p><strong>Best ensembles</strong> (MVSep-exclusive currently):</p>
+<ul class="dash">
+<li>#1 - BS becruily 124 fullness + 2025.07 (Max FFT/Spec)</li>
+<li>#2 - BS becruily 124 fullness + SW (Max FFT)</li>
+</ul>
+<p>---&gt;These work well to fix missing instruments occurring with becruily 124 fullness, without adding vocal crossbleed.</p>
+<ul class="dash">
+<li>#3 - BS becruily 124 fullness + Mel Deux (Avg)</li>
+<li>#4 - BS becruily 124 fullness + SCNet XL IHF fullness (Avg)</li>
+</ul>
+<p><strong>Community models ensembles:</strong></p>
+<p><em>Since the below was created and Fv9 was tested more, the model turned out to have issues with vocal crossbleeding in instrumental, and it’s also too noisy. So it’s more a hit or miss situation which ensemble from below will work the best if you aim at batch separation, as the result will depend on a song, so there’s no particular ranking anymore. You’ll just need to try out yourself from this selection or simply just use Deux.</em></p>
+<p><em>If there are missing instruments with deux (very rare), you can add SW model with Max Spec. If there is too much fuzzy sound, you can add Flowers (Avg) to add more fullness. </em><br><em>If there is vocal bleed, you can replace parts of the song where there is vocal bleed with Resurrection Inst or Flowers, two models which are good at not creating vocal bleed</em></p>
+<ul class="dash">
+<li>Mel Inst_GaboxFv9 + BS SW (Max Spec)</li>
+</ul>
+<p>—-&gt;New best open ensemble for instrumental</p>
+<p>(by nextgen.uvronline.app user, dca-approved),</p>
+<p>Can be used there for premium users when you enable:</p>
+<p>=&gt;Advanced settings&gt;Home screen&gt;Show post-processing algorithm selection menu</p>
+<p>Also includes phase fix from the inst stem of SW as a reference model<br>(we don’t know if maybe the same is done for e.g. Fv9 + Deux and its vocal stem inverted output, so the stem giving muddier instrumentals).</p>
+<p>SW - the sum of the instrumental stems, or inverted inst stem from vocals (MVSep/uvronline, or also SW vocals-only variant)</p>
+<ul class="dash">
+<li>Mel v1e + Deux (Max FFT) with phase correction using deux</li>
+</ul>
+<p>(cutoff 500/5000Hz and default scale factor for phase fixer tested)</p>
+<p>—-&gt; Permits to have the fullest sounding instrumental (with v1e) without missing instruments (thanks to deux), and reduced noise using deux again (...) Moreover, it should not add so much vocal bleed since v1e is not so bad at it in the first place, while deux is even better at preventing it.</p>
+<ul class="dash">
+<li>Mel Inst_GaboxFv9 + Deux (Max FFT) with phase correction using deux</li>
+</ul>
+<p>—-&gt;Similarly, if Fv9 model is preferred against v1e, since the fullness sounds similar between v1e and FV9, but FV9 produce more vocal bleed so more errors</p>
+<ul class="dash">
+<li>Mel v1e + BS SW (Max FFT)</li>
+</ul>
+<p>—-&gt;Worth testing too</p>
+<ul class="dash">
+<li>Mel Deux + BS SW (Max FFT)</li>
+</ul>
+<p>—-&gt;To fix missing instruments in Deux</p>
+<ul class="dash">
+<li>Mel Gabox Flowers v10 + Resurrection voc (Max FFT)</li>
+</ul>
+<p>-—-&gt;Permits to fix missing instruments in Flowers (without adding vocal bleed - SW adds more)</p>
+<ul class="dash">
+<li>BS Resurrection Inst + SW (Max FFT)</li>
+<li>BS HyperACE v2 inst + SW (Max FFT)</li>
+</ul>
+<hr>
+<p><em>Older ensembles </em></p>
+<ul class="dash">
+<li>Mel Deux + MVSep SCNet XL IHF high fullness by becruily on MVSep (Average Spec/Wave)</li>
+</ul>
+<p>—-&gt; The former best, but ultimately decided to be better than some below.</p>
+<p>Better than the Flowers ensemble - fullness instrumental Roformers have kind of the same artifacts so mixing these is not so ideal, it’s noisy.<br>Permit a cross arch ensemble, as diversity is better, and most of the artifacts are gone because with avg (50/50), if an artifact is present at one moment in one model, but not the other, in the ensemble the artifact will be heard twice time lower. Ensembling between Roformers create too much redundancy, even if the datasets between for example HyperACE and deux are different, with different loss etc but still.<br>I think it's a better ensemble than the others.</p>
+<ul class="dash">
+<li>Phase fix with inverted Deux acapella stem as a reference/source (so the muddy instrumental) and Deux instrumental stem (the non-muddy) as a target</li>
+</ul>
+<p>Settings:</p>
+<p>a) aggressive: 200 for Low Cutoff and 1000 for High Cutoff (jarredou's recommendation)</p>
+<p>b) balanced: 500/5000 (default values)</p>
+<p>c) the least aggressive: 500/9000 (santilli/MJ's recommendation</p>
+<p>—-&gt;To alleviate noise in deux (if it ever occurs at all)</p>
+<p>Notes:</p>
+<ul class="dash">
+<li>Most of the time deux won't need any other model for ensemble or phase fixing unless rare crossbleeding, or noise occurs, or if it's not full enough, then you can use the above solutions</li>
+<li>FlowersV10 has lower SDR than "deux" and "HyperACE v2 inst" and it has problems with didgeridoo instrument (vide "Supersonic" by Jamiroquai), but is mostly good at protecting them (worse than deux, better than HyperACE).</li>
+<li>HyperACE v2 inst has big problems with the harmonica instrument (e.g. it almost picked up the entire harmonica part in "Take The Long Way Home" by Supertramp)</li>
+<li>"deux" is better at managing reverb vocal removal compared to other models.</li>
+<li>"deux" sometimes can leave complete lead vocal parts, as if the removal didn't work (for example "WOTW/POTP" by Coldplay or "Strangers" by Portishead).</li>
+<li>HyperACE is better than deux to "detach" some instruments that are "attached" to the vocals, like in "Mon imagination" by Pierpoljak (flute) or "I Missed Again" by Phil Collins (elec guitar) or even "La Force de Melodie" by Thievery Corporation (flute).</li>
+</ul>
+<hr>
+<p>Even older ensembles</p>
+<p>0*) Chained separation method by fabio06844 for “very clean and full” instrumental.</p>
+<p>1) Go to MVSep and separate your song with the latest Karaoke BS-Roformer by MVSep Team</p>
+<p>2) On its instrumental stem result use DEBLEED-MelBand-Roformer (by unwa/97chris)</p>
+<p>(<a href="https://huggingface.co/jarredou/bleed_suppressor_melband_rofo_by_unwa_97chris/resolve/main/bleed_suppressor_v1.ckpt" target="_blank" rel="noopener">model</a> | <a href="https://huggingface.co/jarredou/bleed_suppressor_melband_rofo_by_unwa_97chris/resolve/main/config_bleed_suppressor_v1.yaml" target="_blank" rel="noopener">yaml</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a>)</p>
+<p>(despite the fact that “the MVSep Team Karaoke uses the MVSep BS model to extract/remove vocals, then applies [the] karaoke model to that”, it was told to be not enough to just use BS 2025.07 model instead, leaving a little more residues).</p>
+<p>*) Senn’s OG method:</p>
+<p>Use the highest SDR BS Roformer model on MVSEP and the best Fullness Melband Ro-Former model (unwa instrumental v1e plus) - mixed both with one of them phase-inverted, then use Soothe2 to filter out resonants, leaving mostly only noise, further filter and mix them, use a few plugins to do a spectral flattening, very minor.</p>
+<p>In other words:</p>
+<p>“Pass the music through BS RoFormer's best SDR and the best Fullness, which is Unwa Instrumental v1e plus</p>
+<p>in iZotope RX, Invert the phase of any of the tracks, and copy n paste to the other track, the result should be some ghastly sounding reverb of the vocals</p>
+<p>using iZotope RX's Deconstruct, you wanna filter out the tonal signal of the voice as to remove the more obvious "sinusoidal" signals. It has to be fairly subtle as to not damage the noisy residuals</p>
+<p>Now with Soothe2, you wanna filter out any of the more aggressive noisy components, I use this setting, but it might not work 100% for everyone <a href="https://imgur.com/2A5yn3c" target="_blank" rel="noopener">https://imgur.com/2A5yn3c</a> (You can replace this with any plugin that acts similar to Soothe2, but Soothe2 is the best compromise)</p>
+<p>If needed, you can use Deconstruct as well but reducing the noisy aspects just to wipe out that aggressive noisy artifact</p>
+<p>Mess with the gain, and then add it back to the BS RoFormer track (don't forget to invert the phase again), Ideally it should be fairly subtle</p>
+<p>For post-processing:</p>
+<p>I use MSpectralDynamics to add a slight spectral flattening to the track, and Unchirp to denoise very slightly the higher frequencies to remove that digital hissy artifact and also tighten more of the sound</p>
+<p>A very subtle Gullfoss can also brighten the track slightly as well to compensate</p>
+<p>here is the result” (thx senn)</p>
+<p>0a) dango.ai (<a href="http://tuanziai.com" target="_blank" rel="noopener">tuanziai.com/en-US</a>) - 8$ every 10 songs, currently one of (if not) the best instrumental separator so far; at least till unwa inst models came to the level of fullness of Dango now (you might find the latter even too muddy), but in cost of more noise, although “it can hande complex vocals/songs well so it's more reliable, and no vocal bleed in background of instrumental”.<br>Dango’s 10 Conservative mode give more fullness to instrumentals in cost of whispering artefacts (experimental for the time being - along with the Aggressive mode), and it doesn’t fix vocal popping using Smart Mode (default). Now Dango 11 is available. More crossbleeding than Unwa Bs-Roformer inst. What changed for better is less noise and better instrument detection</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../best-models/instrumentals-special-purpose/"><small>Previous</small>Instrumentals: special purpose models</a><a class="next" href="../../best-models/instrumentals-cleaner-and-older/"><small>Next</small>Instrumentals: cleaner but muddier, and older archs</a></nav>
+      </div>
+      <aside class="toc" id="toc"></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

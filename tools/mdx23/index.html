@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MDX23 (ZFTurbo, jarredou fork) · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="tools/mdx23">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details open><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node active" href="../../tools/mdx23/" aria-current="page">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../tools/">Online services, Colabs and other tools</a> <span class="sep">/</span> <span class="cur">MDX23 (ZFTurbo, jarredou fork)</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="mdx23-zfturbo-jarredou-fork">MDX23 (ZFTurbo, jarredou fork)</h1>
+<p>MDX23 by ZFTurbo (jarredou fork) - 2, 4 stems</p>
+<p>(2-4 stems, max 32-bit float output)</p>
+<p><em>As of October 2025, most Colabs are defunct due to Google’s runtime changes </em><br><em>(possible fix - make the dependencies look like </em><a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY?usp=drive_link" target="_blank" rel="noopener"><em>here</em></a><em>).</em></p>
+<p><a href="https://colab.research.google.com/github/alphatoasterous/MVSEP-MDX23-Colab_v2/blob/v2.5/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">v2.5</a> (maybe still works); <a href="https://github.com/stellarcore/MVSEP-MDX23-Colab_v2/blob/stellarcore-patch-1/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">mirror</a> (broken to change repo and apply dependency fix) <a href="https://colab.research.google.com/drive/1v-a7qcdmUOaXLJd9QUpUBnac9Atxb3dd?usp=sharing" target="_blank" rel="noopener">/w HQ_5</a> (experimental - muddiness, residues - set HQ_5 weight to 2.5 or lower), <a href="https://colab.research.google.com/github/deton24/MVSEP-MDX23-Colab_v2.1/blob/2.7/MVSep_MDX23_Colab_2_7_Version_Updated.ipynb" target="_blank" rel="noopener">/w SCNet XL</a> (weights set on ears, not measured), <a href="https://github.com/RedsAnalysis/MVSEP-MDX23-Colab_v2" target="_blank" rel="noopener">WebUI fork</a> (for local installation), <a href="https://colab.research.google.com/github/Eddycrack864/MVSEP-MDX23-Colab_v2/blob/v2.4/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.4</a> (added BS-Roformer model), <a href="https://colab.research.google.com/github/kubinka0505/colab-notebooks/blob/master/Notebooks/AI/Audio/Separate/MDX23C.ipynb" target="_blank" rel="noopener">2.3</a> (Kubinka fork of jarredou’s Colab /w FLAC conversion, ZIP unpacking, new fullband preservation), <a href="https://colab.research.google.com/github/deton24/MVSEP-MDX23-Colab_v2.1/blob/main/MVSep_MDX23_Colab.ipynb" target="_blank" rel="noopener">2.1</a> (voc_ft instead of Kim Vocal 2, a bit better SDR over 2.0 in overall), <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.2/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.2</a> (dead, with MDX23C model, may have more vocal residues vs 2.1), org. <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.3/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.3</a> (dead, with VitLarge model instead instr-HQ3), <a href="https://github.com/ZFTurbo/MVSEP-MDX23-music-separation-model/releases" target="_blank" rel="noopener">GUI/CML</a> (GUI only for older original 1.x release by ZFTurbo with older models), instructions for local installation at the button</p>
+<p>The ZFTurbo 1.0 Colab was further modified by jarredou to alleviate vocal residues. It adds better models and volume compensation, fullband trick for narrowband vocal models, higher frequency bleeding fix and much more. It achieved not much worse SDR as “Ensemble 4 models” on MVSEP back then (utilizes some newer private models available only on MVSEP). Initially released 1.x code by ZFTurbo received 3rd place in the latest MDX 2023 challenge.</p>
+<p>“I have successfully processed a ~30min track with vocals_instru_only mode [on Colab] while I was working on that 2.3 version, but it was probably with minimal settings.</p>
+<p>[Errors/freezes are] already happening during Demucs separation when you do 4-stem separation with files longer than ~10-15 min” jarredou</p>
+<p>With v. 2.4, a 30 minute file was too long, and the Colab hung on Roformer model separation.</p>
+<p>The Colab combines results of then the best public models of different architectures using custom weights for every model (like a manually set volume for every stem, then mixed with others together), instead of usual methods of ensembling as in UVR, which in e.g. “avg” averages results of all models (so there the same volume is used for every stem). More tricks in the Colab explained further below.</p>
+<p>As of v. 2.5 “Baseline ensemble is made with Kim Melband Rofo, InstVocHQ and selected 1296 or 1297 BS Rofo” (so Kim Rofo was added, and VitLarge is no longer default).</p>
+<p>~“Free Google Colab gives you 3h per day, then you need to wait 24h, and next day it gives you 2 free hours, after 24h wait you'll get only 1h, and 24h later, 2h of free credits, the day after 1h of free credits, etc... and once in that pattern, you have to wait 48h to recover the 3h back.” You can just change your Google account when the GPU limit is reached, but remember to use the same new account during mounting GDrive, otherwise you may get an error.</p>
+<p><em>Troubleshooting</em></p>
+<ul class="dash">
+<li>“PytorchStreamReader error”</li>
+</ul>
+<p>simply restart the environment, it’s a random issue occurring in the Colab.</p>
+<ul class="dash">
+<li>“usage: inference.py [-h] --input_audio INPUT_AUDIO [INPUT_AUDIO ...] --output_folder”</li>
+</ul>
+<p>(and the whole list of arguments is shown below)</p>
+<p>launch mount to GDrive cell (it’s not being done automatically) or change file input and output path</p>
+<ul class="dash">
+<li>“ValueError: Mountpoint must not already contain files”</li>
+</ul>
+<p>(on attempt of mounting GDrive), go to file manager on the left, and you probably have GDrive folder with empty folders you need to delete from there first, and retry (might happen when you use GDrive on this account while it’s nto mounted yet, but Colab works).</p>
+<ul class="dash">
+<li>"no such file"</li>
+</ul>
+<p>(error in v2.3 while batch processing)</p>
+<p>“it's square brackets [ ]</p>
+<p>when it sees a [ in the filename, it then thinks there's two additional [ ] in the name</p>
+<p>changing to regular parentheses does work”</p>
+<ul class="dash">
+<li>“If I input more than a single song it just starts building up on model data without clearing the old one, so it slowly starts running out of VRAM and then gets stuck”</li>
+</ul>
+<p><em>Experimenting with settings </em></p>
+<ul class="dash">
+<li>Default settings of the Colab are a good starting point in general</li>
+<li>Some people like to increase BigShifts to 20 or even 30 with all other default settings (some songs might be less muddy that way), but default 3 is already balanced value, but exceeding 5 or 7 may not give a noticeable difference, while increasing separation time severely.</li>
+<li>Switching from 1296 to 1297 model produces more muddy/worse instrumentals in this Colab (more sudden jumps of dynamics from residues). Similar situation with decreasing BigShifts to 1.</li>
+<li>voc_ft enabled might give less muddy results, but with more residues in instrumentals</li>
+<li>In 2.5 you can try out the following settings by mesk:</li>
+</ul>
+<p>“Set the weights of BS-RoFormer &amp; MDX23C to 0, enable VitLarge, and set the weights of Mel-RoFormer &amp; VitLarge to 8 &amp; 3 respectively.</p>
+<p>You can set BigShifts to whatever you'd like, I think 5 or 7 is optimal” but mesk uses even 9.</p>
+<p>VitLarge overlap can no longer be changed in v2.5 of the Colab, probably only in CLI version.</p>
+<ul class="dash">
+<li>Or you can test ensemble of only Kim weight 10 + Vit weight 5, BigShifts e.g. 9</li>
+<li>Or BS-Roformer with MDX23C</li>
+<li>Experimentally set “Separation_mode:” to 4 stems (slower) and "filename_instrum2" will be the sum of the Drums + Bass + Other stems that are obtained by processing "instrum" with multiple Demucs models. It might have a bit less vocal residues or be a bit muddier. Vs 2.1 denoiser is less aggressive as its disabled for some stems to save on VRAM.</li>
+<li>Increasing overlap might give muddier results, but potentially better if you hear some vocal residues</li>
+<li>In e.g. older v. 2.4 you might want to disable VitLarge to experiment (it’s disabled in 2.5) - the model increases some noise at times</li>
+<li>Older versions than 2.4 have very clean results for instrumentals, although it can rarely fail in getting rid of some vocals in quiet fragments of a track, but it has a bigger SDR than the best ensembles in UVR. Versions 2.4 and newer started to utilize BS-Roformer arch, which is pretty muddy itself, but deprived of the majority of vocal residues.</li>
+<li>For instrumentals, I’d rather stick to instrum2 results (so sum of all 3 stems instead of inversion with e.g. inst only enabled) but some fragments can sound better in instrum and it also slightly better SDR, so e.g. instrum can give louder snares at times, while instrum2 is muddier but sometimes less noisy/harsh. It can all depend on a song. Most people can’t tell the difference between both.</li>
+<li>You can manipulate with weights.</li>
+<li>In older versions of the Colab Overlap large and small control overlap of song during processing. The larger value, the slower processing but better quality (for both), but bad setting will crash your separation at least on certain songs.</li>
+</ul>
+<p>Q: is it possible to use v.2.5 for Melband inference without the need to run the BS model?</p>
+<p>A: You can comment out the model(s) you don't want to disable them L621-627 in inference.py [in the line called “vocals_model_names”</p>
+<p>Probably, you could also set BS weight to 0, but it might trigger separation of that model anyway, making it slower.]</p>
+<ul class="dash">
+<li>To experiment with parameters for just 4 stems separation, you can use:</li>
+</ul>
+<ol>
+<li>"overlap_demucs" in the Colab (not sure how in this Colab, but for demucs_ft, shifts 10 and overlap 0.1 worked the best for original instrumentals as input)
+</li>
+<li>shifts for demucs are in line probably 511 (formerly 618 in some other versions iirc): <a href="https://github.com/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.5/inference.py" target="_blank" rel="noopener">https://github.com/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.5/inference.py</a> (dead)
+</li></ol>
+<ul class="dash">
+<li>In order to bypass models for 2 stem separation to use just instrumentals as input for 4 stem separation, “comment out/delete the name of the models you want to bypass” in the line 621 (<a href="https://imgur.com/a/g3mrQTb" target="_blank" rel="noopener">screen</a>). “If you want to use only VOCFT, you have to activate InstVoc too, else it will crash (as it's using InstVoc to fill the spectrum part that is missing because of VOCFT cutoff)” - jarredou</li>
+</ul>
+<p><em>Using other models not included in the Colab</em></p>
+<ul class="dash">
+<li>(dead) <a href="https://github.com/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.5/inference.py" target="_blank" rel="noopener">https://github.com/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.5/inference.py</a></li>
+</ul>
+<p>E.g. in line 452 you can replace Kim model by any other vocal model, and replace that edited in file manager once Colab has executed initialization cell or fork the repo. As for using instrumental Roformer models instead of vocal models, I can't guarantee it will work correctly.</p>
+<ul class="dash">
+<li>“Easiest way [to replace MDX HQ model] should be to replace Inst-HQ4 link with HQ5 link line 480 <a href="https://github.com/jarredou/MVSEP-MDX23-Colab_v2/blob/36909309efd4a75dab9f1d093a112785a8f560fb/inference.py#L480" target="_blank" rel="noopener">https://github.com/jarredou/MVSEP-MDX23-Colab_v2/blob/36909309efd4a75dab9f1d093a112785a8f560fb/inference.py#L480</a> (dead)</li>
+</ul>
+<p>If models parameters are same (iirc they are), drop-in replacement should work (and then you control HQ5 with HQ4 settings in colab GUI)”</p>
+<ul class="dash">
+<li>Change the args awaited by inference.py accordingly to the ones you've changed in the Colab notebook [if you decide to change models names in he Colab], it's at bottom of inference.py (line 874 and so on)</li>
+<li>Adding e.g. SCNet is not that easy task, it will also require to really add SCNet arch to the script, not only words (add its core files to "modules" folder, import them in main script, check if that work with existing "demix" functions, etc... else it can't work).</li>
+</ul>
+<p><a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/tree/main/models/scnet" target="_blank" rel="noopener">https://github.com/ZFTurbo/Music-Source-Separation-Training/tree/main/models/scnet</a></p>
+<p>You can study how ZFTurbo is doing it with his script and then try to adapt it to MDX23 Colab. ~jarredou</p>
+<ul class="dash">
+<li>What weight should you use for your custom model?</li>
+</ul>
+<p>“You must process an evaluation dataset with each model individually, download the separated audio and then use my "weight finder" script (<a href="https://discord.com/channels/708579735583588363/773763762887852072/1273057160670089236" target="_blank" rel="noopener">here</a> [<a href="https://drive.google.com/drive/folders/1Hn5rFYaUGxRkdrwUCiOwOES06PPghAwu" target="_blank" rel="noopener">mirrored</a>]) with all the separated audios from each model. It will try many different weights until it find the best ones for the given model inputs.</p>
+<p>Else you can set "random" weights, process the multisong dataset from MVSEP and upload the separated audios to the quality checker to get the evaluation scores <a href="https://mvsep.com/en/quality_checker" target="_blank" rel="noopener">https://mvsep.com/en/quality_checker</a> (and repeat until you're satisfied)</p>
+<p>Download the mutlisong eval dataset provided on the quality checker link I've shared above. Process the 100 tracks with the model/ensemble you want to evaluate. Download the separated audio.</p>
+<p>Rename the files accordingly to guidelines provided in quality checker link, zip them, upload them and wait for the results</p>
+<p>All in same folder, and named:</p>
+<p>song_000_instrum.wav</p>
+<p>song_000_vocals.wav</p>
+<p>song_001_instrum.wav</p>
+<p>song_001_vocals.wav</p>
+<p>song_002_instrum.wav</p>
+<p>song_002_vocals.wav</p>
+<p>etc...</p>
+<p>Software like <a href="https://www.advancedrenamer.com/" target="_blank" rel="noopener">https://www.advancedrenamer.com/</a> can be useful for this”</p>
+<p><em>About</em></p>
+<p>The Colab produces one of the best SDR scores for 4 stems (maybe with slightly better implementation on MVSEP as “Ensemble” 4/5 or more models, although it could be 24 or 32 bit output used for that evaluation which increases SDR (jarredou’s v2.3 evaluation was made using 16 bit).</p>
+<p><em>How MDX23 Colab works under the hood in 2.3 iirc (more or less)</em></p>
+<ul class="dash">
+<li>MDX models vocal outputs (so inversion of one inst model there) + Demucs only vocals&gt;inversion of these to get instrumental&gt;demucs_ft+demucs 6s+demucs+mmi to get remaining 3 stems (weighted) to get remaining 3 stems (all steps weighted). Something in this recipe could be changed since then.</li>
+</ul>
+<p>Or differently - “The process is:</p>
+<p>1. Separate vocals independently with InstVocHQ, VitLarge (and VOC-FT as opt)</p>
+<p>2. Mix the vocals stems together as a weighted ensemble to create final vocals stem</p>
+<p>3. Create instrumental by inverting vocals stem against source</p>
+<p>4. Save vocals &amp; instrumental stems</p>
+<p>5 (if 5). Take the instrumental to create the 3 others stems with the multiple demucs models weighted ensembles + phase inversion trick and save them.”</p>
+<p>Modified inference will probably work locally too, e.g. if you use <a href="https://github.com/deton24/MVSEP-MDX23-Colab_v2.1" target="_blank" rel="noopener">that</a> 2.1 repo locally (and probably newer too), but the modified inferences from jarredou crashes the GUI, so you can only use CML version locally in that case.</p>
+<p>Usage:</p>
+<p>python inference.py --input_audio mixture1.wav mixture2.wav --output_folder ./results/</p>
+<p>To separate locally, it generally requires a 8GB VRAM Nvidia card. 6GB VRAM is rather not enough but lowering overlaps (e.g. 500000 instead of 1000000) or chunking track manually might be necessary in this case. Also, now you can control everything from options: so you can set chunk_size 200000 and single ONNX. It can possibly work with 6GB VRAM that way.</p>
+<p>If you have failed to allocate memory error, use --large_gpu parameter.</p>
+<p>Chunks option have been deleted from newer Colab options.</p>
+<p><em>Explanations on features added in </em><a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.2/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener"><em>2.2 Colab</em></a><em> (2.2 might have more residues vs 2.1) by jarredou</em></p>
+<h2 id="what-are-bigshifts">What are BigShifts?</h2>
+<p>It's based on Demucs' shift trick, but for Demucs it is limited to 0.5 second shifting max (with a randomly chosen value).</p>
+<p>Each BigShifts here shifts the audio by 1 second, no more random shifting.</p>
+<p>F.e. bigshifts=2, it will do 1 pass with 0 shifting, and a second pass with 1 second shifting, then merge the results</p>
+<p>bigshifts=3 means 1 pass with 0 shifting + 1 pass with 1 sec shift + 1 pass with 2 sec shift, etc...</p>
+<p>Overlap is doing almost the same thing but at audio chunks level, instead of full audio, and the way overlap is implemented (in MVSEP-MDX23), f.e. with overlap=0.99, the first audio chunk will have 1 pass, 2nd audio chunk will have 2 passes, etc... until the 99th audio chunk and following ones will have 99 passes. With BigShifts, the whole audio is processed with the same number of passes.</p>
+<p>So BigShifts shifts the audio forward one second each time.</p>
+<p>Overlap computing is different between MDXv2 models and the other ones in the fork:</p>
+<p>For MDXv2 models (like VOC-FT), it uses the new code from UVR and goes from 0 to 0.99.</p>
+<p>For MDXv3 (InstVoc) &amp; VitLarge models [introduced in v2.3] it uses code from ZFTurbo (based on MDXv3 code from KUIELab, <a href="https://arxiv.org/abs/2306.09382" target="_blank" rel="noopener">https://arxiv.org/abs/2306.09382</a>) and it goes from 1 to whatever.</p>
+<p>I'm using low overlap values in the fork because it's kinda redundant with the BigShifts experimental feature I've added and which is based on Demucs' "shift trick" (described here <a href="https://arxiv.org/pdf/1911.13254.pdf" target="_blank" rel="noopener">https://arxiv.org/pdf/1911.13254.pdf</a>, chapter 4.4). But instead of doing shifts between 0 and 0.5 sec like Demucs by adding silence before input, BigShifts are much larger (and related  to input length). Having larger time shifting gives more amplitude in possible results.</p>
+<p>Instead of adding silence before input to shift it, which would be a waste of time &amp; resources as BigShifts can be above 30s or 1 min of shifting, instead, it changes the shifted part position in audio input (like move the 1st minutes of audio at the end of the file before processing and restores it after processing).</p>
+<p>Then like Demucs original trick all shifted &amp; restored results are merged together and averaged.</p>
+<p>From my tests, it can influence results from -2 SDR to +2 SDR for each shifted result, depending on input and BigShifts value. It's not linear!</p>
+<p>Using BigShifts=1 (disabled) and high overlap value probably gives more stable results, on the other end, but maybe not always as high and/or fast as what BigShifts can give.</p>
+<p>Weights have been indeed evaluated on MVSep's multisong dataset. I haven't tried every possible setting, but default values should be not far away from optimal settings, if not optimal [already].</p>
+<p>Q: Wasn't the BigShifts trick in the MDX23 Colab relying on a slowed-down and sped-up separation ensembling?</p>
+<p>I think increasing the parameter too much, rather tends to increase bleeding.</p>
+<p>A: It's unrelated to bigshifts, but it was doing that for MDX2 models with a cutoff around 16-17khz (to get fullband results from them) but since it's using only fullband models, I've removed that part (in v2.2 iirc)</p>
+<p><em>There are a few other "tricks" used in the [MDX23 Colab] fork:</em></p>
+<p>The phase inversion denoise trick (was already in original code from ZFTurbo, also used in UVR):</p>
+<p>Some archs (MDXv2 mostly, so VOC-FT here) are adding noise to output signals. So to attenuate it, we process the input 2 times, including one time with phase polarity inverted before processing, and restored after processing. So, only the model noise is phase cancelled when the 2 passes are mixed together. (It doesn't cancel 100%, but it's attenuated). This is also applied to Demucs processing (since original code).</p>
+<p>MDXv3 &amp; VitLarge don't seem to add noise (or at insignificant volume) so this trick is not used with these models.</p>
+<p>Segment_size (dim_t) original model value has doubled since v2.3 of the fork.</p>
+<p>Some benchmarks done by Bas Curtiz showed that it gives a little bit better results (<a href="https://discord.com/channels/708579735583588363/767947630403387393/1158057984727973948" target="_blank" rel="noopener">here</a> with VOC-FT, there's the same benchmark with the InstVocHQ model <a href="https://discord.com/channels/708579735583588363/767947630403387393/1156687062439821422" target="_blank" rel="noopener">here</a>).</p>
+<p>Multiband ensembling:</p>
+<p>I'm using a 2-band ensemble, with different ensemble in frequencies below 10 kHz and above. This is a workaround to get fullband final results even when not fullband models are part of the ensemble (like VOC-FT). Without it, the instrumental stem, obtained by vocals’ phase inversion against the input audio, would have small permanent vocals bleeding above VOC-FT's cutoff, as phase cancellation would be biased there.</p>
+<p>It was a really more essential feature in previous versions when most of the models were not fullband.</p>
+<p>VitLarge is not used too in high freq band, but it's a more personal taste (so in the end there's only InstVoc model results above the crossover region)</p>
+<p>In fact, alternatively you could separate your instrumental with Demucs single models used by the Colab (demucs_ft, demucs 6s, demucs, mmi) and use SCNet XL and BS-Roformer models from <a href="../../best-models/multi-stem/">here</a>.</p>
+<p>As, along with demucs_ft, they have the best overall SDR for 4 stems separation (actually MDX23C model1 can give interesting results too compared to demucs_ft).</p>
+<p>And then perform manual weighted ensemble in DAW by setting volume of the stems manually to your liking after importing and aligning lossless stems.</p>
+<p>Because rarely ensembling of more than 4 stems gives good results, IG you could get rid of some demucs models with lower SDR for it (I think the mmi has the lowest SDR, and then 6s).</p>
+<p>If it's too much of a hassle, you could change the volume of the stems from a specific model by the same volume.</p>
+<p><strong>Guide how to use MDX23 Colab v 2.5</strong></p>
+<p>(reworked Infisrael text)</p>
+<p>0. If you plan to use your GDrive for input files, go there now, and create folder called “input” and upload your files there. Create also output folder (not sure if the Colab creates both already). That way you may decrease the time till timeout when the Colab is initialized (esp. for people with slower connection).</p>
+<p>Now open the Colab</p>
+<p>1. Click the “play” button on the Installation cell and wait until it's finished (should show a green checkmark on the side)</p>
+<p>2. Click the “play” button on the GDrive cell.</p>
+<p>It will ask you for permission for this notebook to access your Google Drive files, you can either accept or deny it (it is recommended to accept it if you want to use Google Drive as i/o for your files).</p>
+<p>After you've done installing it, go to the Separation section below.</p>
+<p>Default settings are already balanced in terms of SDR, and too resource-intensive.</p>
+<p>3. Click on the play button to start the Separation, **make sure** you uploaded the audio file in the `folder_path`.</p>
+<p>After it's done, it will output the stems in the `output_folder`.</p>
+<p>Also note, "`filename_instrum`" is the inversion of the separated vocals stems against the original audio.</p>
+<p>"`filename_instrum2`" when “Separation_mode:” is set to 4 stems (slower) is the sum of the Drums + Bass + Other stems that are obtained by processing "`instrum`" with multiple Demucs models.</p>
+<p>So "`instrum`" is the most untouched and "`instrum2`" can have fewer vocals residues or sound a bit muddier.</p>
+<p><strong>Installing MDX23 Colab locally</strong></p>
+<p>NVIDIA 12GB VRAM GPU recommended</p>
+<p>Now you can use ready MDX23 <a href="https://github.com/RedsAnalysis/MVSEP-MDX23-Colab_v2" target="_blank" rel="noopener">WebUI fork</a> by RedsAnalysis.</p>
+<p>[Alternatively]</p>
+<p>“You can git clone the repo, install requirements and use the inference.py script, but the command line can be really long to type manually (on Colab it's managed with the GUI):</p>
+<p>python inference.py \</p>
+<p>--input_audio "{file_path}" \</p>
+<p>--large_gpu \</p>
+<p>--BSRoformer_model {BSRoformer_model} \</p>
+<p>--weight_BSRoformer {weight_BSRoformer} \</p>
+<p>--weight_Kim_MelRoformer {weight_Kim_MelRoformer} \</p>
+<p>--weight_InstVoc {weight_InstVoc} \</p>
+<p>--weight_InstHQ4 {weight_InstHQ4} \</p>
+<p>--weight_VOCFT {weight_VOCFT} \</p>
+<p>--weight_VitLarge {weight_VitLarge} \</p>
+<p>--overlap_demucs {overlap_demucs} \</p>
+<p>--overlap_VOCFT {overlap_VOCFT} \</p>
+<p>--overlap_InstHQ4 {overlap_InstHQ4} \</p>
+<p>--output_format {output_format} \</p>
+<p>--BigShifts {BigShifts} \</p>
+<p>--output_folder "{output_folder}" \</p>
+<p>--input_gain {input_gain} \</p>
+<p>{filter_vocals} \</p>
+<p>{restore_gain} \</p>
+<p>{vocals_only} \</p>
+<p>{use_VitLarge_} \</p>
+<p>{use_VOCFT_} \</p>
+<p>{use_InstHQ4_} \</p>
+<p>{use_InstVoc_} \</p>
+<p>{use_BSRoformer_} \</p>
+<p>{use_Kim_MelRoformer_}</p>
+<p>Q: How do you use the example {useVitLarge}</p>
+<p>like the other stuff ik how to use</p>
+<p>A: These last arguments are boolean based, there are generated before the command line and depending on the option selected in the GUI with:</p>
+<p>use_InstVoc_ = '--use_InstVoc' #forced use</p>
+<p>use_BSRoformer_ =  '--use_BSRoformer' #forced use</p>
+<p>use_Kim_MelRoformer_ =  '--use_Kim_MelRoformer' #forced use</p>
+<p>use_VOCFT_ = '--use_VOCFT' if use_VOCFT is True else ''</p>
+<p>use_VitLarge_ = '--use_VitLarge' if use_VitLarge is True else ''</p>
+<p>use_InstHQ4_ = '--use_InstHQ4' if use_InstHQ4 is True else ''</p>
+<p>restore_gain = '--restore_gain' if restore_gain_after_separation is True else ''</p>
+<p>vocals_only = '--vocals_only' if Separation_mode == 'Vocals/Instrumental' else ''</p>
+<p>filter_vocals = '--filter_vocals' if filter_vocals_below_50hz is True else ''</p>
+<p>Q: So you don't need to use them?</p>
+<p>Only using the ones with the two -- before right</p>
+<p>A: For example, if you want to activate vocals filtering below 50hz, you add  "--filter_vocals" to the command line</p>
+<p>Q: How do you do this</p>
+<p>A: (<a href="https://drive.google.com/file/d/1CI6dwZ7tPUvbolckwjicTl6s1tbfAly-/view?usp=sharing" target="_blank" rel="noopener">click</a>)</p>
+<p>A: If you have multiple GPUs and the CUDA one is not labelled device "0", maybe that can be the cause too, it's hardcoded for Colab, but you can change it in first lines of inference.py file gpu_use = "0"</p>
+<p>If your GPU is not detected in Anaconda, use Python (can be 3.12). If it's the same:</p>
+<p><a href="https://pytorch.org/get-started/locally/#start-locally" target="_blank" rel="noopener">https://pytorch.org/get-started/locally/#start-locally</a></p>
+<p>Where it says "run this command" I basically uninstalled the modules it had in there</p>
+<p>so I did pip uninstall torch torchvision torchaudio</p>
+<p>then ran that command to install it</p>
+<p>and it fucking fixed it (knock)</p>
+<p>1.0 original code used kim vocal 1 (later 2), kim inst and (at least for 4 stems) Demucs models.</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../tools/msst/"><small>Previous</small>MSST, MSST-GUI and pymms</a><a class="next" href="../../tools/demucs/"><small>Next</small>Demucs 3 and 4</a></nav>
+      </div>
+      <aside class="toc" id="toc"></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

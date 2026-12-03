@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Older material: Online services, Colabs and other tools · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="archive/older-tools">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details open><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node active" href="../../archive/older-tools/" aria-current="page">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../archive/">Archive</a> <span class="sep">/</span> <span class="cur">Older material: Online services, Colabs and other tools</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="older-material-online-services-colabs-and-other-tools">Older material: Online services, Colabs and other tools</h1>
+<h2 id="from-free-online-sites"><a href="../../tools/free-online-sites/">From: Free online sites</a></h2>
+<p><em>(Outdated)</em></p>
+<p>“we (...) updated server for China, Korea, Japan, etc. (North Asian regions), the previous server was falling apart due to disk load, now it should work faster for those areas, if not, let me know</p>
+<p>We also closed translation requests, on its place we will launch revised Arena soon”</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>FAQ (might be old)</em></p>
+<p>Q: How come level 1 will be eliminated? Is it possible to leave it since I use this site very little and paying (2.79$) per month is too much and anyway 360 minutes of audio per week is a lot. I do 5/ 6 per week. It is a waste of minutes.</p>
+<p>A: If you renew your subscription several months in advance, you can use Level 1 even after removal. In addition, once your subscription Level 1 expires, you can use it for another month for free (after removing it in February).</p>
+<p>Q: What happened to Nextgen UVR Online? I used Discord exclusive lite 2024 plan, but doing an extraction I have a standard plan. Bruh.</p>
+<p>A: That plan is long gone.</p>
+<p>In the old version it still works. But the standard is better.<br>Q: But I need extract in flac to get lossless quality, because I'm really didn't want only in mp3</p>
+<p>A: Then you cannot. “Well, I don't even know. I logged back in, and while I was doing the isolation, I was able to save in both FLAC and other audio formats. But when I tried to do the isolation again, it immediately switched to the default setting. Especially since how was I supposed to know it had already gone?”</p>
+<h2 id="from-colabs"><a href="../../tools/colabs/">From: Colabs</a></h2>
+<p><em>(Outdated)</em></p>
+<p><a href="https://colab.research.google.com/drive/1PMQmFRZb_XRIKnBjXhYlxNlZ5XcKMWXm" target="_blank" rel="noopener">Phase fixer Colab</a> by santilli_/Michael (separates, but this fixed gives weird results, don’t use it)</p>
+<p>(They swap phase from vocal model into instrumental model result to alleviate noise/vocal buzzing <a href="https://colab.research.google.com/drive/13qM3HaQB6nh-OzCEH5RBzTVzTb4829oY?usp=sharing" target="_blank" rel="noopener">(</a><a href="https://colab.research.google.com/github/lucassantillifuck2fa/Music-Source-Separation-Training/blob/main/Phase_Fixer.ipynb" target="_blank" rel="noopener">OG</a>, <a href="https://colab.research.google.com/drive/13qM3HaQB6nh-OzCEH5RBzTVzTb4829oY?usp=sharing" target="_blank" rel="noopener">older outdated</a>, <a href="https://colab.research.google.com/drive/1uDXiZAHYk7dQajOLtaq8QmYXL1VtybM2" target="_blank" rel="noopener">newer outdated</a>)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Older:</p>
+<p><a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_cpu_beta" target="_blank" rel="noopener">mvsepless_cpu_beta</a></p>
+<p><a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_gpu_off" target="_blank" rel="noopener">mvsepless_gpu_off</a></p>
+<p>(the one above less models, and probably older ones)</p>
+<p><a href="https://huggingface.co/spaces/noblebarkrr/mvsepless_cpu_slow" target="_blank" rel="noopener">mvsepless_cpu_slow</a></p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>(dead) <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Colab_Inference_BSRofo_SW_fp16.ipynb" target="_blank" rel="noopener">Colab of 6 stem undef13 splifft</a> - SW BS-Roformer model, but in FP16 (almost identical metrics than in the above, but faster)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><a href="https://colab.research.google.com/github/Eddycrack864/KaraFan/blob/master/KaraFan_Improved_Version.ipynb" target="_blank" rel="noopener">KaraFan by Captain FLAM</a></p>
+<p>Outdated. Uses old models. It allows using currently all notable UVR instrumental and vocal models besides BS-Roformer, also in ensemble (with suggested ensemble presets - start with P5 for instrumentals and P4 for vocals), but with further tweaks and tricks in order to get the best quality of instrumentals and vocals sonically, but without overfocusing on SDR only, but on the overall sound. Usually more vocal residues than instrumental Roformers.</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>MVSEP-MDX23 v2</p>
+<p><a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/main/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/main/MVSep-MDX23-Colab.ipynb</a> (dead)</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>MVSEP-MDX23 v2.2</p>
+<p><a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.2/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.2/MVSep-MDX23-Colab.ipynb</a> (dead)</p>
+<p>MVSEP-MDX23 v2.3</p>
+<p><a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.3/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.3/MVSep-MDX23-Colab.ipynb</a> (dead)</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>jazzpear's soon to be 17-stem separation Colab (probably doesn’t work anymore)</p>
+<p><a href="https://colab.research.google.com/drive/1jrw-cAi-JqZpBi6wyT3YIp3x-XHhDm1W" target="_blank" rel="noopener">https://colab.research.google.com/drive/1jrw-cAi-JqZpBi6wyT3YIp3x-XHhDm1W</a></p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><a href="https://mvsep.com/" target="_blank" rel="noopener">https://mvsep.com/</a> (FLAC, WAV 24 bit/32 bit for MDX instrumentals and Demucs, Roformers, 100MB per file limit, MP3 320kbps available, 512 window size for VR models (all UVR 5 GUI models including WiP piano [it's better than Spleeter worse than GSEP]), /wo HQ_4, big choice of various architectures and models.</p>
+<p>Good instrumental models: MDX23C 16.66, MDX B&gt;HQ_3, BS-Roformer 17.55</p>
+<p>Good vocal models: MDX B&gt;voc_ft, MDX23C 16.66 (more bleeding, better quality</p>
+<p>Ensemble for paid users (instrumentals have fewer residues than 2.4 Jarredou Colab, but are muddier)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(old) In <strong>Demucs 3-UVR</strong> instrumental models - model 1 is less aggressive, model 2 is more destructive (sometimes it happens the opposite, though), the “bag” leaks even more,</p>
+<p>also, regular 4 stem model B - mdx_extra from Demucs 3 and also HT Demucs 4 (better ft model). For UVR-MDX models choose MDX model B, and the new field will appear. Biggest queue in the evenings till around 10 PM CEST, close to none around 15:00 (working days).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(old) Previously for free users only one UVR model without parameters for "lo-fi" option was available (unreleased model, mp3, 17kHz cutoff) and Demucs 3 (2 stem) (or 6 stems?) for registered users (site by of the authors) and Demucs 4 (4 stem) for premium users (and its better htdemucs_ft model for songs shorter than 5 minutes [better equivalent of previous demucs_extra model which wasn't quantized) and 7-8 minutes in the future (not sure if it also got replaced by 6s model for premium users as well).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Besides WAV, paid users get exclusive unreleased VR model when aggressiveness is set to minimum.</p>
+<h2 id="from-msst-msst-gui-and-pymms"><a href="../../tools/msst/">From: MSST, MSST-GUI and pymms</a></h2>
+<p><em>(Dead or discontinued)</em></p>
+<p>Q: “When running inference, I am getting tired of it creating a folder for each input file and putting individual stems inside that folder. Especially since most of the time I'm running single stem models and I only need the primary stem. I remember on a much older version, it wouldn't create folders, it would just copy the original filename and put the stem name at the end of it. So I was wondering what I could modify in newer versions to restore that behavior. I'm guessing that would be in inference.py, but don't exactly know where to look.” - Musicalman</p>
+<p>A: “You can download the "old" version from my forked repo's "colab-inference" branch, with old behaviour for results and folders. It's the version used in my colab notebooks, it should be preselected with that link:<br><a href="https://github.com/jarredou/Music-Source-Separation-Training/tree/colab-inference" target="_blank" rel="noopener">https://github.com/jarredou/Music-Source-Separation-Training/tree/colab-inference</a>” (dead) - jarredou</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<h3 id="mvsep-models-from-uvr5-gui-explained">MVSEP models from UVR5 GUI explained</h3>
+<ul class="dash">
+<li>Ensemble option - further developed custom code of the original MDX23 (not available in UVR) - custom tech, consisting of various models from UVR and in-house, non-public models unavailable in UVR</li>
+<li>Demucs 4 ft - (settings might be shifts 1 and overlap 0.75 as he tested once) - same as in Colabs or UVR</li>
+</ul>
+<p>MDX B (not sure about whether min, avg, max is set) - the option has MDX arch models:</p>
+<ul class="dash">
+<li>Newest MDX models added - Kimberley - Kim inst (ft other), Kim Vocal 1 &amp; 2, HQ_2, 3</li>
+<li>8.62 2022.01.01 - is NET 1 (9.7) with Demucs 2, this one has a new name now. It had slightly bigger SDR in the same <a href="https://mvsep.com/quality_checker/leaderboard2.php?&amp;sort=instrum&amp;page=40" target="_blank" rel="noopener">multisong</a> dataset as the newer model below - discrepancy vs UVR5 SDR results might be on the server side (e.g. different chunks), so it might be still the same. The dates can only relate to date of adding the model to the site and nothing more, not sure here, but it might be it - NET 1 is older model than below indeed. Looks like that the model is used with Demucs 2 enabled (at least he said it was configured like this at some point)</li>
+<li>8.51 2022.07.25 - might be vocal 423 a.k.a main, not sure if with Demucs 2 (judging how instrumental from inversion in 423 looked like - cannot be any inst model yet, since they were released in the end of 2022 - epoch 418 in September to be precise) - it was tested in multisong dataset on page 2 as MDX B (UVR 2022.07.250 - the date is the same as before, so nothing new here), can't say now if Demucs 2 is used here. In times of 9.7/NET 1 it was decreasing SDR a bit on I don't know which dataset, but instrumentals usually sounded kinda richer with this enabled. Now it's better to use other models to ensemble.</li>
+</ul>
+<p>The change in MDX-B models scheme was probably to unify SDR metrics to multisong dataset.</p>
+<ul class="dash">
+<li>Demucs 3 Model B - mdx_extra (and rather not mdx_extra_q as ZFTurbo said it's "original" and used mdx_extra name on the channel referring to this model; in most cases the one below should be better)</li>
+<li>Ultimate Vocal Remover HQ - the option has VR architecture models</li>
+</ul>
+<p>Window size used - 512</p>
+<p><a href="../../uvr/vr-models/#vr-models-settings-and-list">Here</a> are all VR arch model names</p>
+<ul class="dash">
+<li>UVRv5 Demucs - rather the same names</li>
+<li>MVSEp models - unavailable in UVR5</li>
+<li>MDX B Karaoke - Possibly MDX-UVR Karokee or MDX-UVR Karokee 2 (karokee_4band_v2_sn irc), maybe the latter</li>
+</ul>
+<p>The rest below on the MVSEP’s list is outdated and not really recommended to use anymore</p>
+<p><em>Issues using MVSEP</em></p>
+<ul class="dash">
+<li>NaN error during upload is usually cause by unstable internet connection, and it usually happens on mobile connections when you already upload more than one file elsewhere.</li>
+</ul>
+<p>If you have NaN error, just retry uploading your file.</p>
+<ul class="dash">
+<li>Rarely it can happen after upload that error about not uploaded file occurs - you need to upload your file again.</li>
+<li>If you finished separation and click back, model list can disappear till you won’t click on other algorithm and pick yours again. But if you click separate instead, it will process with the first model which was previously on the list (at least if it was also your previous choice).</li>
+<li>Slow download issues. Separation was complete, and I was listening to the preview when playback on the preview page simply stopped, and couldn't be started. Main page didn't load (other site worked).</li>
+</ul>
+<p>Also, I couldn't download anything. It showed 0b/s during attempt of downloading.</p>
+<p>Two solutions:</p>
+<ul class="dash">
+<li>close all MVSEP tabs completely and reopen</li>
+<li>Connect to VPN, preview some track, but after a short time, the same can happen and nothing is playing or buffering. Then fire up Free Download Manager, and simply copy the download link there, and it will start downloading. Later, the browser can also start downloading something you clicked a moment a go. Crazy.</li>
+</ul>
+<p>—</p>
+<p>Comparing to MDX with 14.7kHz cutoff, depending on a track, VR models only (not MDX/Demucs) might leave or cut more instruments or leave more constant vocal residues, but in general VR is trained model at 20kHz with possible mirroring covering 20-22kHz, generally less aggressive vocal removing (with exceptions) but most importantly, comparing to MDX, VR tends to leave some specific noise in a form of leftover artifacts of vocal bleeding, but from the other hand MDX, especially models with cutoff, can be more muddy and recall original track mastering less.</p>
+<h2 id="from-mdx23-zfturbo-jarredou-fork"><a href="../../tools/mdx23/">From: MDX23 (ZFTurbo, jarredou fork)</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>If you suffer from some vocal residues in v. 2.2.2, try out these settings</li>
+</ul>
+<p>BigShifts_MDX: 0</p>
+<p>overlap_MDX: 0.65</p>
+<p>overlap_MDXv3: 10</p>
+<p>overlap demucs: 0.96</p>
+<p>output_format: float</p>
+<p>vocals_instru_only: disabled (it will additionally give instrum2 output file for less vocal residues in some cases)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>E.g. different weight balance, in 2.2 with less MDXv3 and more VOC-FT.</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<ul class="dash">
+<li>For vocals in <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.2/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.2</a> (dead) you can test out <a href="https://cdn.discordapp.com/attachments/708579735583588366/1191316113166958622/image.webp" target="_blank" rel="noopener">these</a> (dead link) settings (21, 0, 20, 6, 5, 2, 0.8)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>In version 2.4, for 2 stems, UVR/ZFTurbo/Viperx following models are used:</p>
+<p>MDX23C Inst Voc HQ/MDX-Net HQ_4 and voc_ft (optionally)/VitLarge/BS-Roformer</p>
+<p>and for 4 stems:</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Jarredou made some fixes in the 2.2.2.x version in order to handle memory better with the MDX23C fullband model.</p>
+<p>“I've only removed the denoise double pass for demucs_6s, it's activated for other demucs models.”</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>jarredou:</p>
+<p>“you can use a workaround to have MDX23C InstVoc-HQ results only with (<a href="https://media.discordapp.net/attachments/767947630403387393/1162948305152655390/image.png?ex=653dcb02&amp;is=652b5602&amp;hm=307fa02087648792bc7a598cab1fd21af1d1d066903cd6619758b1f0930dabf6&amp;=&amp;width=953&amp;height=646" target="_blank" rel="noopener">dead</a>) settings:</p>
+<p>(all weights beside MDXv3 set to 0, BigShifts_MDX set to min. of 1, and demucs overlap 0 [at least for vocal_instru_only)</p>
+<p>You can use a higher "overlap_MDXv3" value than in the screenshot to get slightly better results.</p>
+<p>(and also, as it's only a workaround, it will still process the audio with other models, but they will not be used for final result as their weights = 0)</p>
+<p>(MDX23C InstVoc-HQ = MDXv3 here)</p>
+<p>You can also use the defaults settings &amp; weights, as it scores a bit higher SDR than InstVoc alone ”</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Be aware that <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/2.0/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.0</a> version wasn’t updated with:</p>
+<p>!python -m pip install ort-nightly-gpu --index-url=<a href="https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/ort-cuda-12-nightly/pypi/simple/" target="_blank" rel="noopener">https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/ort-cuda-12-nightly/pypi/simple/</a></p>
+<p>Or in case of credential issues, you can try out this instead:</p>
+<p>!python -m pip -q install onnxruntime-gpu --extra-index-url <a href="https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/onnxruntime-cuda-12/pypi/simple/" target="_blank" rel="noopener">https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/onnxruntime-cuda-12/pypi/simple/</a></p>
+<p>Hence, it’s slow (so use 2.1-2.3 instead as they work as intended or add the line at the end of the first cell yourself)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><strong><em>Comparisons of MDX23 (probably v. 2.0) vs single demucs_ft model by A5</em></strong></p>
+<p>The Beatles - She Loves You - 2009 Remaster (24-bit - 44.1kHz)</p>
+<p>So I tried out the MDX23 Colab with She Loves You, which is easily the most ratty sounding of all the Beatles recordings, as it is pure mono and the current master was derived from a clean vinyl copy of the single circa 1980. So if it can handle that, it can handle anything. And well, MDX23 is very nice, certainly on par with htdemucs_ft, and maybe even better. I'm surprised. You can hear the air around the drums. Something that is relatively rare with demucs. And the bass is solid, some bleed but the tone and the air, the plucking etc is all there. Plus, the vocals are nicer, less drift into the 'other' stem.</p>
+<p>John Lennon - Now and Then (Demo) - Source unknown (16-bit - 44.1kHz)</p>
+<p>OK, another test, this time on a John Lennon demo, Now and Then. The vocals are solid, MDX23 at 0.95 overlap is catching vocals that were previously in htdemucs_ft being lost to the piano. So, yeah, it's pretty good. MDX23 is now my favored model. In fact, upon listening to the vocals, it's picking up, from a demo, from a poor recording, on a compact cassette, lip smacks, breathing and other little non-singing quirks. It's like literally going back and having John record in multitrack.</p>
+<p>Queen - Innuendo - CD Edition TOCP-6480 (16-bit 44.1kHz)</p>
+<p>Every single model fell down with Freddie Mercury's vocals, not anymore. (...) I've heard true vocal stems from his vocals and the MDX23 separation sounds essentially like that. We're now approaching the 'transparent' era of audio extraction.</p>
+<p>NOTE: [voc_ft not tested] for Innuendo, will be tested by 07/07/2023</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Colab instruction by Infisrael for old versions</em></p>
+<p>Install it, click on the play button and wait until it's finished (should show a green checkmark in the side).</p>
+<p>It will ask you for permission for this notebook to access your Google Drive files, you can either accept or deny it (it is recommended to accept it if you want to use Google Drive as i/o for your files).</p>
+<p>After you've done installing it, go to the configuration, it's below the 'Separation' tab.</p>
+<p><a href="https://i.imgur.com/qD9jsYG.png" target="_blank" rel="noopener">https://i.imgur.com/qD9jsYG.png</a> (dead)</p>
+<p>(Recommended settings)</p>
+<p>Input "`overlap_large`" &amp; "`overlap_slow`" with what you desire, at the highest (1.0), it will process slower but will give you a better quality. The default values for large are (0.6), and for small (0.5) [with 0.8 still being balanced in terms of speed and quality].</p>
+<p>Input "`folder_path`" with the folder destination where you have uploaded the audio file you'd like to separate</p>
+<p>Input "`output_folder`" with the folder you'd like the stems to be separated</p>
+<p>Change your desired path after `/content/drive/MyDrive/`, so for example:</p>
+<p>&gt; `folder_path: /content/drive/MyDrive/input`</p>
+<p>&gt; `output_folder: /content/drive/MyDrive/output`</p>
+<p>You can also make use of "`chunk_size`" and put it in a higher value  by a little, but if you experience memory issues, lower it, default value for it is 500000.</p>
+<p>Afterwards, click on the play button to start the separation, **make sure** you uploaded the audio file in the `folder_path` you provided.</p>
+<p>After it's done, it will output the stems in the `output_folder`.</p>
+<p>Also note, "`filename_instrum`" is the inversion of the separated vocals stems against the original audio.</p>
+<p>"`filename_instrum2`" is the sum of the Drums + Bass + Other stems that are obtained by processing "`instrum`" with multiple Demucs models.</p>
+<p>So "`instrum`" is the most untouched and "`instrum2`" can have fewer vocals residues.</p>
+<h2 id="from-demucs-3-and-4"><a href="../../tools/demucs/">From: Demucs 3 and 4</a></h2>
+<p><em>(Outdated)</em></p>
+<p>for 4 stems</p>
+<p>(SDR 7.7 for 4 stems, it’s better than Spleeter (which is SDR 6.5-7), or better than MDX 4 stem. In most cases, it’s even better than Audioshake - at least on tracks without leading guitar)</p>
+<p>Accompanied by MDX-UVR 9.7 vocal model, it gives very good 4 stem separation results</p>
+<p>(For Demucs 4 a.k.a "htdemucs" check below)</p>
+<p><a href="https://colab.research.google.com/drive/1yyEe0m8t5b3i9FQkCl_iy6c9maF2brGx?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/1yyEe0m8t5b3i9FQkCl_iy6c9maF2brGx?usp=sharing</a> (by txmutt), alternatively with <a href="https://colab.research.google.com/drive/1Q-mD-ypAoaaTzmt52nMiml10Wz0NgOMT?usp=sharing" target="_blank" rel="noopener">float32</a> here</p>
+<p>Or <a href="https://huggingface.co/spaces/akhaliq/demucs" target="_blank" rel="noopener">https://huggingface.co/spaces/akhaliq/demucs</a></p>
+<p>Or <a href="https://mvsep.com/" target="_blank" rel="noopener">https://mvsep.com/</a></p>
+<p>Pick up from the list Demucs Model B there.</p>
+<p>You can export result files in MP3 320kbps, WAV and FLAC. File limit is 100MB and has a 10 minute audio length limit.</p>
+<p>To use Demucs 3 locally: <a href="https://discord.com/channels/708579735583588363/777727772008251433/909145349426384917" target="_blank" rel="noopener">https://discord.com/channels/708579735583588363/777727772008251433/909145349426384917</a></p>
+<p>Currently, all the code uses now main branch which is Demucs 4 (previously HT) but these Colabs use old mdx_extra model.</p>
+<p>Demucs 3 UVR models 2 stem only available on MVSEP.com or in UVR5 GUI (nice results in cases when you suffer vocal bleeding i regular UVR5, GSEP, MDX 9.7 - model 1 less aggressive, model 2 more destructive, model bag has more bleeding of all three).</p>
+<h2 id="from-gsep-gaudio"><a href="../../tools/gsep/">From: GSEP (GAudio)</a></h2>
+<p><em>(Outdated)</em></p>
+<p><em>(outdated) About its SDR</em></p>
+<p><a href="https://gaudiolab.com/ai_source_separation_technology/" target="_blank" rel="noopener">10.02 SDR</a> for vocal model (vs Byte Dance 8.079) on seemingly MDX21 chart, but non-SDR rated newer model(s) were available from 09.06.22, and later by the end of July, and now new model is released since 6 September (there were 4 or 5 different vocal/instrumental models in total so far, the last introduced somewhere in September and no models update was performed with later UI update). <a href="https://mvsep.com/quality_checker/leaderboard.php?sort=insrum" target="_blank" rel="noopener">MVSEP SDR comparison</a> chart on their dataset, shows it's currently around SDR 9 for both instrumental and vocals, but I think evaluation done on <a href="https://www.aicrowd.com/challenges/music-demixing-challenge-ismir-2021/leaderboards?challenge_leaderboard_extra_id=869&amp;challenge_round_id=886&amp;post_challenge=true" target="_blank" rel="noopener"><em>demixing challenge</em></a> (first model) was more precise. Be aware that GSEP causes the issue of cancelling different sounds which cannot be found in any stem.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(might be fixed too) <strong>If you don’t see all stems after separation</strong> (e.g. while choosing 2 stems, only vocals or only instrumental is shown) and only one stem can be downloaded (can’t be done on mobile browser) - workaround:</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(rather fixed) If you have “<strong><em>no audio</em></strong>” error all the time when separation is done, or preview loading is infinite, or you have only one stem, also -</li>
+</ul>
+<p>In PC Chrome go to DevTools&gt;Network&gt;<a href="https://media.discordapp.net/attachments/708579735583588366/1123682568399749271/image.png?width=1222&amp;height=634" target="_blank" rel="noopener">All</a> and refresh this audio preview site, and new entries will show up on the right, which among others will list filenames with your input file name with stems names e.g. "rest of targets" in the end.</p>
+<p>Double click it or click RBM on it and press open on new tab, and download will start.</p>
+<p>If no filenames to download appear on the list, press CTRL+R to refresh the site, and now they should appear.</p>
+<p>In specific cases, files in the list won’t show up, and you will be forced to log in to GSEP using incognito mode (the same account and result can be used). Also, make sure you have enough of disk space on C:.</p>
+<p>Alternatively, clean site/browser cache (but the latter didn't help me at some point in the past, don't know how now).</p>
+<p>If still the same, use VPN and/or new account (all three at the same time only in very specific cases when everything fails). You can also use different browser.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(fixed) Also on mobile, the file may not appear on your list after upload, and you need to refresh the site.</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>It has “much superior” other stem than Demucs or even better than Audioshake. It has changed since 6 September 2022, but probably got updated since then and is probably fine.</p>
+<p>As for 14.10.22 piano model sounds “very impressive”.</p>
+<p>As for the first version of the model comparable vocal stem to MDX-UVR 9.7, but with current limitation to mp3 320kbps and worse drums and bass than Demucs (not in all cases). Usually less bleeding in instrumentals than VR architecture models.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>As for June 2023 gsep is still the best in most cases for stems, not anywhere close to being dead</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>(outdated) </em></p>
+<p>If your stems can’t be downloaded after you click the download button, go to Tools for Developers in your browser and open the console and retry. Now you should see an error with file address and your file name in it. You can simply copy the address to the address bar and start downloading it.</p>
+<p>(Outdated - 3rd model changes) The quality of hi-hats is enhanced, sometimes at the cost of less vivid snare in less busy mix, while it’s usually better in busy mix now, but it sometimes confuses snare in tracks when it sounds similar to hi hat making it worse than it was. So a trap with lots of repetitive hi-hats and also tracks with a busy mix should sound better now.</p>
+<h2 id="from-karafan"><a href="../../tools/karafan/">From: KaraFan</a></h2>
+<p><em>(Dead or discontinued)</em></p>
+<p>Older 1.3 version Colab fork by Kubinka was deleted.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>KaraFan used to have lots of versions which differ in these aspects with an aim to have the best result in the recent Colab/GUI version. E.g. v.3.1 used to have more vocal residues than in 1.3 version and even more than in HQ_3 model on its own, and it got partially fixed in 3.2 (if not entirely). But 1.3 irc, had some overlapped frequency issue with SRS disabled, which makes the instrumentals brighter, but it got fixed later. The current version at the time of writing this excerpt is 4.2, with pretty good opinions for v.4.1 shortly before.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(no longer necessary in the fixed <a href="https://colab.research.google.com/drive/1HwCKsVMGotBvkHe1bfR8Q5POZsrRx-iu" target="_blank" rel="noopener">Colab</a>) If you suffer from very slow or unfinishable separations in the Colab using non-MDX23C models (e.g. stuck on voc_ft without any progress), use fixed Colab (the onnxruntime-gpu line added in the end of the first cell)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(rather fixed) As for 4.2 version, session crashes for free Colab users can occur, due to running out of memory. You can try out shorter files.</li>
+</ul>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>Output quality in Ripple is: 256kbps M4A (320kbps max) and lossless (introduced later). 50MB upload limit, 4 stems</p>
+<p>Min. iOS version: 14.1</p>
+<p>Ripple is only for US region (which you can change, more below)</p>
+<p><strong>Ripple no longer separates stems </strong>(there's an error "couldn't complete processing please try again")</p>
+<p>Ripple for iOS: <a href="https://apps.apple.com/us/app/ripple-music-creation-tool/id6447522624" target="_blank" rel="noopener">https://apps.apple.com/us/app/ripple-music-creation-tool/id6447522624</a></p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Capcut for Android: <a href="https://play.google.com/store/apps/details?id=com.lemon.lvoverseas" target="_blank" rel="noopener">https://play.google.com/store/apps/details?id=com.lemon.lvoverseas</a></p>
+<p>(separation only for Pro, Indian users sometimes via VPN)</p>
+<p>Capcut a.k.a. Jianying (2 stems) works also on Windows (only in Jianying Pro, separation option is available)</p>
+<p>Can be used instead of Ripple if you're on unsupported iOS below 14.1 or don’t have iOS. To get Ripple you can also use a virtual machine remotely instead (instructions below). Ripple can also be run on your M1 Mac using app sideloading (instructions below).</p>
+<p>Ripple = better quality than CapCut as of now (and fullband)</p>
+<p>with fixed the click/artifacts using cross-fade technique between the chunks.</p>
+<p>Capcut = “the results are really low quality but if you export the instrumental and invert it with the lossless track, you will get the vocals with the noise which is easy to remove with mdx voc ft for example, then you can invert the lossless processed vocals with the original and have it in better quality.</p>
+<p>The vocals are very clean from cap cut, almost no drum bleed”</p>
+<p>Ripple and Capcut uses SAMI-Bytadance arch (later known as BS-Roformer), but it’s a different model with worse SDR than on the leaderboard. It was developed by Bytedance (owner of TikTok) for MDX23 competition, and holds the top of our MVSEP leaderboard. It was published on iOS and for the US region as “Ripple - Music Creation Tool” app. Furthermore, it's a multifunctional app for audio editing, which also contains a 4 stem separation model. Similar situation with Capcut (which is 2 stems only IRC). The model itself is not the same as for MDX23 competition (SAMI ByteDance v1.0), as they said, models for apps were trained on 128kbps mp3 files to avoid copyright issues, but it’s the same arch, just scores a bit lower (even when exported losslessly for evaluation). SDR for Ripple is naturally better than for Capcut.</p>
+<p>Seems like there is no other Pro variant for Capcut Android app, so you need to unlock regular version to Pro.</p>
+<p>At least the unlocked version on apklite.me have a link to the regular version, so it doesn't seem to be Pro app behind any regional block. But -</p>
+<p>"Indian users - Use VPN for Pro" as they say, so similar situation like we had on PC Capcut before. Can't guarantee that unlocked version on apklite.me is clean. I've never downloaded anything from there.</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p><em>Bleeding</em></p>
+<p>Bas Curtiz found out that decreasing volume of mixtures for Ripple by -3dB (sometimes -4dB) eliminates problems with vocal residues in instrumentals in Ripple. <a href="https://cdn.discordapp.com/attachments/708579735583588366/1165647205600854118/Ripple_vs_-6db_example_2.mp4" target="_blank" rel="noopener">Video</a></p>
+<p>This is the most balanced value, which still doesn't take too many details out of the song due to volume attenuation.</p>
+<p>Other good values purely SDR-wise are -20dB&gt;-8dB&gt;-30dB&gt;-6dB&gt;-4dB&gt; /wo vol. decr.</p>
+<p>The method might be potentially beneficial for other models, and probably work best for the loudest tracks with brickwalled waveforms.</p>
+<p>The other stem is gathered from inversion to speed up the separation process. The consequence is bleeding in instrumentals.</p>
+<ul class="dash">
+<li>If you suffer from bleeding in other stem of 4 stems Ripple, beside decreasing volume by e.g. 3/4dB also “when u throw the 'other stem' back into ripple 4 track split a second time, it works pretty well [to cancel the bleeding]”</li>
+</ul>
+<p>The forte of the Ripple is currently vocals - the algo is very good at differentiating what is vocals and what is not, although they can sound “filtered” at times.</p>
+<p>Currently, the best SDR for public model/AI, but it gives the best results for vocals in general. For instrumentals, it rather doesn’t beat paid Dango.ai (and rather not KaraFan and HQ_3 or 1648/MDX23C fullband too).</p>
+<p>It's good for vocals, also for cleaning vocal inverts, and surprisingly good for e.g. Christmas songs, (it handled hip-hop, e.g. Drake pretty well). It's better for vocals than instrumentals due to residues in other stem - bass is very good, drums also decent, kicks even one if not the best out of all models, as they said some fine-tuning was applied to drums stem. Vocals can be used for inversion to get instrumentals, and it may sound clean, but rather not as good as what 2 stem option or 3 stem mixdown gives as output is lossy.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><strong>Capcut </strong>(2 stems only)</p>
+<p><a href="https://www.capcut.cn/" target="_blank" rel="noopener">https://www.capcut.cn/</a></p>
+<p>It is a new Windows and Android app which contains the same arch as Ripple inst/vocal, but lower quality model, and without an option of exporting 4 stems.</p>
+<p>It normalizes the input, so you cannot use Bas’ trick to decrease volume by -3dB to workaround the issue of bleeding like in Ripple (unless you trick out the CapCut, possibly by adding some loud sound in the song with decreased volume).</p>
+<p>“At the moment the separation is only available in Chinese version of Windows app which is jianyingpro, download available at capcut.cn [probably here - it’s where you’re redirected after you click “Alternate download link” on the main page, where download might not work at all]</p>
+<p>Some people cannot find the settings on <a href="https://media.discordapp.net/attachments/875539590373572648/1163477679736102932/image.png?ex=653fb807&amp;is=652d4307&amp;hm=567a1806a464224601faa2e16b43ba2ff856d8a70355e3926d116869cefb1360" target="_blank" rel="noopener">this</a> screen in order to separate.</p>
+<p>Separation doesn't require sign up/login, but exporting does, and requires VIP, which is paid depending on whether you’re from rich or poor country, then it’s free.</p>
+<ul class="dash">
+<li>There’s a workaround for people not able to split using Capcut for Windows in various regions.</li>
+<li>Bas Curtiz' new video on how to install and use Capcut for separation incl. exporting:</li>
+</ul>
+<p><a href="https://www.youtube.com/watch?v=ppfyl91bJIw" target="_blank" rel="noopener">https://www.youtube.com/watch?v=ppfyl91bJIw</a></p>
+<p>"It's a bit of a hassle to set it up, but do realize:</p>
+<ul class="dash">
+<li>This is the only way (besides Ripple on iOS) to run ByteDance's model (best based on SDR).</li>
+<li>Only the Chinese version has these VIP features; now u will have it in English</li>
+<li>Exporting is a paid feature (normally); now u get it for free</li>
+</ul>
+<p>The instructions displayed in the video are also in the YouTube description."</p>
+<ul class="dash">
+<li>mitmproxy <a href="https://cdn.discordapp.com/attachments/708579735583588366/1167458847963746364/mitmproxy_script.py" target="_blank" rel="noopener">script</a> allowing to save to FLAC instead of AAC (although it just reencodes from AAC 113kbps with 15.6kHz lowpass filter). It’s a bit more than script. See the <a href="https://www.youtube.com/watch?v=gEQFzj6-5pk" target="_blank" rel="noopener">full</a> tutorial.</li>
+<li>For some people using mitmproxy scripts for Capcut (but not everyone), they “changed their security to reject all incoming packet which was run through mitmproxy. I saw the mitmproxy log said the certificate for TLS not allowed to connect to their site to get their API. And there are some errors on mitmproxy such as events.py or bla bla bla... and Capcut always warning unstable network, then processing stop to 60% without finish.” ~hendry.setiadi</li>
+</ul>
+<p>“At 60% it looks like the progress isn't going up, but give it idk, 1 min tops, and it splits fine.” - Bas</p>
+<p>“in order to install pydub within mitmproxy, you additionally need to:</p>
+<p>open up CMD</p>
+<p>pip install mitmproxy</p>
+<p>pip install pydub”</p>
+<ul class="dash">
+<li>IntroC created a <a href="https://drive.google.com/drive/folders/12m1qrRNpsTrCxfioG9xzcZUYTV0Gl8Ap" target="_blank" rel="noopener">script</a> for mitmproxy for Capcut allowing fullband output, by slowing down the track. <a href="https://www.youtube.com/watch?v=-34Q5rJ68pI" target="_blank" rel="noopener">Video</a></li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Older Capcut instruction:</p>
+<p>The <a href="https://cdn.discordapp.com/attachments/708595418400817162/1166823721831501834/Testing_CapCut_workaround.mp4" target="_blank" rel="noopener">video</a> demonstration of below:</p>
+<p>0. Go offline.</p>
+<p>1. Install the Chinese version from <a href="https://www.capcut.cn/" target="_blank" rel="noopener">capcut.cn</a></p>
+<p>2. Use <a href="https://wetransfer.com/downloads/301dd839f2b7af2a0bcfdaf3188ff1a420231025163008/049ffb" target="_blank" rel="noopener">these</a> files copied over your current Chinese installation in:</p>
+<p>C:\Users\(your account)\AppData\Local\JianyingPro</p>
+<p>Don’t use English patch provided below (or the separation option will be gone)</p>
+<p>3. Now open CapCut, go online after closing welcome screen, happy converting!</p>
+<p>4. Before you close the app, go offline again (or the separation option will be gone later).</p>
+<p>! Before reopening the app, go offline again, open the app, close welcome screen, go online, separate, go offline, close. If you happen to missed that step, you need to start from the beginning of the instruction.</p>
+<p>(no longer works after 4.6 to 4.7 update, as it freezes the app) The only thing that seems to enable vocal separation without requiring replacing everything, is to replace that <a href="https://cdn.discordapp.com/attachments/708595418400817162/1167169672580440195/SettingsSDK.zip" target="_blank" rel="noopener">SettingsSDK</a> folder contents inside User Data. It's probably the settings_json file inside responsible for that.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>FYI - the app doesn’t separate files locally.</p>
+<p>The quality of separation vs Capcut is not exactly the same as Ripple. Seeing by spectrograms, there is a bit more information in vocals in Capcut, while Ripple has a bit more information in spectrum in instrumentals.</p>
+<p>Separated vocal file is encrypted and located in C:\Users\yourusername\AppData\Local\JianyingPro\User Data\Cache\audioWave”</p>
+<p>The unencrypted audio file in AAC format is located at \JianyingPro Drafts\yourprojectname\Resources\audioAlg (ends with download.aac)</p>
+<p>“To get the full playable audio in mp3 format, a trick that you can do is drag and drop the download.aac file into Capcut and then go to export and select mp3. It will output the original file without randomisation or skipping parts”</p>
+<p>(although it resulted in VIP option disappearing but Bas somehow managed to integrate it in his new video tutorial, and it started to work, English translation isn't the culprit of the problem, but if you use both language pack and SettingsSDK folder from above)</p>
+<p>You can replace the zh-Hans.po file with <a href="https://cdn.discordapp.com/attachments/875539590373572648/1163902105006903347/zh-Hans.po" target="_blank" rel="noopener">English one</a> to have English language on Chinese version of the app possessing separation feature in:</p>
+<p>jianyingpro/4.6.1.10576/Resources/po</p>
+<p>While you can’t use that language pack, you can always use Google Translate to transform Chinese into your own language on a screen of your smartphone.</p>
+<p><a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwk_qynMHMwquSfQZFrrn30F355Ihta_GHQNo7vhnPUhfjj-kUiqSRBiLQbPlgmB5Gqro&amp;usqp=CAU" target="_blank" rel="noopener">https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwk_qynMHMwquSfQZFrrn30F355Ihta_GHQNo7vhnPUhfjj-kUiqSRBiLQbPlgmB5Gqro&amp;usqp=CAU</a></p>
+<p><a href="https://support.google.com/translate/answer/6142483?hl=en&amp;co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">https://support.google.com/translate/answer/6142483?hl=en&amp;co=GENIE.Platform%3DDesktop</a></p>
+<p>“Trying out capcut, the quality seems the same as the Ripple app (low bitrate mp3 quality)</p>
+<p>at least the voice leftover bug is fixed, lol”</p>
+<p>Random vocal pops from Ripple are fixed here.</p>
+<p>Also, it still has the same clicks every 25 seconds as before in Ripple.</p>
+<p>Capcut adds 1024 extra samples at the beginning, and 16 extra samples at the end of the file.</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p><strong>How to change region to US </strong></p>
+<p><strong>in order to make Ripple work on iOS</strong></p>
+<p>in Apple App Store to make "Ripple - Music Creation Tool" (SAMI-Bytedance) work.</p>
+<p><a href="https://support.apple.com/en-gb/HT201389" target="_blank" rel="noopener">https://support.apple.com/en-gb/HT201389</a></p>
+<ul class="dash">
+<li>Bas' <a href="https://media.discordapp.net/attachments/708595418400817162/1146727313963237406/Ripple_iOS_iPad_mini_2_-_demo.mp4" target="_blank" rel="noopener">guide</a> to change region to US for Ripple on iOS</li>
+</ul>
+<p><a href="https://www.bestrandoms.com/random-address-in-us" target="_blank" rel="noopener">https://www.bestrandoms.com/random-address-in-us</a></p>
+<p>Or use this Walmart address in Texas, the number belongs to an airport.</p>
+<p>Do it in App Store (where you have the person-icon in top right).</p>
+<p>You don't have to fill credit cards details, when you are rejected,</p>
+<p>reboot, check region/country... and it can be set to the US already.</p>
+<p>Although, it can happen for some users that it won't let you download anything forcing your real country.</p>
+<p>"I got an error because the zip code was wrong (I did enter random numbers) and it got stuck even after changing it.</p>
+<p>So I started from the beginning, typed in all the correct info, and voilà"</p>
+<p>If ''you have a store credit balance; you must spend your balance before you can change stores''.</p>
+<p>It needs (an old?) a simcard to log your old account out if necessary</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<h3 id="ripple-on-windows-or-macos">Ripple on Windows or MacOS</h3>
+<ul class="dash">
+<li>Another way to use <strong>Ripple</strong> without Apple device -</li>
+</ul>
+<p><strong>virtual machine</strong></p>
+<p>Sideloading of this mobile iOS app is possible on at least M1 Macs.</p>
+<ul class="dash">
+<li>Saucelabs</li>
+</ul>
+<p>Sign up at <a href="https://saucelabs.com/sign-up" target="_blank" rel="noopener">https://saucelabs.com/sign-up</a></p>
+<p>Verify your email, upload this as the IPA: <a href="https://decrypt.day/app/id6447522624/dl/cllm55sbo01nfoj7yjfiyucaa" target="_blank" rel="noopener">https://decrypt.day/app/id6447522624/dl/cllm55sbo01nfoj7yjfiyucaa</a></p>
+<p>Rotating puzzle captcha for TikTok account can be tasking due to low framerate. Some people can do it after two tries, others will sooner run out of credits, or completely unable to do it.</p>
+<ul class="dash">
+<li><a href="https://mobiledevice.cloud/" target="_blank" rel="noopener">https://mobiledevice.cloud/</a></li>
+</ul>
+<p>Mobile device cloud</p>
+<ul class="dash">
+<li>Scaleway</li>
+</ul>
+<p>"if you're desperate you can rent an M1 Mac on scaleway and run the app through that for $0.11 an hour using this <a href="https://github.com/PlayCover/PlayCover" target="_blank" rel="noopener">https://github.com/PlayCover/PlayCover</a>”</p>
+<p>IPA file:</p>
+<p><a href="https://www.dropbox.com/s/z766tfysix5gt04/com.ripple.ios.appstore_1.9.1_und3fined.ipa?dl=0" target="_blank" rel="noopener">https://www.dropbox.com/s/z766tfysix5gt04/com.ripple.ios.appstore_1.9.1_und3fined.ipa?dl=0</a></p>
+<p>"been working like a dream for me on an M1 Pro… I've separated 20+ songs in the last hour"</p>
+<p>More info:</p>
+<p>-<a href="https://cdn.discordapp.com/attachments/708579735583588366/1146136170342920302/image.png" target="_blank" rel="noopener">https://cdn.discordapp.com/attachments/708579735583588366/1146136170342920302/image.png</a></p>
+<ul class="dash">
+<li>“keep in mind that the vm has to be up for 24 hours before you can remove it, so it'll be a couple bucks in total to use it”</li>
+</ul>
+<p><strong>Fixing chunking artefacts </strong>(probably fixed)</p>
+<ul class="dash">
+<li>Every 8 seconds there is an artifact of chunking in Ripple. Heal feature in Adobe Audition works really well for it:</li>
+</ul>
+<p><a href="https://www.youtube.com/watch?v=Qqd8Wjqtx-8" target="_blank" rel="noopener">https://www.youtube.com/watch?v=Qqd8Wjqtx-8</a></p>
+<p>-The same explained on RX10 example and its Declick feature:</p>
+<p><a href="https://www.youtube.com/watch?v=pD3D7f3ungk" target="_blank" rel="noopener">https://www.youtube.com/watch?v=pD3D7f3ungk</a></p>
+<p><strong>Volcengine </strong>(a.k.a. The sami-api-bs-4track - 10.8696 SDR Vocals)</p>
+<p><a href="https://www.volcengine.com/docs/6489/72011" target="_blank" rel="noopener">https://www.volcengine.com/docs/6489/72011</a></p>
+<p>Ripple/SAMI Bytedance's API was found. If you're Chinese, you can go through it easier -</p>
+<p>you need to pass the Volcengine facial/document recognition, apparently only available to Chinese people</p>
+<p>We already evaluated its <a href="https://mvsep.com/quality_checker/entry/4750" target="_blank" rel="noopener">SDR</a>, and it even scored a bit better than Ripple itself.</p>
+<p>"API from volcengine only return 1 stem result from 1 request, and it offers vocal+inst only, other stems not provided. So making a quality checker result on vocal + instrument will cost 2x of its API charging.</p>
+<p>Something good is that volcengine API offers 100 min free for new users"</p>
+<p>API is paid 0.2 CNY per minute.</p>
+<p>It takes around 30 seconds for one song.</p>
+<p>It was 1.272 USD for separating 1 stem out MVSEP's multisong dataset (100 tracks x 1 minute).</p>
+<p>"My only thought is trying an iOS Emulator, but every single free one I've tried isn't far-fetched where you can actually download apps, or import files that is"</p>
+<p>So far, Ripple didn't beat voc_ft (although there might be cases when it's better) and Dango.</p>
+<p>Samples we got months ago are very similar to those from the app, also *.models files have SAMI header and MSS in model files (which use their own encryption), although processing is probably fully reliable on external servers as the app doesn't work offline (also model files are suspiciously small - few megabytes, although it's specific for mobilenet models). It's probably not the final iteration of their model, as they allegedly told someone they were afraid that their model will leak, but better than the first iteration judging by SDR with even lossy input files.</p>
+<p>Later they told that it’s different model than the one they previously evaluated, and that time it was trained with lossy 128kbps files due to some “copyright issues”.</p>
+<p>"One thing you will notice is that in the Strings &amp; Other stem there is a good chunk of residue/bleed from the other stems, the drum/vocal/bass stems all have very little to no residue/bleed" doesn't exist in all songs.</p>
+<p>It's fully server-based, so they may be afraid of heavy traffic publishing Ripple worldwide, and it's not certain whether it will happen.</p>
+<p>Thanks to Jorashii, Chris, Cyclcrclicly, anvuew and Bas, Sahlofolina.</p>
+<p>Press information:</p>
+<p><a href="https://twitter.com/AppAdsai/status/1675692821603549187/photo/1" target="_blank" rel="noopener">https://twitter.com/AppAdsai/status/1675692821603549187/photo/1</a></p>
+<p><a href="https://techcrunch.com/2023/06/30/tiktok-parent-bytedance-launches-music-creation-audio-editing-app/" target="_blank" rel="noopener">https://techcrunch.com/2023/06/30/tiktok-parent-bytedance-launches-music-creation-audio-editing-app/</a></p>
+<p>Site:</p>
+<p><a href="https://www.ripple.club/" target="_blank" rel="noopener">https://www.ripple.club/</a></p>
+<p><strong>BS-RoFormer </strong></p>
+<p>Used architecture in Capcut/Ripple (now defunct). Their paper was published and later reimplemented by lucidrains for training and inferencing:</p>
+<p><a href="https://github.com/lucidrains/BS-RoFormer" target="_blank" rel="noopener">https://github.com/lucidrains/BS-RoFormer</a></p>
+<p>Later, <a href="https://github.com/lucidrains/BS-RoFormer/blob/main/bs_roformer/mel_band_roformer.py" target="_blank" rel="noopener">Mel-Band RoFormer</a> based on band split was released, which is faster, but doesn't provide such high SDR as BS. Mel variant might require some revision of the code, and its paper might lack some features need to keep up SDR-wise with extremely slow BS original variant. On paper, it should be better than BS-Roformer, but for some reason, models trained with Mel have worse results than with BS-Roformer (so probably problem with reimplementation from paper). Kim reworked her config, so the results with Mel models improved, but still are a tad lower than BS-Roformer. ZFTurbo includes training and inference of Roformers in his repository on GitHub.</p>
+<p>For more information, check the <a href="../../datasets-training/training/#training-models-guides">training</a> section.</p>
+<p><em>About ByteDance </em></p>
+<p>Winners of MDX23 competition. They said at the beginning, that it utilizes novel arch (so no weighting/ensembling of existing models). In times of v.0.1 seemingly the best vocals, not so good instrumentals, as it was once said by someone who heard samples, but they came a long way lately. It's all about their politics. It's a Chinese company responsible for TikTok, famous for d**k moves outside China - manipulating their algorithms - encourage of stupidity outside China, and greedy, wellness-centered attitudes for users in China (the app is currently banned in China), manipulating their algorithms to promote only black-white relationships in western countries, spying on users copying their clipboard, spying even on journalists to find their sources of information about the company, unauthorized remote access to TikTok user data from China, and also, a subject to ban in US and other countries for bad influence on children, data infringement by storing non-China users data directly on their servers which is against the law of many countries (there were some actions taken on it later). <a href="https://twitter.com/d1rtydan/status/1277081198624337920?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1278204068175818752%7Ctwgr%5E&amp;ref_url=https%3A%2F%2Fwww.wirtualnemedia.pl%2Fartykul%2Fhakerzy-anonymous-usuncie-tiktoka-to-aplikacja-do-szpiegowania-internautow-dlaczego-tiktok-jak-zainstalowac-jak-korzystac-z-aplikacji" target="_blank" rel="noopener">Decompiling TikTok analysis</a> (tons of spying improper behavior of the app). Currently, Bytedance is only around 40% owned by founders, Chinese investors, and their employees and the rest (60%) state global investors (incl. lots of American) and is pushed to sale more stakes to US risking US ban on the app.</p>
+<p>They said, the CEO, told them to hold this ByteDance arch for two years for themselves. Initially they had plans to release it in some kind of app, firstly at the end of June, later something was planned at the end of year, later they said something about two years (maybe more about open sourcing, but we can't have our hopes high). Previously, they said the case of open sourcing/releasing was stuck in their legal department. Later they told they used MUSDBHQ+500 songs for their dataset. These 500 songs could have been obtained illegally for training (although everyone does it), but they might be extremely cautious about it (or it's just an excuse). Eventually, they released Ripple and Capcut. Then they released the paper for the Bs/Mel archs, and it was implemented and coded by Lucidrains, so later could be used for training.</p>
+<p>Later, they seemingly spread information among users privately, that despite the similarities in SDR, the 18.75 score is a result of a trolling, someone other than ByteDance. Some people favoring ByteDance were rumored for disruptive, trolling behavior on our server too, harassing other users, or just being unkind to others etc. Besides, the same person responsible, was also the most informed about ByteDance next moves, and was also changing nicknames or accounts frequently. Also possessed great ML knowledge. Many coincidences. In the end, the same user, zmis (if you see the details of the account above), was behind a lot of newly created, accounts, which were banned on our server.</p>
+<p>The same day or in very similar period, a new account was created, conducting the same behavior, when previous was banned.</p>
+<p>The main core of their activities, was spreading misinformation about SDR metrics, telling that is the most important thing in the world, because their own arch is good at it, hence the narration.</p>
+<p>So don't bother, and do your good job not feeding troll from other company. They don't like competition, doing their own moves behind backdrops and become better.</p>
+<p>It’s not impossible to fake SDR results in the MVSEP leaderboard. For current public archs, you’d need to feed your dataset both by the songs in the evaluation dataset, keeping your regular big dataset in place, so you simply lose evaluation factor of this leaderboard, or you can simply mix your result stems with original stems. “SDR focuses more on lower frequencies, it can easily be fooled into giving a higher score if the lower frequencies are louder, Bas tested this theory and confirmed it”. you can boost the bass, and it will score +1 or +2 sdr higher or something, that's why It's not always reliable” - becruily</p>
+<p>Those results, which are not faked, are at least those, which were uploaded by various users evaluating the same public, available for offline use models, but usually uploaded with various parameters which affects SDR (so usually the better parameters, the higher SDR, but not always), remain consistent among various users evaluations with similar parameters and inference code, so scalability is correct and preserved, thus the results weren’t faked, and can be reproduced with similar SDR. For the other scores from unpublic inferences/models/methods, we simply trust ZFTurbo and rather viperx too, as they’re/were our trusted users for years. Also, the leaderboard in the current multisong dataset tends to give better SDR to the results with more residues on different occasions before, so the chart is simply not fully reliable for that, but rather not manipulated in its core either. It’s more a nature of SDR measurement and/or used dataset.</p>
+<p>ViperX trained the first community BS-Roformer model similar to SAMI v1.0 model, although 2 stems (and lower scoring Mel at the time). His BS model sounds similar to Ripple (although it's only 2 stem, while 4 stem Ripple variant scores a bit higher than the 2 stem variant, but still lower than ViperX and v1.0). Then there were a lot of community trained models like private one by ZFTurbo, and fine-tunes by various users (Kim, Unwa, Bas, ZFTurbo)</p>
+<p>Bas tried to train a model purely on multisong dataset only, but failed to surpass the SDR score of a 1.1 Bytedance’s model anyway. v1.1 has new arch enhancements to the arch, and will be presented on ISMIR2024 (white paper is already out; link in the <a href="../../datasets-training/training/#training-models-guides">Training </a>section).</p>
+<h2 id="from-dangoai-and-musicai"><a href="../../tools/dango-and-music-ai/">From: dango.ai and music.ai</a></h2>
+<p><em>(Outdated)</em></p>
+<p>(for older models) The combination of 3 different aggression settings (mostly the most aggressive in busy mix parts) gives the best results for Childish Gambino - Algorithm vs our top ensemble settings so far. But it's still far from ideal (and [not only] the most aggressive one makes instruments very muffled [but vocals are better cancelled too], although our separation makes it even a bit worse in more busy mix fragment).</p>
+<p>As for drums - better than GSEP, worse than Demucs 4 ft 32, although a bit better hihat. Not too easy track and already shows some diffrences between just GSEP and Demucs when the latter has more muffled hi-hats, but better snare, and it rather happens a lot of times</p>
+<p>(old) Samples:</p>
+<p><a href="https://discord.com/channels/708579735583588363/708579735583588366/1070546464322883664" target="_blank" rel="noopener">Instrumental</a></p>
+<p><a href="https://drive.google.com/drive/folders/1RSKoci8gPd4w2fRNb2rsJdrjPhaIfFxm?usp=sharing" target="_blank" rel="noopener">Drums</a></p>
+<h2 id="from-sample-and-prompt-based-separation"><a href="../../tools/prompt-based/">From: Sample and prompt-based separation</a></h2>
+<p><em>(Outdated)</em></p>
+<p>(old) ByteDance USS with Colab by jazzpear94</p>
+<p><a href="https://colab.research.google.com/drive/1lRjlsqeBhO9B3dvW4jSWanjFLd6tuEO9?usp=share_link" target="_blank" rel="noopener">https://colab.research.google.com/drive/1lRjlsqeBhO9B3dvW4jSWanjFLd6tuEO9?usp=share_link</a></p>
+<p>(old) Probably mirror (fixed March 2024):</p>
+<p><a href="https://colab.research.google.com/drive/1f2qUITs5RR6Fr3MKfQeYaaj9ciTz93B2" target="_blank" rel="noopener">https://colab.research.google.com/drive/1f2qUITs5RR6Fr3MKfQeYaaj9ciTz93B2</a><br>errors out with:</p>
+<p>“sed: can't read /usr/local/lib/python3.10/dist-packages/uss/config.py: No such file or directory”) (2025)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Special method of separation by viperx (ACERVO DOS PLAYBACK) edited by CyberWaifu</em></p>
+<p>Process music with Demucs to get drums and bass.</p>
+<p>Process music with MDX to get vocals.</p>
+<p>Separate left and right channels of vocals.</p>
+<p>Process vocal channels through Zero-Shot with a noise sample from that channel.</p>
+<p>Phase invert Zero-Shot's output to the channel to remove the noise.</p>
+<p>Join the channels back together to get processed vocals.</p>
+<p>Invert the processed vocals to music to get the instrumental.</p>
+<p>Separate left and right channels of instrumental.</p>
+<p>Process instrumental channels through Zero-Shot with a noise sample from that channel.</p>
+<p>Phase invert Zero-Shot's output to the channel to remove the noise.</p>
+<p>Join the channels back together to get processed instrumental.</p>
+<p>Process instrumental with Demucs to get other.</p>
+<p>Combine other with drums and bass to get better instrumental.</p>
+<p>So it sounds like Zero-Shot is being used for noise removal.</p>
+<p>As for how Zero-Shot and the noise sample works…</p>
+<h2 id="from-medley-vox-and-other-services"><a href="../../tools/medley-vox-and-others/">From: Medley Vox and other services</a></h2>
+<p><em>(Outdated)</em></p>
+<p>Sadly, the training code is extremely messy and broken, but a fork by Cyrus with instructions is planned, with releasing datasets including the one behind geo-lock. Datasets are huge and heavy.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Outdated</em></p>
+<p><a href="https://colab.research.google.com/drive/1StFd0QVZcv3Kn4V-DXeppMk8Zcbr5u5s?usp=sharing" target="_blank" rel="noopener">https://colab.research.google.com/drive/1StFd0QVZcv3Kn4V-DXeppMk8Zcbr5u5s?usp=sharing</a> (pip issues fixed 29.08.24, defunct as of 06.02.25)</p>
+<p>(outdated instructions, current Colab explains everything)</p>
+<p>“Run the 1st cell, upload song to folder infer_file, run the 2nd cell, get results from folder results = profit”</p>
+<p>Further explanations how to use the Colab:<br><em>``Run the 1st cell``</em></p>
+<p>So press the first "play" button then you load the Colab</p>
+<p><em>``upload song to folder infer_file``</em></p>
+<p>Looks like the folder for the input file has changed from infer_file to input in newer Colabs.</p>
+<p>So, once you started the first cell, and it finished, open Colab file manager (folder icon on the left) and go to /content/MedleyVox/input\</p>
+<p>Now paste your song there and wait till it's done.</p>
+<p><em>``run the 2nd cell``</em></p>
+<p>So the next play button below the first one once you scroll down a bit. Now it will start separation</p>
+<p><em>``get results from folder results``</em></p>
+<p>Go to file manager again and find /content/MedleyVox/results</p>
+<p>right-click on the result file and download it. Wait till it's done.</p>
+<p><em>``Currently, we have a duet/unison model 238 (default in Colab)``</em></p>
+<p>So you don't have to change anything in the Colab to separate using it.</p>
+<p>Old info</p>
+<p><a href="https://media.discordapp.net/attachments/900904142669754399/1050444866464784384/Screenshot_81.jpg" target="_blank" rel="noopener">https://media.discordapp.net/attachments/900904142669754399/1050444866464784384/Screenshot_81.jpg</a> (dead)</p>
+<p>Colab old</p>
+<p><a href="https://colab.research.google.com/drive/17G3BPOPBPcwQdXwFiJGo0pKrz-kZ4SdU" target="_blank" rel="noopener">https://colab.research.google.com/drive/17G3BPOPBPcwQdXwFiJGo0pKrz-kZ4SdU</a></p>
+<p>Older Colab</p>
+<p><a href="https://colab.research.google.com/drive/1EHJFBSDd5QJH1FQV7z0pbDRvz8yXQvhk" target="_blank" rel="noopener">https://colab.research.google.com/drive/1EHJFBSDd5QJH1FQV7z0pbDRvz8yXQvhk</a></p>
+<p>(The same one, but here you need to change the .ckpt, .json and .pth files there from Cyrus [more details in the video above].)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>For reference, you can check a <a href="https://mvsep.com/quality_checker/leaderboard.php?sort=insrum" target="_blank" rel="noopener">comparison</a> chart on MVSEP.com,</p>
+<p>or results of <a href="https://www.aicrowd.com/challenges/music-demixing-challenge-ismir-2021/leaderboards?challenge_leaderboard_extra_id=869&amp;challenge_round_id=886&amp;post_challenge=true" target="_blank" rel="noopener">demixing challenge</a> from Sony (kimberley_jensen there is 9.7 MDX-UVR model for vocals - 2nd best on the time)</p>
+<p>and watch <a href="https://youtu.be/gl5AKCgMSSc" target="_blank" rel="noopener">this</a> comparison.</p>
+<p>To hear 4 stems models comparison samples you can watch <a href="https://youtu.be/gl5AKCgMSSc" target="_blank" rel="noopener">this</a> video comparison (December 2022).</p>
+<p>It all also refers to new:</p>
+<h2 id="from-audioshake-lalalai-moises-and-others"><a href="../../tools/paid-services/">From: Audioshake, Lalal.ai, Moises and others</a></h2>
+<p><em>(Outdated)</em></p>
+<p>Audioshake is suspected that it is just MDX with expanded dataset, but there’s no evidence at the moment. Comparing to UVR/MDX-UVR NET 1 model, vocal stem is 9.793 vs 9.702 in free MDX-UVR, so they’re close as for vocals.</p>
+<p>Their researcher said they were training UMXHQ model at this period of time of 2020 Demixing Challenge.</p>
+<p>Free Demucs 3 has a much better SDR for drums and bass than Audioshake, however the <a href="https://cdn.discordapp.com/attachments/708912656370630717/952035316754174002/unknown.png" target="_blank" rel="noopener">SDR</a> for vocals and others is worse.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Upload limit is one minute, so theoretically you can cut and merge chunks, but AS will fade out each chunk, so you need to find specific overhead to begin every next chunk with, to merge chunks seamlessly (I don’t remember if it solves the problem of AS watermark, though).</p>
+<p>Then, you can download preview (chunk) for free using similar method like described in allflac section (Chrome Dev Tools -&gt; Network -&gt; Set filter to amazon) but result file is unfortunately only 128kbps mp3.</p>
+<p>They are now limiting how many audio files you can upload to preview, but that can easily be mitigated by just using a temporary email provider or adding “+1” or “+2” or “.” to your gmail address, so you will still receive your email e.g. y.o.u.r.m.a.i.l.@gmail.com is the same for Google as yourmail@gmail.com.</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>You can also ping Smudge, Baul Plart or Bas Curtiz in #request-separation to isolate some song to make this all easily just for you (edit. 09.02.2023 - at least the Bas’ tool stopped working, so the rest like AS Tool might be dead too - at least in terms of API access, not sure).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Older notes:</p>
+<p>“I love Demucs 3, although for some specific songs (with a lot of percussion and loops) I still find lalal better.</p>
+<p>Demucs is great at keeping punchy drums, for example hip-hop, rap, house etc songs”</p>
+<p>“lalal is[n’t] worth it anymore, most of their models like strings or synths are crap and don't work at all” ~becruily</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>How to… abuse it. Doesn't always work for everyone, and sometimes you'll receive only 19 seconds snippets.</p>
+<p>Go to the signin/register screen and use a temp email from <a href="https://tempail.com/" target="_blank" rel="noopener">https://tempail.com/</a></p>
+<p>When you are in, make sure you use the settings with a P icon, P meaning Pheonix, which seems to be some hybrid mvsep lalal shit they made</p>
+<p>I'd recommend making the processesing level normal, although you can play around with the settings to see what sounds better</p>
+<p>They will later process it and since lalal has shorter queues, you get them faster. It took me like 10 seconds to get a preview for a song and 20 seconds for full which is wild.</p>
+<p>You will get a sample and if you like it, you can submit it and get your stems!"</p>
+<p>You can also use dots in Gmail addresses, instead of +1 (and more) at the end, which is unsupported in lalal. You'll receive your email with dots in its username anyway, and it will be treated as a separate email by their system.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Some information here might be outdated.</p>
+<p>“also has a guitar and a b.v. model, and a new strings model, but it's not that good, in my opinion it is not worth buying a premium account.</p>
+<p>4-STEM model is something like demucs v2 or demixer.</p>
+<p>B.V. model is worse than the old UVR b.v..</p>
+<p>GUITAR model is not really good, it's probably MDX, it has a weird noise, and it tries to take the "guitar" where is not at all. It takes acoustic and electric guitar together.</p>
+<p>PIANO model is just splitter, maybe better at some songs.</p>
+<p>STRINGS model is interesting, It's good for songs with orchestra, but still not that clean</p>
+<p>Their service is very interesting, and the appearance of their site is clear and simple, but the models have better competitors.” thx, sahlofolina.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Byte Dance</p>
+<p>available on <a href="https://mvsep.com/" target="_blank" rel="noopener">https://mvsep.com/</a></p>
+<p>“This algorithm took second place in the vocals category on Leaderboard A in the Sony Music Demixing Challenge. It's trained only on the MUSDB18HQ data and has potential in the future if more training data is added.</p>
+<p>Quality metrics are available here (SDR evaluated by his authorship non-aircrowd method):</p>
+<p><a href="https://mvsep.com/quality.php" target="_blank" rel="noopener">https://mvsep.com/quality.php</a></p>
+<p>Demos for Byte Dance: <a href="https://mvsep.com/demo.php?algo=16" target="_blank" rel="noopener">https://mvsep.com/demo.php?algo=16</a> “</p>
+<p>(8.08 SDR aicrowd for vocal)</p>
+<p>MDX-UVR SDR vocal models (kimberley_jensen a.k.a. KimberleyJSN) were evaluated by the same dataset as ByteDance above (aircrowd):</p>
+<p><a href="https://www.aicrowd.com/challenges/music-demixing-challenge-ismir-2021/leaderboards?challenge_round_id=886&amp;challenge_leaderboard_extra_id=869&amp;post_challenge=true" target="_blank" rel="noopener">https://www.aicrowd.com/challenges/music-demixing-challenge-ismir-2021/leaderboards?challenge_round_id=886&amp;challenge_leaderboard_extra_id=869&amp;post_challenge=true</a></p>
+<p><a href="https://discord.com/channels/708579735583588363/887455924845944873/910677893489770536" target="_blank" rel="noopener">https://discord.com/channels/708579735583588363/887455924845944873/910677893489770536</a></p>
+<p>and presumably the same goes to GSEP and their very first vocal model (10 SDR) since their chart showed the same ByteDance SDR score like in aircrowd.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<h3 id="old-vr-settings-for-ensemble-section-deprecated-see-the-section-here">(old) VR settings for ensemble (section deprecated, see the section <a href="../../best-models/instrumental-ensembles/">here</a>)</h3>
+<p>Ensemble can provide different results from one current main model, but not especially better in all cases, so it’s also a matter of taste and conscious evaluation.</p>
+<ul>
+<li>Aggressiveness shouldn’t be set to more than 0.1
+</li></ul>
+<p>(also check 0.01)</p>
+<ul>
+<li>high_end_process: bypass (official recommendation) or mirroring 2 (in some cases)
+</li>
+<li>In most cases, you shouldn’t use more than 4 models to not decrease the quality (developer recommendation)
+</li></ul>
+<p>Don't use postprocessing in HV Colab for ensemble (doesn't work).</p>
+<p>Other recommended models for ensemble:</p>
+<p>HP2-4BAND-3090_4band_arch-500m_1.pth,</p>
+<p>HP2-4BAND-3090_4band_arch-500m_2.pth</p>
+<p>(+new 3 band?)</p>
+<p>as they currently the best (15.08.21) but feel free to experiment with more (I also used old MGM beta 1 and 2 with two above,</p>
+<p>some people also used vocal models as well, and later there was also HP2-MAIN-MSB2-3BAND-3090_arch-500m model released, which gives good results solo).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(old) ___Good UVR accapella models______</p>
+<p>In general, it’s better to use MDX-UVR models for clean acappellas, but for UVR, these are going to be your best bet:</p>
+<ul class="dash">
+<li>Vocal_HP_4BAND_3090 - This model with come out with less instrumental bleed.</li>
+<li>Vocal_HP_4BAND_3090_AGG - This is a more aggressive version of the vocal model above.</li>
+</ul>
+<p>“If you wanna removes the vocals but keeping the backing vocals, you can use the latest BV model”</p>
+<p>HP-KAROKEE-MSB2-3BAND-3090.pth</p>
+<p>(HV)</p>
+<p>For clean vocal, you can also use ensemble with following models:</p>
+<p><a href="https://cdn.discordapp.com/attachments/767947630403387393/897512785536241735/unknown.png" target="_blank" rel="noopener">https://cdn.discordapp.com/attachments/767947630403387393/897512785536241735/unknown.png</a></p>
+<p>(REUim2005)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<h3 id="how-to-remove-artefacts-from-an-inverted-acapella">How to remove artefacts from an inverted acapella?</h3>
+<p>This section is old, and “cleaning inverts” in <a href="../../best-models/">current models</a> section can provide more up-to date solutions.</p>
+<p>0) Currently, GSEP is said to be the best in cleaning inverts. But at least for vocal you can use some MDX model like Kim, or even better MDX23 from MVSEP beta.</p>
+<ol>
+<li>by charm
+</li></ol>
+<p>(rather outdated) Use Vocal_HP_4BAND_3090_arch-124m.pth at 0.5 aggressiveness, tta enabled</p>
+<p>then use any model u like with Vocal_HP_4BAND_3090_arch-124m.pth instrumental results to filter out any vocals that weren't detected as vocals with Vocal_HP_4BAND_3090_arch-124m.pth model</p>
+<p>combine the two results</p>
+<p>then use model ensemble with whatever models u like (i used HP2 4BAND 1 and 2)</p>
+<p>drag both vocal hp 4band+another model and ensemble results into audacity</p>
+<p>use the amplify effect on both tracks and set it to -6.03</p>
+<p>render</p>
+<p>then use StackedMGM_MM_v4_1band_arch-default.pth</p>
+<p>tbh vocal models even at 0 aggressiveness really help inverts</p>
+<p>Or 0.3</p>
+<p>I mostly use acapellas for mashups and remixes, so the little bit of bleed i get at 0.0 aggressiveness is fine</p>
+<p>drums-4BAND-3090_4band.pth</p>
+<p>0.5 optionally (less metallic sound)</p>
+<p>2)</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../archive/older-metrics/"><small>Previous</small>Older material: Metrics and leaderboards</a><a class="next" href="../../archive/older-drumsep/"><small>Next</small>Older material: Drumsep</a></nav>
+      </div>
+      <aside class="toc" id="toc"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#from-free-online-sites">From: Free online sites</a></li><li class="l2"><a href="#from-colabs">From: Colabs</a></li><li class="l2"><a href="#from-msst-msst-gui-and-pymms">From: MSST, MSST-GUI and pymms</a></li><li class="l3"><a href="#mvsep-models-from-uvr5-gui-explained">MVSEP models from UVR5 GUI explained</a></li><li class="l2"><a href="#from-mdx23-zfturbo-jarredou-fork">From: MDX23 (ZFTurbo, jarredou fork)</a></li><li class="l2"><a href="#from-demucs-3-and-4">From: Demucs 3 and 4</a></li><li class="l2"><a href="#from-gsep-gaudio">From: GSEP (GAudio)</a></li><li class="l2"><a href="#from-karafan">From: KaraFan</a></li><li class="l3"><a href="#ripple-on-windows-or-macos">Ripple on Windows or MacOS</a></li><li class="l2"><a href="#from-dangoai-and-musicai">From: dango.ai and music.ai</a></li><li class="l2"><a href="#from-sample-and-prompt-based-separation">From: Sample and prompt-based separation</a></li><li class="l2"><a href="#from-medley-vox-and-other-services">From: Medley Vox and other services</a></li><li class="l2"><a href="#from-audioshake-lalalai-moises-and-others">From: Audioshake, Lalal.ai, Moises and others</a></li><li class="l3"><a href="#old-vr-settings-for-ensemble-section-deprecated-see-the-section-here">(old) VR settings for ensemble (section deprecated, see the section here)</a></li><li class="l3"><a href="#how-to-remove-artefacts-from-an-inverted-acapella">How to remove artefacts from an inverted acapella?</a></li></ul></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

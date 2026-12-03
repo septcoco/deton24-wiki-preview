@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Older material: Best models · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="archive/older-best-models">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node" href="../../uvr/settings-explained/">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details open><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node active" href="../../archive/older-best-models/" aria-current="page">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../archive/">Archive</a> <span class="sep">/</span> <span class="cur">Older material: Best models</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="older-material-best-models">Older material: Best models</h1>
+<h2 id="from-instrumentals-special-purpose-models"><a href="../../best-models/instrumentals-special-purpose/">From: Instrumentals: special purpose models</a></h2>
+<p><em>(Dead or discontinued)</em></p>
+<ul class="dash">
+<li>(old) mesk’s “Rifforge” metal Mel-Roformer 14.01 fine-tune instrumental model (focused more on bleedless).</li>
+</ul>
+<p>Inst. fullness: 28.49, bleedless: 42.38, SDR 16.67</p>
+<p>“training is still in progress, that's why it's a beta test of the model; It should work fine for a lot of things, but it HAS quirks on some tracks + to me there's some vocal stuff still audible on some tracks, I'm mostly trying to get feedback on how I could improve it” <a href="https://discord.com/channels/708579735583588363/708580573697933382/1405719212592464003" target="_blank" rel="noopener">known issues</a>.</p>
+<p><a href="https://drive.proton.me/urls/5XM3PR1M7G#F3UhCU8RDGhX" target="_blank" rel="noopener">(dead link)</a></p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<ul class="dash">
+<li>Custom model import Colab has currently some issues with it. Probably, using that old version will work (at least locally).</li>
+</ul>
+<p>"My old MSST repo I'm using, but I removed all the training stuff</p>
+<p><a href="https://drive.proton.me/urls/P530GFQR4W#VCAsF0E1TPje" target="_blank" rel="noopener">(dead)</a></p>
+<p>pip install -r requirements.txt (u gotta have Python and PyTorch installed as well) for the script to work.</p>
+<p>You just gotta put all the tracks you want to test on in the **"tracks"** folder then double-click on **"inference.bat"** to run the inference script</p>
+<p>its like if you were to type in the command in cmd but its simpler, and I'm lazy" - mesk</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Older Mesk metal Mel-Roformer preview instrumental model</li>
+</ul>
+<p>Inst. fullness: 28.81, bleedless: 42.16, SDR 16.66<br>Retrained from Mel Kim on metal dataset consisting of a few thousands of songs.</p>
+<p><a href="https://huggingface.co/meskvlla33/metal_roformer_preview/tree/main" target="_blank" rel="noopener">https://huggingface.co/meskvlla33/metal_roformer_preview/tree/main</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a></p>
+<p>(previous metrics were made on private dataset)</p>
+<p>“Should work fine for all genres of metal, but doesn't work on:</p>
+<ul class="dash">
+<li>hard compressed screams</li>
+<li>some background vocals</li>
+<li>weird tracks (think Meshuggah's "The Ayahuasca Experience")”</li>
+</ul>
+<p>P.S: Use the <a href="https://colab.research.google.com/drive/1IC6Q1hLF55_tK6mhky0SWYKGVF9T5WsY" target="_blank" rel="noopener">MK Colab</a> “or training repo <a href="../../tools/msst/">(MSST)</a> if you want to [separate] with it. UVR will be abysmally slow (because of chunk_size [introduced since <a href="../../uvr/roformer-patch/">UVR Roformer beta</a> #3])”</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Older fullness models</em></p>
+<p>0)  Gabox F/fullness v2 | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a></p>
+<p>inst fullness 37.46 | bleedless: 37.09</p>
+<h2 id="from-instrumental-ensembles"><a href="../../best-models/instrumental-ensembles/">From: Instrumental ensembles</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(old)  Mel Gabox Flowers v10 + BS SW (Max FFT)</li>
+</ul>
+<p>-—-&gt;Permits to fix missing instruments issue, without adding vocal bleed (but more than Resurrection voc)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Leap Xe Inst + deux (Avg)</li>
+</ul>
+<p>&gt;Only an experimental since this model has great issues with BV popping</p>
+<ul class="dash">
+<li>Mel FlowersV10 + MVSep BS 2025.07 (Max FFT),<br>with phase fix using the BS model as a reference (low cutoff 100 and high cutoff 1000), and scale factor set to 3 (maximum) and use the ensemble as the target.</li>
+</ul>
+<p>Step by step:</p>
+<p>1. Do a Max FFT ensemble of FlowersV10 and BS 2025.07</p>
+<p>And then</p>
+<p>2. Phase fix that ensemble using BS 2025.07 again</p>
+<p>Warning. For the phase fix don't use UVR (it has the scale factor setting absent), but <a href="https://colab.research.google.com/drive/1CMnVdG1DqF9FHJrw9d3pYW20qadikfTP" target="_blank" rel="noopener">this</a> notebook instead.</p>
+<p>—-&gt;Possibly the older best ensemble.<br>It's a really aggressive phase fix but it doesn't seem to harm the fullness as much as Deux does as a single model. The issue with the previous ensemble [below] is that it's noisy among other things. This new ensemble offers full enough results (not as full as v1e tho), no noise, good instrument protection (due to the help of 2025.07 model), and rare vocal leak. So it's good at everything, while using deux only can lead to some vocal bleed sometimes and not full enough some other times.</p>
+<ul class="dash">
+<li>Mel deux + inst_gaboxFlowersV10 (Avg)</li>
+</ul>
+<p>-—-&gt;The former new best ensemble and currently the best for local use (public models) and since HyperACE is not supported by UVR but only MSST. Available on uvronline.</p>
+<p>Deux is great at everything and its only downside would be it's not full enough for some users (can sound "fuzzy"), so Flowers permit to fix that issue. This ensemble doesn't add bleed because Flowers has even less vocal bleed than deux.</p>
+<ul class="dash">
+<li>Becruily 124 fullness phase fixed + SCNet XL IHF fullness (Avg): <a href="https://mvsep.com/presets?hash=QQoUWhQKDTtPhKDB" target="_blank" rel="noopener">https://mvsep.com/presets?hash=QQoUWhQKDTtPhKDB</a> (still requires premium)</li>
+<li>Becruily 124 fullness phase fixed + Deux phase fixed (Avg): <a href="https://mvsep.com/presets?hash=i1x5OagBY3ajVa8I" target="_blank" rel="noopener">https://mvsep.com/presets?hash=i1x5OagBY3ajVa8I</a></li>
+</ul>
+<p>----&gt;Some ideas of more ensembles for the 124 model.</p>
+<ul class="dash">
+<li>Becruily 124 fullness phase fixed + SW phase fixed (Max FFT)</li>
+</ul>
+<p><a href="https://mvsep.com/presets?hash=T4CsAFVKZKZR5VPx" target="_blank" rel="noopener">https://mvsep.com/presets?hash=T4CsAFVKZKZR5VPx</a></p>
+<ul class="dash">
+<li>Becruily 124 fullness phase fixed + 2025.07 (Max FFT): <a href="https://mvsep.com/presets?hash=817GC54ngy7asaa3" target="_blank" rel="noopener">https://mvsep.com/presets?hash=817GC54ngy7asaa3</a></li>
+<li>Mel deux + BS 2025.07 from MVSep (Max FFT/Spec)</li>
+</ul>
+<p>—-&gt;To fix missing instruments in deux</p>
+<ul class="dash">
+<li>Mel deux + BS HyperACE v2 instrum (Max FFT)</li>
+</ul>
+<p>—-&gt;Fixes “muffled” or “fuzzy” results with deux</p>
+<p>(HyperACE V2 has less crossbleeding than V1e). Available on uvronline.</p>
+<ul class="dash">
+<li>Mel deux + HyperACE v2 instrum results (Max FFT/Spec)</li>
+</ul>
+<p>Note: For deux, it will be not the muddier stem named _other in the Colab, but _instrumental<br>b) then phase fix it with the ensembled inst result with inst stem of Mel becruily vocals (a.k.a. high fullness on MVSep) or older alternative: Mel Kim (if you don't mind taking out some instruments with it) as reference,</p>
+<p>with 200 for Low Cutoff and 1000 for High Cutoff,<br>c) Ensemble the outputs with BS 2025.07 from MVSep or BS-Roformer SW (inst. result) (Max FFT)</p>
+<p>—-&gt; To fix noise in deux + HyperACE V2 regular ensemble</p>
+<p>(I just added BS 2025.07 because it finds more missing instruments without adding bleed</p>
+<p>And I chose not to phase fix the final result (which include BS 2025.07) because otherwise "becruily vocal" would remove the BS 2025.07 difficult instruments. So doing it before is good)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>a) Ensemble Mel Deux + BS HyperACE V2 (Max FFT)</li>
+</ul>
+<p>b) Phase fix it with becruily vocals (inst stem) as reference</p>
+<p>c) Ensemble above result with BS 2025.07 from MVSep or BS-Roformer SW (inst. result) (Max FFT)</p>
+<p>—-&gt;Alleviates the noise in the ensemble in a)</p>
+<p>(even if "becruily vocals" is good at "protecting" instruments, it's not as good as "deux", for example with the Kazoo instrument, or others even. Indeed, becruily vocals is a quite old model now)</p>
+<ul class="dash">
+<li>BS-Roformer Resurrection Inst (a.k.a. Inst high fullness on MVSep) with BS 2025.07 (Max FFT)</li>
+</ul>
+<p>—-&gt;Fixing possible vocal crossbleeding in instrumentals</p>
+<p>(Resurrection inst is good at it)</p>
+<ul class="dash">
+<li>a) Phase fix Mel V1e by unwa with BS 2025.07 (inst. stem) as reference</li>
+</ul>
+<p>b) Ensemble the above with BS 2025.07 (fixes missing instruments)</p>
+<p>—--&gt;For the fullest result with most of the noise</p>
+<ul class="dash">
+<li>Average (avg_wave) ensemble of:<br>Mel-RoFormer by Gabox FV10 (aka Flowers V10) + Mel-RoFormer deux by becruily + BS-RoFormer HyperACE v2 instrum, with weights (in order): 0.35.; 0.25; 0.40</li>
+</ul>
+<p>—--&gt;Fullness oriented, seems to yield good results</p>
+<p>Or without weighting</p>
+<p>--&gt; No HyperACE variant to avoid mainly BV leak/complex vocals in instrumental (second best ensemble)</p>
+<ul class="dash">
+<li>BS HyperACEv2 + Mel deux + Mel FV10 + SCNet XL IHF high fullness (Avg)</li>
+</ul>
+<p>--&gt; Combination of BS, Mel &amp; SCNet archs for great quality but the drawbacks are it adds noise and vocal residues + it increases vocal crossbleeding (because of SCNet XL IHF high fullness mainly) at times and it's a lot of models if processed in batch so not ideal</p>
+<ul class="dash">
+<li>BS HyperACEv2 + Mel deux + Mel FV10 (Avg)</li>
+</ul>
+<p>--&gt; Current best ensemble, combination of the Mel &amp; BS arch's current best models with AVG instead of MAX to avoid adding too much noise. If there is vocal crossbleeding, consider removing HyperACE from the ensemble</p>
+<ul class="dash">
+<li>BS HyperACEv2 + Mel deux (Avg)</li>
+</ul>
+<p>--&gt; Permits to enjoy deux with a higher fullness as deux can sound fuzzy or unclear at times</p>
+<ul class="dash">
+<li>BS HyperACEv2 + Mel FV10 (Avg)</li>
+</ul>
+<p>--&gt; Combination of two very high fullness inst models to obtain results close to v1e</p>
+<ul class="dash">
+<li>BS HyperACEv2 + BS 2025.07 (Max)</li>
+</ul>
+<p>--&gt; HyperACE is not so good at keeping instruments compared to deux, so if you want to use only HyperACE as a main model, you can add 2025.07 to get the instruments back in the instrumental</p>
+<ul class="dash">
+<li>Mel FV10 + BS 2025.07 (Max)</li>
+</ul>
+<p>--&gt; Same reason as before, there is often instrument bleed in vocals with FV10</p>
+<ul class="dash">
+<li>BS Large Inst v2 + Mel FV10 (Max)</li>
+</ul>
+<p>--&gt; Ensemble proposed by neoculture, permits to retain some instrumental details masked by the noise in fullness inst models</p>
+<ul class="dash">
+<li>BS Large Inst v2 + BS HyperACEv2 (Max)</li>
+</ul>
+<p>--&gt; Just like before but HyperACE instead of FV10, as FV10 sounds pretty much as full as HyperACE so can be used too</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Other/older ensembles</em></p>
+<p>0) Mel deux + BS HyperACE v2 instrum (Max FFT) with phase fix using becruily vocals (inst. stem) as reference and 100/100 for the low cut and high cut values</p>
+<p>—-&gt;Former best</p>
+<p>0) BS-Roformer HyperACE Inst v2 + 2025.07 (Max FFT) using 100/100 as values for phase fixing and 2025.07 as reference</p>
+<p>—-&gt;Former best</p>
+<p>0) BS HyperACE + BS 2025.07 (Max FFT with BS 2025.07 as phase fix reference and 3000/5000 for the values)</p>
+<p>—-&gt;My [former] favorite ensemble right now. Though, I notice it produces vocal bleed sometimes and it can be noisy at some parts of the songs while the noise might be totally absent in other parts of the song.</p>
+<p>0) BS-Roformer Resurrection Inst (phase fixed with BS 2025.07 using Low Cutoff 3000 and High Cutoff 5000) + BS 2025.07 (Max Spec)</p>
+<p>—-&gt;Former best</p>
+<p>0) Unwa Mel inst v1e+ + FNO + Becruilly inst (Max Spec)</p>
+<p>—-&gt; The best result back then</p>
+<ul class="dash">
+<li>sakkuhantano</li>
+</ul>
+<p>0) Unwa Mel inst V1e + MVSEP BS 2025.07 (Max Spec) using BS 2025.07 as phase fix reference with 100/100 (it's better) as Low Cutoff and High Cutoff values</p>
+<p>—-&gt;It's a very aggressive value because V1e is noisy, and it works quite well.</p>
+<p>The older best for then, “BS Roformer Resur Inst [ensemble right below] is muddy compared to v1e, and I think fullness is the way. After phase fix the noise is barely noticeable”</p>
+<p>0) Phase fix of Unwa BS Roformer Resurrection Inst with BS 2025.07 as a reference, ensembled with MVSEP BS Roformer 2025.07 (Max Spec/FFT)</p>
+<p>—-&gt;The least vocal crossbleeding (step-by-step process explained <a href="../../uvr/phase-fixer/#phase-fixed-output-used-in-uvrs-manual-ensemble">here</a>)</p>
+<p>Alternatively, you can use becruily vocal model instead of 2025.07 for the ensemble -<br>“Becruily vocal correctly recognize instruments far better than the instrumental one”</p>
+<p>(Note: BS 2025.07, BS 2024.04, BS 2024.08 and SW were worse for Resurrection model as a phase fix source, viperx BS-Roformer 1297 better, but not so good for instruments preservation as BS-2025.07)</p>
+<p>0) unwa v1e + Mel becruily vocal (Max Spec) + phase fix (using becruily vocal again as a source)</p>
+<p>—-&gt;The best instruments preservation (with more possible crossbleed)</p>
+<p>0) Mel Gabox Fv7z + BS 2025.07 (Max Spec)</p>
+<p>—-&gt;The least amount of noise (with more possible crossbleed)</p>
+<p>0) Mel Gabox Inst V8 + BS 2025.07 (Max Spec) + phase fix (becruily vocal as reference)</p>
+<p>—-&gt;A good balance between presence of noise and level of fullness</p>
+<p>(occasional vocal crossbleeding)</p>
+<p>0) Mel Becruily Instrumental (with phase fix, becruily vocal as reference) + SCNet XL IHF (Max FFT)</p>
+<p>—-&gt;Why SCNet? Because it's better than Mel Roformer at the low frequencies, so why not ensemble both arch. (...) SCNet is already noisy from the start so the fullness models are even noisier obviously</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>0a) Unwa v1e+ + BS-Roformer 12xx by viperx (Max Spec) - musicalman</p>
+<p>0a) FNO inst by unwa + BS-Roformer 12xx by viperx (might be optional) + v1e+ (or becruily inst Mel-Roformer)</p>
+<p>“beware of the song where there's a vocal at the beginning of the song, using v1e+ will leave vocal residue. So decide to change into becruily inst as well.” - Sakkuhantano</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>0b) v1e phase swapped from Becruily vocals + BS 2025.07 (Max Spec)<br>(Phase fixer <a href="https://colab.research.google.com/github/lucassantillifuck2fa/Music-Source-Separation-Training/blob/main/Phase_Fixer.ipynb" target="_blank" rel="noopener">Colab</a>/or UVR’s phase swapper+MVSEP separation&gt;UVR Manual Ensemble)</p>
+<p>(“brings: max fullness without a lot of noise since phase fix, rarely missing instruments, no robotic voice problem, rare vocal crossbleeding in instrumental ”) - older favourite dca100fb8’s ensemble</p>
+<p>0b) v1e + Becruily vocal (Max Spec) (“If you had to keep one ensemble right now. v1e+ unfortunately is muddier than v1e and has that robotic issue sometimes”) - dca100fb8</p>
+<p><del>0b) v1e + Becruily inst + Becruily vocal (Max Spec) </del>(Becruily inst turned out to be “useless” in this bag of models) - -||-</p>
+<p>0b) Unwa v1e (with phase fix) + BS Large V1 (Max Spec) (doesn't need <a href="https://huggingface.co/becruily/mel-band-roformer-vocals/tree/main" target="_blank" rel="noopener">Becruily vocal</a> here as the third) - -||-</p>
+<p>0) v1e + INSTV7 (Max Spec) - neoculture</p>
+<p>0) Use MVSEP’s SCNet XL high fullness below 1000 Hz, and unwa’s v1e above 1000 Hz, and join the two in e.g. Izotope RX - “You can use vertical select in RX with feathering set to 1.00” (heuhew) or you can use linear phase EQ like e.g. free “lkjb QRange” (ensure to not overlap frequencies in the output spectrogram in the crossover point)</p>
+<p>0) v1e+ + becruily inst</p>
+<p>—&gt; fixes some missing instruments occasionally in v1e+</p>
+<ul class="dash">
+<li>Sakku</li>
+</ul>
+<p>0b) INSTV7 + Inst_FV8 (to check)</p>
+<p>0b) unwa’s instv1e+, instv1+, instv2 and inst gabox, instv8 and instv7 - max FFT</p>
+<p>“Then, I upscaled using Apollo. Afterward, I applied [Mel-Roformer] de-noise to remove background noise as needed and performed mastering” (Sir Joseph)</p>
+<p>0b) Max Spec manual ensemble of: v1e+ + MVSEP BS-Roformer 2025.07 model</p>
+<ul class="dash">
+<li>It’s a Senn’s method below, simplified (IntroC)</li>
+</ul>
+<p>“I think (...) [it] would be good enough. The way v1e+ keeps the noise is usually fine, and the mvsep 2025.07 model should bring back the lost masked frequencies for v1e+. Otherwise, just adjust the weight of v1e+ for maxspec to reduce the noise”</p>
+<p>0b) Max Spec manual ensemble of: v1e+ + MVSEP BS-Roformer 2025.07 model + Becruily inst</p>
+<ul class="dash">
+<li>Senn’s method simplified (IntroC/Sakku)</li>
+</ul>
+<p>“sometimes becruily can catch a tiny instr while v1e+ can't” - Sakku</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Older ensembles (from before becruily inst/voc Mel models release)</p>
+<p>UVR&gt;Audio Tools&gt;Manual ensemble (for models from outside UVR)</p>
+<p>0) Unwa’s v1e inst + phase fixer/swapper (from Mel-Kim or sometimes Mel 2024.10 on MVSEP for less noise) + BS 2024.08 on MVSEP (Max Spec)<br>(fullness with less noise + retrieved missing wind instruments from v1e) - dca100fb8<br>Becruily vocal is even better at recognizing instruments compared to Mel 2024.10 or BS 2024.08 (vocal Roformer models have fewer problems with recognizing instruments than inst Roformers)</p>
+<p>0) Other dca’s Max Spec ensembles of v1e with other Roformer models</p>
+<p>II) v1e + phase fixer/swapper + Mel 1143 (because of fullness with less noise + retrieved missing wind instruments from v1e)</p>
+<p>III) v1e + phase fixer/swapper + BS 1296 (because of fullness with less noise + retrieved missing wind instruments from v1e)</p>
+<p>IV) v1e + phase fixer/swapper + BS 1297 (because of fullness with less noise + retrieved missing wind instruments from v1e)<br>V) v1e + phase fixer/swapper + BS Large V1 (because of fullness with less noise + retrieved missing wind instruments from v1e)<br>Recommended (or with v2/v1 instead) esp. when using a phase fixer due to bleed of instruments in the vocal track in Kim or its fine-tunes used for the tool.</p>
+<p>VI) (extra) for slow CPU/GPU: Voc FT + HQ5 (Max Spec)</p>
+<p>VII) HQ_5 with UVR’s Phase Rotate (which now can replace the above)</p>
+<p>VIII) v1e + BS 2025.06 (Max Spec) - manual ensemble - the latter on MVSEP (because it keeps instruments in instrumental correctly [though less than becruily vocal] and it has less vocal crossbleeding in instrumental compared to becruily vocal)</p>
+<p>0) Unwa’s Inst V2 and Inst Gabox (Avg) (1120 segments [6GB GPU]/4 overlaps) - cypha_sarin</p>
+<p>0) Max ensemble of: instv1, instv2 and inst v1e  - erdzo125<br>(better fullness than inst v1e itself, but more noise)</p>
+<p>0b) Models ensembled - available only for premium users on <a href="https://mvsep.com/" target="_blank" rel="noopener">mvsep.com</a></p>
+<p>Now also added “instrumental high fullness” variant for inst, voc ensemble.</p>
+<p>For example, some lower inst, voc SDR ensembles available might be less muddy than 11.50 (e.g. 10.44), but the 11.50 one has the fewer amounts of vocal residues according to <strong>bleedless </strong>metric, but it can also sound very filtered. Newer ensembles added since then (track <a href="https://mvsep.com/quality_checker/multisong_leaderboard?sort=instrum" target="_blank" rel="noopener">the leaderboard</a> and click on entries to see also bleedless/fullness metrics).<br>(ensembles on MVSEP provide currently the best of SDR scores for 2 and 4 stem separators, higher SDR than free v.2.4/2.5 Colabs below; 2025.06.28 has currently the biggest SDR metric, and surpassed ByteDance private model)</p>
+<p>There are shorter queues for single model separation for registered users with at least one point.</p>
+<p><em>Possibly shorter queues between 10:00 PM - 1:00 AM UTC.</em></p>
+<p><em>The ensemble option fixes some issues with general muddiness of older vocal Roformer models (but 11.50 is muddier than v. 2.4 Colab).</em></p>
+<p>0) <a href="../../tools/karafan/">KaraFan</a> (e.g. preset 5; fork of original ZFTurbo's MDX23 fork with new features by Captain FLAM with jarredou's help on some tweaks), <a href="https://github.com/Captain-FLAM/KaraFan/tree/master" target="_blank" rel="noopener">offline version</a>, org. <a href="https://colab.research.google.com/github/Captain-FLAM/KaraFan/blob/master/KaraFan.ipynb" target="_blank" rel="noopener">Colab</a> and <a href="https://colab.research.google.com/github/kubinka0505/colab-notebooks/blob/master/Notebooks/AI/Audio_Separation/KaraFan.ipynb" target="_blank" rel="noopener">Kubinka</a> Colab (older version, less vocal residues vs. v.3.1, although v.3.2-4.2/+ were released with fewer residues).</p>
+<p>Used to be one of the best free solutions for instrumentals (before some newer Roformers like unwa’s inst <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-Inst/tree/main" target="_blank" rel="noopener">v1</a> were released), with not big amounts of vocal residues (sometimes more than below), and clear outputs. But no 4 stems unlike below:</p>
+<p>0a) <em>MDX23</em> by ZFTurbo (weighted UVR/ZF/VPR models) -</p>
+<p>free modified Colab fork v. <a href="https://colab.research.google.com/github/deton24/MVSEP-MDX23-Colab_v2.1/blob/main/MVSep_MDX23_Colab.ipynb" target="_blank" rel="noopener">2.1</a> - <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.4/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.4</a>, <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.5/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.5</a> with fixes and enhancements by jarredou</p>
+<p>(one of the best SDR scores for publicly available 2-4 stem separator,<br><a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.2/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">v2.2.2</a> Colab with fullband MDX23C model might have more residues in instrumentals vs v. 2.1, but better SDR, <a href="https://colab.research.google.com/github/deton24/MVSEP-MDX23-Colab_v2.1/blob/2.7/MVSep_MDX23_Colab_2_7_Version_Updated.ipynb" target="_blank" rel="noopener">2.7b</a> (with SCNet XL, not SDR evaluated - weight set by ear), <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.3/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.3</a>, 2.4 with also 12xx BS-Roformer, v. 2.5 with also Kim’s Mel-Roformer (default settings can be already good and balanced, and weights further adjusted, <a href="../../tools/mdx23/">read</a> for more settings.<br>The caveat - it haven’t been updated by newer Roformer instrumental models at the top).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Ensembles (from before becruily models release; less noisy single models later below)</p>
+<p>0b) Avg Spec ensemble of unwa inst v1 and v2</p>
+<p>0b) Min Spec manual ensemble of vocals stems from these models&gt;inversion with the original song (fuller, more noise)<br>(UVR&gt;Audio Tools&gt;Manual Ensemble)</p>
+<p>0b) Max ensemble of: unwa’s v1e + Mel 2024.10 + BS 2024.08 - dca100fb8<br>(older bag of models; 2024.08 on MVSEP; fixes the flute and trumpet issues)</p>
+<p>0b) Separate the song twice - first with v1e, then with Unwa’s BS-Roformer Large and do a Manual Max Spec Ensemble via UVR - dca100fb8<br>(old; BS-Roformer is here to retrieve the missing instruments from v1e result, though BS 2024.08 &amp; Mel 2024.10 on MVSEP work better for this task already)</p>
+<p><em>(Ensembles from before unwa inst. models release - you might also try out replacing all the 12xx BS-Roformers below with newer unwa’s/becruily/Gabox models)</em></p>
+<p>0b) Models ensembled - available only for premium users on <a href="https://x-minus.pro/" target="_blank" rel="noopener">x–minus.pro</a></p>
+<ul class="dash">
+<li>max_mag ensemble (with viperx 1297 Roformer)</li>
+<li>demudder (on Mel-Roformer)</li>
+<li>Mel-Roformer + MDX23C</li>
+</ul>
+<p>UVR 5 ensembles (although beta 4 and inst <a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-Inst/tree/main" target="_blank" rel="noopener">v1</a> on their own might be better already)</p>
+<p><em>For Roformers, min. RTX 3050 8GB or faster AMD/Intel ARC/Apple M1-3 recommended </em></p>
+<p><em>(OpenCL is not as fast as CUDA in UVR; 6GB VRAM on CUDA </em><a href="https://twitter.com/izutorishima/status/1816204774246879725" target="_blank" rel="noopener"><em>should</em></a><em> be enough too, min. 2K+ CUDA cores recommended) </em></p>
+<p>0b) 1296 + 1143 (BS-Roformer in <a href="../../uvr/roformer-patch/">beta</a> UVR) + MDX-Net HQ_4 (dopfunk)</p>
+<p>[potentially try out Mel Kim instead of 1143 above already]</p>
+<p>0b) Manual ensemble (in UVR’s Audio Tools) of:</p>
+<p>BS-Roformer 1296 + file copy of the result + MDX23C HQ (jarredou; <a href="https://discord.com/channels/708579735583588363/708579735583588366/1228818808261840976" target="_blank" rel="noopener">src</a>)</p>
+<p>or just 1296 + 1297 + MDX23C HQ for slower separation and similar result</p>
+<p>0b) Manual ensemble of:</p>
+<ul class="dash">
+<li>BS-Roformer 1296 + drums stem from demucs_ft or</li>
+<li>Bs-Roformer 1143 result passed through demucs_ft for drums to ensemble with 1296 (max/max)</li>
+</ul>
+<p>0b) MDXv2 HQ_4 + BS-Roformer 1296 + BS-Roformer 1297 + Melband RoFormer 1143 (Max Spec) “Godsend ensemble for demuddiness” (dca100fb8)</p>
+<p>0b) Manual ensemble of <a href="https://uvronline.app/ai?discordtest&amp;test-mdx" target="_blank" rel="noopener">HQ_5</a> (<a href="https://uvronline.app/ai?hp&amp;test-mdx" target="_blank" rel="noopener">paid users</a>) and Kim's Mel-<a href="../../uvr/roformer-patch/">Roformer</a> (max_spec)</p>
+<p>0b)  (for metal) “1 – pass through Kim's Vocal Melband Roformer (link in Single models below)</p>
+<p>2 - Multi-stem Ensemble (Average algo):</p>
+<p>1_HP-UVR</p>
+<p>MGM_HIGHEND_v4</p>
+<p>MGM_LOWEND_A_v4</p>
+<p>(VR advanced settings: 320 window size, 5 aggression setting, batch size default, TTA enabled | Post Process and High-End Process CHECKED OFF)”</p>
+<p>3 – Manual Ensemble both your Melband output and the Multi-stem instrumental output (with Average algorithm)</p>
+<p>“best settings/models for metal” (~mesk)</p>
+<p>0b) (older version of the above) 1_HP_UVR + UVR_MDX-NET-Inst HQ 4 + UVR_MDX-NET-Inst_Main 438 (<a href="../../best-models/finding-models/#cant-find-model-link">VIP</a> model)</p>
+<p>(Min Spec / Average, WS 512, TTA Enabled, Post-Process and High-End Process off)</p>
+<p>0b) 9_HP2-UVR and Kim Mel-Roformer (newer one for metal; mesk)</p>
+<p>but not in multi-stem cos you need 3 or more models</p>
+<p>VR: 320 window size, 1 aggression setting, Default batch size, TTA enabled (post process and high-end process isn't enabled)</p>
+<p>0b) Mateus Contini's <a href="../../metrics/mateus-contini-methods/">method</a> e.g. #2 or #4</p>
+<p>0b) MDX-Net Kim Vocals 1</p>
+<p>MDX-Net MDX23C-InstVoc D1581</p>
+<p>MDX-Net MDX23C-InstVocHQ 2</p>
+<p>MDX-NET UVR-MDX-NET-Voc_FT</p>
+<p>Demucs v4 | htdemucs_ft</p>
+<p>avg/avg&gt;"Vocal Splitter Options" and choose "VR Arc: 5_HP-Karaoke-UVR"</p>
+<p>0b) 9_HP2-UVR + BS-Roformer 1297</p>
+<p>0b) BS-Roformer ver. 2024.08 + MelBand Roforrmer (Bas Curtiz edition) + MDX-Net HQ4 + SCNet Large, Max Spec Ensemble (dca100fb8)</p>
+<p>0b) BS-Roformer ver. 2024.08 + MelBand Roforrmer (Bas Curtiz edition) (Max Spec Ensemble) --&gt; result. Result + MDX-Net HQ4 + SCNet Large (Average Ensemble) - -||-</p>
+<p>0b) 1297 (ev. 1296) + MDX23C HQ2 (CZ-84)</p>
+<p>[or potentially unwa’s BS-Roformer instead of 12xx]</p>
+<h2 id="from-instrumentals-cleaner-but-muddier-and-older-archs"><a href="../../best-models/instrumentals-cleaner-and-older/">From: Instrumentals: cleaner but muddier, and older archs</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>unwa’s Mel-Roformer beta 4 (Kim’s model fine-tuned)</li>
+</ul>
+<p><a href="https://huggingface.co/pcunwa/Mel-Band-Roformer-big/tree/main" target="_blank" rel="noopener">https://huggingface.co/pcunwa/Mel-Band-Roformer-big/tree/main</a> | <a href="https://colab.research.google.com/drive/1e9dUbxVE6WioVyHnqiTjCNcEYabY9t5d" target="_blank" rel="noopener">Colab</a></p>
+<p>Outperformed in both metrics by beta 5e.</p>
+<p>Be aware that the yaml config is different in this model.</p>
+<p>“Metrics on my test dataset have improved over beta3, but are probably not accurate due to the small test dataset. (...) The high frequencies of vocals are now extracted more aggressively. However, leakage may have increased.” - unwa</p>
+<p>“one of the best at isolating most vocals with very little vocal bleed and still doesn't sound muddy” Can be a better choice on its own than some ensembles.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>0c) Older SCNet Large vocal model on MVSEP</p>
+<p>“just like the new BS-Roformer ft model, but with more bleed. [BS] catches vocals with more harmonies/bgv” - isling. “it's like improved HQ4” - dca100fb8<br>Issues with horizontal lines on spectrogram.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>0c) MDX23C 1666 model exclusively on mvsep.com</p>
+<p>(vocal Roformers are much more muddy than MDX23C/MDX-Net in general, but can be cleaner)</p>
+<p>0c) MDX23C 1648 model in UVR 5 GUI (a.k.a. MDX23C-InstVoc HQ / 8K FFT) and mvsep.com, also on x-minus.pro/uvronline.app</p>
+<p>Both sometimes have more bleeding vs MDX-Net HQ_3, but also less muddiness.</p>
+<p>Possible horizontal lines/resonances in the output - fix DC offset and or use overlap “starting from 7 and going multiples up - 14 and so on.” Artim Lusis</p>
+<p>0c) MDX23C-InstVoc HQ 2 - <a href="https://buymeacoffee.com/uvr5/vip-model-download-instructions" target="_blank" rel="noopener">VIP</a> <a href="https://github.com/deton24/Colab-for-new-MDX_UVR_models/releases/download/v1.0.0/MDX23C-8KFFT-InstVoc_HQ_2.ckpt" target="_blank" rel="noopener">model</a> for UVR 5. It's a slightly fine-tuned version of MDX23C-InstVoc HQ. “The SDR is a tiny bit lower, but I found that it leaves less vocal bleeding.” ~Anjok</p>
+<p>It’s not always the case, sometimes it can be even the opposite, but as always, all may depend on a specific song.</p>
+<p>0d) MDX-Net HQ_4/3/2 (UVR/MVSEP/x-minus/<a href="https://colab.research.google.com/drive/1GwMEjhczFzdS0Ld7eZzMcZgEmz6Jgv6m" target="_blank" rel="noopener">Colab</a>/<a href="https://colab.research.google.com/github/kae0-0/Colab-for-MDX_B/blob/main/MDX_Colab.ipynb" target="_blank" rel="noopener">alt</a>) - small amounts of vocal residues at times, while not muffling the sound too much like in old BS-Roformer v2 (2024.02) on MVSEP, although it still can be muddy at times (esp. vs MDX23C HQ models), HQ_4 tends to be the least muddy out of all HQ_X models (although not always), and is faster than HQ_3 and below, it tends to have less vocal residues vs MDX23C.</p>
+<p>Final MDX-Net HQ_5 seems to be muddier for instrumentals, although slightly less noisy, but better for vocals than HQ_4.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>0d) MDX HQ5 beta model on  uvronline via special link for: <a href="https://uvronline.app/ai?discordtest" target="_blank" rel="noopener">free</a>/<a href="https://uvronline.app/ai?hp&amp;test" target="_blank" rel="noopener">premium</a> (scroll down)</p>
+<p>Go to "music and vocals" and there you will see it</p>
+<p>It's not a final model yet, the model was in training since April.</p>
+<p>It seems to be muddier than HQ_4 (and more than Kim’s and MVSEP’s Mel-Roformer), it has less vocal bleeding than before, but more than Kim Mel-Roformer.</p>
+<p>"Almost perfectly placed all the guitar in the vocal stem" it might get potentially fixed in the final version of the model.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>0e) Other single MDX23C full band models on <a href="https://mvsep.com/" target="_blank" rel="noopener">mvsep.com</a> (queues for free unregistered users can be long)</p>
+<p>(SDR is better when three or more of these models are ensembled on MVSEP; alternatively in UVR 5 GUI’s via “manual ensemble” of single models (worse SDR) or at best, weighted manually e.g. in DAW, but the MVSEP “ensemble” option is specific method - not all fullband MDX23C models on MVSEP, that’s including 04.24 BS-Roformer model are available in UVR)</p>
+<ul class="dash">
+<li>BS-Roformer model ver. 2024.04.04 on MVSEP (further trained from viperx’ checkpoint on a different dataset). SDR vocals: 11.24, instrumental: 17.55 (vs 17.17 in the base viperx model). Bad on sax. Less muddy than the three below.</li>
+</ul>
+<p>Though, all might share same advantages and problems (filtered results, muddiness, but the least of residues)</p>
+<ul class="dash">
+<li>Mel-Roformer model ver. 2024.08.15 on MVSEP (fine-tuned on prob. Kim’s model)</li>
+<li>BS-Roformer 12xx models by viperx model in UVR <a href="../../uvr/roformer-patch/">beta</a>/MVSEP and x-minus (struggles with saxophone too, but less (also vs Gabox inst v6), also struggles with some Arabic guitars, bad on vocoders)</li>
+</ul>
+<p>“does NOT pick up on large screams that much (example being Shed by Meshuggah in my tests), well at least [vs] [kim’s] x-minus mel-rofo”</p>
+<p>1297 variant is being used on x-minus. It tends to be better for instrumentals than the 1296 model.</p>
+<ul class="dash">
+<li>Older BS-Roformer v2 model on MVSEP (2024.02) (a bit lower SDR)</li>
+</ul>
+<p>All vocal Roformer models may sound clean, but filtered at the same time - a bit artificial [it tends to be characteristic of the arch], but great for instrumentals with heavy compressed vocals and no bass and drums - the least amount of residues and noise - very aggressive.</p>
+<ul class="dash">
+<li>old MelBand Roformer model on MVSEP (don’t confuse with the Kim’s one x-minus - they’re different)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Older ensembles (among others from the </em><a href="https://mvsep.com/quality_checker/multisong_leaderboard?sort=instrum" target="_blank" rel="noopener"><em>leaderboard</em></a><em>)</em></p>
+<p>Q: How to ensemble BS-Roformer 1296 with Kim Mel-Roformer using UVR GUI?</p>
+<p>I choose max/max vocal/instrumental, but on the list there is only 1296, and no Kim Mel-Roformer like in MDX-Net option [might have been fixed already]</p>
+<p>A: “You have to set the stem pair to multi-stem ensemble, it can generate both vocal and instrumental from both models at the same time. Be sure to set the algorithm to max/max. Once that's done, find the ensemble folder and put the two instrumental files/two vocal files onto the input, provided that you have to go to audio tools first. Then set the algorithm to average and click on the start processing button” - imogen</p>
+<p>0f. <a href="https://mvsep.com/quality_checker/entry/4626" target="_blank" rel="noopener">#4626</a>:</p>
+<p>MDX23C_D1581 + Voc FT</p>
+<p>0g) <a href="https://mvsep.com/quality_checker/entry/4595" target="_blank" rel="noopener">#4595</a>:</p>
+<p>MDX23C_D1581 + HQ_3 (or HQ_4 now)</p>
+<p>0h) Kim Vocal 2 + Kim Inst (a.k.a. Kim FT/other) + Inst Main + 406 + 427 + htdemucs_ft (avg/avg)</p>
+<p>0i) Voc FT, inst HQ3, and Kim Inst</p>
+<p>0j) Kim Inst + Kim Vocal 1 + Kim Vocal 2 + HQ 3 + voc_ft + htdemucs ft (avg/avg).</p>
+<p>0k) MDX23C InstVoc HQ + MDX23C InstVoc HQ 2 + MDX23C InstVoc D1581 + UVR-MDX-NET-Inst HQ 3 (or HQ 4)</p>
+<p>“A lot of that guitar/bass/drum/etc reverb ends up being preserved with Max Spec [in this ensemble]. The drawback is possible vocal bleed.” ~Anjok</p>
+<p>0l) MDX23C InstVoc HQ + MDX23C InstVoc HQ 2 + UVR-MDX-Net Inst Main (496) + UVR-MDX-Net HQ 1</p>
+<p>"This ensemble with Avg/Avg seems good to keep the instruments which are counted as vocals by other MDXv2/Demucs/VR models in the instrumental (like saxophone, harmonica) [but not flute in every case]" ~dca100fb8</p>
+<p>0m) MDX23C InstVoc HQ + HQ4</p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>0n) <a href="https://apps.apple.com/us/app/ripple-music-creation-tool/id6447522624" target="_blank" rel="noopener">Ripple</a> (no longer works) / Capcut.cn (uses SAMI-ByteDance a.k.a. BS-Roformer arch) - Ripple is for iOS 14.1 and US region set only - despite high SDR, it's better for vocals than instrumentals which are not so good due to noise in other stem (can be alleviated by decreasing volume by -3dB).</p>
+<p>0n) Capcut (for Windows) allows separation only for the Chinese version above (and returns stems in worse quality). See <a href="../../tools/karafan/#ripplecapcutsami-bytedancevolcenginebs-roformer-2-4-stem">more</a> for a workaround. Sadly, it normalizes input already, so -3dB trick won’t work in Capcut. Also, it has worse quality than Ripple</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>2c. narrowband <strong>MDX23C_D1581 </strong>(model_2_stem_061321, 14.7kHz)<strong> </strong>- better SDR vs HQ_3 and voc_ft (single model file <a href="https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/MDX23C_D1581.ckpt" target="_blank" rel="noopener">download</a> [just for archiving purposes])</p>
+<p>"really good, but (...) it filters some string and electric guitar sounds into the vocals output" also has more vocal residues vs HQ_3.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>*. or eventually also try out HQ_1 - (epoch 450)/HQ_2 (epoch 498) or earlier 403, 338 epochs, or even 292 is also used frequently from time to time) when VIP code is used.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Captain Curvy method:</li>
+</ul>
+<p>"I just usually get the instrumentals [with MDX23C] to phase invert with the original song, and later [I] clean up [the result using] with voc ft"</p>
+<h2 id="from-vocals"><a href="../../best-models/vocals/">From: Vocals</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Gabox Mel-Roformer Vocal F (fullness) v3 <a href="https://huggingface.co/GaboxR67/MelBandRoformers/tree/main/melbandroformers/vocals" target="_blank" rel="noopener">model</a> | <a href="https://colab.research.google.com/github/jarredou/Music-Source-Separation-Training-Colab-Inference/blob/main/Music_Source_Separation_Training_(Colab_Inference).ipynb" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a></li>
+</ul>
+<p>voc bleedless: 32.15, fullness 19.97</p>
+<ul class="dash">
+<li>Gabox Mel-Roformer Vocal F (fullness) v2 <a href="https://huggingface.co/GaboxR67/MelBandRoformers/tree/main/melbandroformers/vocals" target="_blank" rel="noopener">model</a> | <a href="https://colab.research.google.com/drive/1CH2JWd6YculmKSug9zpzuxvM6mSYysdB?usp=sharing" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a></li>
+</ul>
+<p>voc bleedless: 33.40, fullness: 19.31</p>
+<ul class="dash">
+<li>Aname Mel <a href="https://huggingface.co/Aname-Tommy/MelBandRoformers/blob/main/FullnessVocalModel.ckpt" target="_blank" rel="noopener">FullnessVocalModel</a> (<a href="https://huggingface.co/Aname-Tommy/MelBandRoformers/blob/main/config.yaml" target="_blank" rel="noopener">yaml</a>) model | <a href="https://colab.research.google.com/drive/1CH2JWd6YculmKSug9zpzuxvM6mSYysdB?usp=sharing" target="_blank" rel="noopener">Colab</a> | <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a></li>
+</ul>
+<p>voc. bleedless: 32.98 (less than beta 4), fullness: 18.83 (less than big beta 5e/voc_fv4/becruily, more than beta 4)</p>
+<ul class="dash">
+<li>Gabox Mel-Roformer voc_gabox (Kim/Unwa/Becruily FT) <a href="https://huggingface.co/GaboxR67/MelBandRoformers/tree/main/melbandroformers" target="_blank" rel="noopener">model</a> | <a href="https://colab.research.google.com/drive/1CH2JWd6YculmKSug9zpzuxvM6mSYysdB?usp=sharing" target="_blank" rel="noopener">Colab</a> <a href="https://huggingface.co/spaces/TheStinger/UVR5_UI" target="_blank" rel="noopener">Huggingface</a> / <a href="https://huggingface.co/spaces/qtzmusic/UVR5_UI" target="_blank" rel="noopener">2</a></li>
+</ul>
+<p>voc. bleedless: 34.66 (better than 5e, beta 4 and becruily voc), fullness 18.10 (on pair with beta 4, worse than 5e and becruily)</p>
+<h2 id="from-vocals-tips-and-ensembles"><a href="../../best-models/vocals-tips-and-ensembles/">From: Vocals: tips and ensembles</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Mel vocfv7beta3 + BS SW (Max Spec)</li>
+<li>Mel deux + BS 2025.07 (Max FFT/Spec) (former “best Ensemble for vocals”) (-||-)</li>
+<li>MVSep Polarformer, Deux and MVSep 2025.07 (Max FFT) (“The result is great.</li>
+</ul>
+<p>Has all the vocals from Polarformer and 2025.07 but the fullness of Deux, along with a bit of instrumental bleed. But the result is better than any of the separate models”) (Kashi/omaroka)</p>
+<ul class="dash">
+<li>deux + big beta 7 (Max FFT) (“another good ensemble”) (neoculture)</li>
+<li>BS Roformer HyperACE Voc v2 + 2025.07 (Max FFT) (formerly best) (dca)</li>
+<li>BS Revive 3e + BS 2025.07 (Max FFT) (former “best vocal ensemble”) (-||-)</li>
+<li>Mel Becruily Vocal + MVSEP’s BS 2025.07 (Max FFT) (-||-) (-||-)</li>
+<li>MVSep Ensemble 11.93 (vocals, instrum) (2025.06.28) (ZFTurbo) - only for premium users</li>
+</ul>
+<p>Vocal bleedless: 36.30, fullness: 17.73, SDR: 11.93</p>
+<p>Surpassed sami-bytedance-v.1.1 on the multisong dataset SDR-wise.</p>
+<ul class="dash">
+<li>unwa’s bigbeta5 + becruily vocal (Max FFT) (midol)</li>
+<li>voc_gaboxFv2 + becruily vocal (heauxdontlast/gilliaan)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Models ensembled (inst, voc) available for premium users on <a href="https://mvsep.com/" target="_blank" rel="noopener">mvsep.com</a></li>
+</ul>
+<p>(SDR 10.44-11.93 and “High Vocal Fullness” variants)</p>
+<h2 id="from-karaoke-ensembles-and-chains"><a href="../../best-models/karaoke-ensembles/">From: Karaoke ensembles and chains</a></h2>
+<p><em>(Outdated)</em></p>
+<p>(Older ensembles)</p>
+<ul class="dash">
+<li>Ensemble of frazer becruily karaoke and anvuew karaoke (max spec)</li>
+<li>Ensemble of Mel v1e + BS Karaoke MVSep Team with extract vocals first option, Max Spec (using BS 2025.07 as reference and 200/200 for the values)</li>
+</ul>
+<p>“It's very aggressive values cuz v1e is noisy, and it works quite well”, the best ensemble for now (dca100fb8)</p>
+<ul class="dash">
+<li>Ensemble of BS Roformer Karaoke by anvuew + BS Resurrection Inst (aka "unwa high instrum fullness" on mvsep) + phase fix (using BS 2025.07 as reference), older, more crossbleeding - (dca100fb8)</li>
+<li>"Ensemble of 3 models "MVSep + Gabox + frazer/becruily" gives 10.6 SDR on the leaderboard. I didn't upload it yet, but I had local testing.” - ZFTurbo</li>
+<li>Ensemble of :</li>
+</ul>
+<p>BS-Roformer Karaoke Frazer &amp; Becruily + BS-Roformer Karaoke Anvuew (avg/avg)</p>
+<p>(<a href="https://mvsep.com/quality_checker/entry/9190" target="_blank" rel="noopener">metrics</a>)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>It used to be one of the best models for this purpose. On x-minus at certain point it used voc_ft for all vocals as a preprocessor already (not sure if it got changed).</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Or ensemble in UVR:</p>
+<p>"The karaoke ensemble works best with isolated vocals rather than the full track itself"</p>
+<ul class="dash">
+<li>VR Arc: 6HP-Karaoke-UVR</li>
+<li>MDX-Net: UVR-MDX-NET Karaoke 2</li>
+<li>Demucs: v4 | htdemucs_ft</li>
+</ul>
+<p>Or:</p>
+<ul class="dash">
+<li>VR Arc: 5HP-Karaoke-UVR</li>
+<li>VR Arc: 6HP-Karaoke-UVR</li>
+<li>MDX-Net: UVR-MDX-NET Karaoke 2</li>
+</ul>
+<p>(Max Spec, aggression 0, high-end process)</p>
+<p>Or:</p>
+<ul class="dash">
+<li>VR arc: 5_HP-Karaoke</li>
+<li>MDX-Net: UVR-MDX Karaoke 1</li>
+<li>MDX-Net: UVR-MDX Karaoke 2</li>
+</ul>
+<p>(you might want to turn off high-end process and post process)</p>
+<p>Or:</p>
+<ul class="dash">
+<li>VR Arc: 5HP-Karaoke-UVR</li>
+<li>VR Arc: 6HP-Karaoke-UVR</li>
+<li>MDX-Net: UVR-MDX-NET Karaoke 1</li>
+<li>MDX-Net: UVR-MDX-NET Karaoke 2</li>
+</ul>
+<p>(Min/Min Spec, Window Size 512, Aggression 100, TTA On)</p>
+<h2 id="from-lead-vocals-harmonies-duets-and-speakers"><a href="../../best-models/lead-vocals-harmonies-duets/">From: Lead vocals, harmonies, duets and speakers</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>MDX B Karaoke on mvsep.com (exclusive) - good, but as an alternative you could use MDX Karaoke 2 in UVR 5 (they are different)</li>
+</ul>
+<p>“I personally wouldn't recommend 5/6_hp karaoke, except for using 5_hp karaoke as a last resort, you could also use the x minus bve model in uvr which sometimes is good with lead vocals”</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(doesn’t work for everyone)</p>
+<ul class="dash">
+<li>MDX-UVR Inst HQ_3 - new, best in removing background vocals from a song (e.g. from Kim Vocal 2)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>“Karaoke 2 really won't pick up any chorus lead vocals EXCEPT for ad-libs</p>
+<p>6-HP will pick up the melody, although it's usually muffled as hell”</p>
+<p>“Q: is mdx karaoke 2 still the best for lead and back vocals' separation?</p>
+<p>A: I'm finding it's the best for "fullness" but 6-HP picks up chorus melody while K2 only usually picks up ad-libs</p>
+<p>I personally like mixing K2, 6-HP (and sometimes 5-HP if 6-HP sounds very thin) together</p>
+<p>also, let's say a verse has back vocals that are just the melody behind the lead vocal (instead of harmonies) for a doubling effect, sometimes K2 will still pick up both the lead and double.”</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Older public <a href="https://drive.google.com/drive/folders/1BpPgtlDk0yqrlArmrq9vnYErixb8I8zJ" target="_blank" rel="noopener">SATB</a> choir models by Dry Paint Dealer Undr (soprano, alto, tenor, and bass - vocal harmonies) “I think it’s a great model for anyone looking to study harmonies more closely. Better than the Medley Vox model. So far, it’s the best result I’ve found" - Roberto89.</li>
+</ul>
+<p>Nevertheless, it can have bleeding.</p>
+<p>“scnet_masked model was the best in the end” - Dry Paint Dealer Undr</p>
+<p>“I've tried the SCNet one, it's really noisy, and it has a lot of bleed, it kinda works. I can see the potential of this kind of model ngl.” - smilewasfound</p>
+<p>“You can’t install [the VR ones] into UVR since that only supports VR v5 [and 5.1] not <a href="https://github.com/tsurumeso/vocal-remover/releases" target="_blank" rel="noopener">VR v6</a>”</p>
+<p>For VR6 bass and soprano model -X flag is needed.</p>
+<p>Demucs and SCNet_masked are not compatible with UVR for now either (use <a href="../../tools/msst/">MSST</a> instead), so only regular SCNet variant can be used in UVR.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>(probably both already outperformed by Roformers in all cases:)</p>
+<p>If BVs are heard in the center, don't use the MDX karaoke model but the VR karaoke model instead.</p>
+<p>Use the chain algorithm with mdx (kar) v2 on x-minus which will use uvr (kar) v2 to solve the issue. It will be available after you process the song with MDX. (Aufr33/dca)</p>
+<p>“The MDX models seem to have a cleaner separation between lead and backing/background vocals [vs VR], but they often don't do any actual separation, meanwhile the VR models are less clean, but they seem to be better at detecting lead and background”</p>
+<p>“MDX models basically require the lead to be completely center and the BV to be stereo</p>
+<p>whereas VR ones don't really care as much about stereo placement”</p>
+<h2 id="from-phantom-center-and-mid-channel-extraction"><a href="../../best-models/phantom-center/">From: Phantom center and mid channel extraction</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(old) Ensemble (Avg) of BSv1 + SCNet Center wide by gilliaan (<a href="https://mvsep.com/quality_checker/entry/9845" target="_blank" rel="noopener">metrics</a>)</li>
+</ul>
+<p>"I like doing that because when you average those 2 it removes bias from both" - dynamic64</p>
+<p>"they both have different types of artefacting, averaging them gets you even closer to the "real" thing" - gilliaan</p>
+<ul class="dash">
+<li>(old) Ensemble Mel Beta V2 + BSv1 (Avg)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><a href="https://colab.research.google.com/drive/12siscZBrM9SwxITGipAvSobVtQ8t2Pus?usp=sharing" target="_blank" rel="noopener">OG</a> VR broken Colab by HV fixing history</p>
+<p>It was fixed by adding these lines to it:</p>
+<p>!apt-get install python3.8</p>
+<p>!apt-get install python3.8-distutils</p>
+<p>!apt-get install python3.8 pip</p>
+<p>!python3.8 -m pip install librosa==0.9.1</p>
+<p>!python3.8 -m pip install numpy==1.19.5</p>
+<p>!python3.8 -m pip install numba==0.55.0</p>
+<p>!python3.8 -m pip install tqdm</p>
+<p>!python3.8 -m pip install torch==1.13.1</p>
+<p>and renamed inference Colab line to python3.8</p>
+<p>(not necessary)</p>
+<p>! pip install soundfile=0.11.0</p>
+<p>distutils was necessary to fix numpy wheel error, but regular 3.8 installed before was necessary for Colab to recognize !python3.8 commands. Because 3.8 was bare, it needed pip installed separately for this 3.8 installation. Then the rest of the necessary packages are installed for 3.8 - the old librosa fix, numpy for 3.8, and broken dependencies numba and tqdm. Then, the last torch working in HV Colabs was 1.13.1, 1.4 didn't work though it's compatible with 3.8. Maybe CUDA or generally upgraded Ubuntu problem. Can't tell. It was necessary anyway because Torch wasn't installed for 3.8.</p>
+<p>Additionally, to fix the regular VR Colab, this line was necessary:</p>
+<p>!python3.8 -m pip install opencv-python</p>
+<p>And for some reason, I needed to install these with normal pip like below, and with python 3.8, so basically twice, otherwise it gave module not found</p>
+<p>! pip install pathvalidate</p>
+<p>! pip install yt_dlp</p>
+<p>That all hassle with Python 3.8 is necessary because numpy on Colab got newer version, and newer ones no longer supports function used in HV Colabs, as they got deprecated.</p>
+<h2 id="from-4-6-stems"><a href="../../best-models/multi-stem/">From: 4-6 stems</a></h2>
+<p><em>(Outdated)</em></p>
+<p>"Better than Lalal.ai by a long shot too" - nowarrantywarren (they started using similar if not the same model since then).</p>
+<p>As for MVSEP at the time “just as good a job on vocals as the paid version's ensemble preset.” (lots of newer ones have been released since then).</p>
+<h2 id="from-drums"><a href="../../best-models/instruments/drums/">From: Drums</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Drums only/other SCNet Large (“x-minus’ Mel band drums model is better” - drypaintdealerundr)</li>
+<li>Drums only/other Mel-Roformer model by ZFTurbo only on mvsep.com, 12.76 SDR</li>
+</ul>
+<p>(older ZF’s model)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Various lower SDR drum models <a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/releases" target="_blank" rel="noopener">here</a> like:</p>
+<ul class="dash">
+<li>SCNet Tran by ZFTurbo 10.81 SDR</li>
+<li>SCNet Masked Small Weights by ZFTurbo 10.57 SDR</li>
+<li><a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/tag/v1.0.22" target="_blank" rel="noopener">DTTnet (MUSDB weights)</a> by ZFTurbo 7.58 SDR</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Outdated</em></p>
+<ul class="dash">
+<li>SpectraLayers 11 (Unmix Drums)&gt;OG <a href="../../drumsep/other-tools/#older-drumsep-by-inagoy">drumsep</a> by Inagoy/&gt;<a href="../../drumsep/other-tools/#factorsynth">FactorSynth</a> (depending on how far you want to unmix the drums) &gt;Regroover&gt;UnMixingStation (all the last three paid)&gt;</li>
+</ul>
+<p>Virtual DJ (Stems 2.0, barely, or doesn’t pick those instruments at all).</p>
+<ul class="dash">
+<li><a href="../../drumsep/other-tools/#larsnet">LarsNet </a>(vs OG drumsep, it also allows separating hi-hats and cymbals, toms might be better)</li>
+<li>RipX (paid)</li>
+<li>SpectraLayers 10 (paid, sometimes worse, sometimes better than OG Drumsep. IDK if it was added in update or main version) "drumsep works a f* ton better when separating on this one song I've tested with the pitch shifted down 2"</li>
+<li>FADR.com (in paid subscription)</li>
+<li>Moises.ai (only for pro)</li>
+</ul>
+<p>Compared to OG drumsep, Regroover allows more separations, especially when used multiple times, so allows removing parts of kicks, parts of snares etc, noises etc. More deep control. Plus, it nulls easily. But drumsep sounds better on its own, especially with higher parameters like e.g. shifts 20 and overlap 0.75-0.98. Now it can be replaced by the public MDX23C model.</p>
+<h2 id="from-bass"><a href="../../best-models/instruments/bass/">From: Bass</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li><a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/tag/v1.0.14" target="_blank" rel="noopener">SCNet Tran</a> a.k.a. small model (4 stems) by ZFTurbo</li>
+</ul>
+<p>Multisong dataset SDR bass: 10.99, drums: 10.87, other: 5.63, vocals: 8.42</p>
+<p>Outperformed by the above models at least SDR-wise. Cannot be used in UVR.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li><a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/tag/v1.0.1" target="_blank" rel="noopener">model_mdx23c_ep_168_sdr_7.0207</a> (4 stems)<br>Multisong dataset SDR bass: 8.40, drums: 7.73, other: 4.57, vocals: 7.36<br>4 stems, also trained on MUSDB18HQ, but by ZFTurbo, it’s different from the above, similar size to “model2”.</li>
+<li>Aname 4 stem BS-Roformer <a href="https://mega.nz/file/GwY1TQoB#UmeMGO2BBtgrUXkmXXQQVXqwR_hwxaAmkycDr-fitWg" target="_blank" rel="noopener">model</a> | <a href="https://mega.nz/file/Pwp32DrY#Kyl5sK3j6l5kXCe7Br52gN2CXn9c8N6lzOYT1g0FOS0" target="_blank" rel="noopener">yaml</a><br>Multisong dataset SDR bass: 9.79, drums: 10.21, other: 5.27, vocals: 9.13</li>
+</ul>
+<p>It has better SDR than the 7.0207 above (as in the SDR metrics link below), but worse than demucs_ft and BS-Roformer 4 stem ZFTurbo model above.</p>
+<ul class="dash">
+<li>BS-RoFormer 4 stems model by yukunelatyh / SYH99999 added on x-minus</li>
+</ul>
+<p><a href="https://uvronline.app/ai?discordtest" target="_blank" rel="noopener">https://uvronline.app/ai?discordtest</a><br>Multisong dataset SDR bass: 8.68, drums: 10.37, other: 5.05, vocals: 8.57<br>Some people like it more than Demucs, but “it's like demucs v4 but worse, I think.</p>
+<p>The vocals have a ton of bleed, the bass is disappointing tbh.</p>
+<p>The other stem has a ton of bgv and adlib bleed in it” Isling<br>It has <a href="https://imgur.com/a/O2qDgTQ" target="_blank" rel="noopener">SDR metrics</a> for all stems worse than 4 stem BS-Roformer by ZFTurbo and demuics_ft.</p>
+<ul class="dash">
+<li>v2 of it was added on site with lower metrics for all stems in later period.</li>
+</ul>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<ul class="dash">
+<li><a href="../../tools/karafan/#ripplecapcutsami-bytedancevolcenginebs-roformer-2-4-stem">Ripple</a> (defunct; and used to be for US iOS, at one point best SDR for all-in one single 4 stem (besides the other stem), but bad, bleedy other stem. Back then could be the best bass stem, and/or kick in drums, but not the best drums in overall vs demucs_ft, “you need something to get the rest of the drums out of the ‘other’ stem and at that point might as well use a proper drum model”, good vocals. You can minimize residues in Ripple by providing an already well separated instrumental from the section above, and/or minimizing volume of the input file by 3/6dB.</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li><a href="https://www.bandlab.com/splitter" target="_blank" rel="noopener">Bandlab Splitter</a> (4-6 stem - guitar, piano, web and iOS/Android app) - previously could be used e.g. for cleaning stems from other services, 48kHz output, stems can be misaligned, the quality got worse since one of the updates (rather not worth using anymore)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>(old) MDX23 1.0 by ZFTurbo 4 stems (Colab, desktop app, as above, much cleaner vs demucs_ft, less aggressive, but in 1.0 more low volume vocal residues in completely quiet places in instrumentals vs e.g. HQ_3, instrumentals as input should sound similar to the current v. 2.4 fork as only 4 stem separation code didn’t change much since then)</li>
+</ul>
+<h2 id="from-strings-guitars-and-winds"><a href="../../best-models/instruments/strings-guitars-winds/">From: Strings, guitars and winds</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>MVSep Strings MDX23C (it’s “weak”, SDR 3.84, perhaps deleted)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li><a href="../../drumsep/other-tools/#ripx-deepaudio-6-stems-piano-guitar">RipX DeepRemix</a> (once was told to be the best bass model, but it doesn’t score that good SDR-wise, probably it’s Demucs 3 (demucs_extra) and is worse than Demucs_ft and rather also vs MDX23 above; could have been updated) (paid)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li><a href="https://uvronline.app/ai?discordtest&amp;test-mdx" target="_blank" rel="noopener">uvronline.app</a> (HQ_5 beta/<a href="https://uvronline.app/ai?hp&amp;test-mdx" target="_blank" rel="noopener">paid users</a> - places guitars in vocal stem pretty well, might got deleted)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Older</p>
+<ul class="dash">
+<li>“To separate electric and acoustic guitar, you can run a song [e.g. other stem] through the Demucs guitar model and then process the guitar stem with GSEP [or MVSEP model instead of one of these].</li>
+</ul>
+<p>GSEP only can separate electric guitar so far, so the acoustic one will stay in the "other" stem.”</p>
+<ul class="dash">
+<li>“⁠<a href="../../tools/medley-vox-and-others/#medley-vox-different-vocalists">medley-vox</a> main vs rest model has worked for me to separate two guitars before”</li>
+<li>moises.ai “it's not perfect, it's good when the solo guitar for example is loud then it can be isolated but when it comes in a balanced lead and rhythm guitar, it can't isolate it”<br>- MDX23C <a href="../../best-models/phantom-center/">phantom center</a> model (it was non-gilliaan’s model, but the latter might work better already)</li>
+<li><a href="http://moises.ai" target="_blank" rel="noopener">moises.ai</a> (it has electric, acoustic, rhythmic, solo models)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Older</em></p>
+<ul class="dash">
+<li>"Wind" model on UVR5 (Download Center -&gt; VR Models -&gt; select model 17)</li>
+</ul>
+<p>(You might have to use it on instrumental separation first, e.g. with HQ_4 or Kim Inst)</p>
+<ul class="dash">
+<li>Audioshake</li>
+<li><a href="http://music.ai" target="_blank" rel="noopener">Music.ai</a><br>- karaoke 4band_v2_sn on e.g. MVSEP (worse than Wind model in UVR)</li>
+</ul>
+<h2 id="from-crowd-sfx-and-other-stems"><a href="../../best-models/instruments/crowd-sfx-other/">From: Crowd, SFX and other stems</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Older MSX23C MVSEP models (applause, clapping, whistling, noise)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Older models</p>
+<ul class="dash">
+<li>DNR Demucs 4 model (repo: <a href="https://github.com/ZFTurbo/MVSEP-CDX23-Cinematic-Sound-Demixing" target="_blank" rel="noopener">CDX23</a> repo, MVSEP, <a href="https://colab.research.google.com/github/jarredou/MVSEP-CDX23-Cinematic-Sound-Demixing-Colab-Inference/blob/main/MVSEP_CDX23_Cinematic_Sound_Demixing_Colab.ipynb" target="_blank" rel="noopener">Colab</a>) - it used to output fake stereo (at least training dataset was mono).</li>
+</ul>
+<p>"I noticed [it] doesn't do well and doesn't detect water sounds, and fire sounds"</p>
+<p><em>Can be used in UVR</em> (the three stems will be labelled wrong, SFX will be bass).</p>
+<p>&gt;For UVR, download the <a href="https://github.com/ZFTurbo/MVSEP-CDX23-Cinematic-Sound-Demixing/releases/tag/v.1.0.0" target="_blank" rel="noopener">model files</a>, put them in the Ultimate Vocal Remover\models\Demucs_Models\v3_v4_repo, Delete "97d170e1-"  from all the three file names, copy this <a href="https://drive.google.com/file/d/15NKIgCAHGMgH53Bi94PkDRsjQtqyywen/view?usp=sharing" target="_blank" rel="noopener">yaml</a> alongside the model files (it won’t work on AMD 4GB VRAM GPUs).</p>
+<p>&gt;The Colab might run occasionally on CPU, and then it might be slow to the point that it might take 2.5h for a 15 min audio track (maybe change Google account or retry), and then it might take 2 mins for a similar length once it uses GPU.</p>
+<ul class="dash">
+<li>jazzpear’s MDX23C model (<a href="https://discord.com/channels/708579735583588363/708580573697933382/1180312079920529448" target="_blank" rel="noopener">files</a>) -  rename the config to .yaml as UVR GUI doesn't read .yml. You put config in UVR’s models\mdx_net_models\model_data\mdx_c_configs. Then when you use it in UVR it'll ask you for params, so you locate the newly placed config file.</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>myxt.com (uses Audioshake)</li>
+<li><a href="../../tools/prompt-based/#audiosep">AudioSep</a> (you can try it to get e.g. birds SFX and then use as a source to debleed or maybe try to invert phase and cancel out)</li>
+<li>Moises.AI (the rumour says it’s better than Bandit v2, but it’s expensive “Dialogue, Soundtrack, Effects”)</li>
+<li>Older DNR model on MVSEP from ‘22</li>
+</ul>
+<p>I think the most commonly used recent SFX models discussed in the server before DnR v3 ones are DNR Demucs 4 model and Bandit v2, but I haven't seen any settlement in the community on which model is the best, hence it might simply depend on a song.</p>
+<ul class="dash">
+<li>voc_ft - sometimes it can be better than Demucs DNR model (although still not perfect)</li>
+<li><a href="https://www.dropbox.com/scl/fo/lcpknm3rvehxhryzcd6mb/h?rlkey=zpi8pnpda30d0n71tqckiocod&amp;dl=0" target="_blank" rel="noopener">jazzpear94 model</a> (VR-arch) - put the .pth file to: Ultimate Vocal Remover\models\VR_Models. On UVR start set config: 1band sr44100 hl 1024, stem name: SFX, Do NOT check inverse stem in UVR5, 5.1 disabled. Or put that <a href="https://drive.google.com/file/d/15YlbTv9CypsmSDC7l0s-HPOGJTVztFkL/view?usp=sharing" target="_blank" rel="noopener">file</a> to model_data subfolder.</li>
+<li>(<a href="https://drive.google.com/drive/folders/12CnfpIph5Ipd9ocoD6RsbOWzWsCeWAeT?usp=share_link" target="_blank" rel="noopener">dl</a>) <a href="https://discord.com/channels/708579735583588363/708580573697933382/1055221556223164487" target="_blank" rel="noopener">source</a> by Forte (VR)  (probably setting to: instrumental/1band_44100_hl1024 is the proper config) Might work in Colab “I tried it with the SFX models, and I just uploaded them in the models folder and then placed the model name, and it processed them” and may even work in UVR.</li>
+<li>Or <a href="../../tools/gsep/">GSEP</a> (sometimes) esp. the new “Vocal Remover” model</li>
+</ul>
+<h2 id="from-fast-models-speech-and-other-services"><a href="../../best-models/fast-models-and-services/">From: Fast models, speech and other services</a></h2>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Aname duality Mel <a href="https://huggingface.co/Aname-Tommy/Mel-Band-Roformer_Duality" target="_blank" rel="noopener">model</a></li>
+<li>Aname Full Scratch Mel-Band Roformer <a href="https://huggingface.co/Aname-Tommy/Mel_Band_Roformer_Full_Scratch" target="_blank" rel="noopener">model</a></li>
+</ul>
+<p>bleedless 30.75 fullness 13.24, SDR: 8.01</p>
+<ul class="dash">
+<li>SYHFT (a.k.a. SYH99999/yukunelatyh) MelBandRoformer V3 | <a href="https://huggingface.co/SYH99999/MelBandRoformerSYHFTV3Epsilon" target="_blank" rel="noopener">model</a></li>
+</ul>
+<p>VS previous SYH’s models “this version is more consistent with separation. It's not what I'd call a clean model; It sometimes lets background noise bleed into the vocal stem. But only somewhat, and depending on how you look at it, it can be a good thing since it makes the vocals sound less muddy.” Musicalman</p>
+<ul class="dash">
+<li>MelBandRoformerBigSYHFTV1Fast | <a href="https://huggingface.co/SYH99999/MelBandRoformerBigSYHFTV1Fast" target="_blank" rel="noopener">model</a> - more vocal fullness metric, but more bleeding (although less than duality models and even Kim’s purely <a href="https://docs.google.com/spreadsheets/d/1pPEJpu4tZjTkjPh_F5YjtIyHq8v0SxLnBydfUBUNlbI/edit?gid=1468543363#gid=1468543363" target="_blank" rel="noopener">metric-wise</a>). “same parameters size with Kim's. Other models are 2x scale parameter size to compare my model”</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>older BS-Roformer 2024.02 on MVSEP (generally BS-Roformer models “can be slappy with choir-like vocals and background vocals” but “hot on pre-2000 rock”)</li>
+</ul>
+<p>These older Roformers “kinda does poorly on large screams” in metal music, but not always. Sometimes even HQ_4 can catch them better than, e.g. viperx models.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>“ver. 2024.04” SDR 17.55 on MVSEP - fine-tuned viperx model v1 (can pick in adlibs better, occasionally picks some SFX’, sometimes one, sometimes the other is “slightly worse at pulling out difficult vocals”)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Mel-Roformer viperx 1143 vocal model (UVR&gt;Download More Models)</li>
+</ul>
+<p>(don't confuse with 1053 which separates drums and bass in one stem).</p>
+<p>The first Mel-Roformer vocal model trained by viperx. It was before Kim model which introduced changes to the config, and fixed the problem of lower SDR vs models trained on BS-Roformer.</p>
+<p>Most people back then preferred Kim Mel-Roformer instead, but Mel viperx’ “does background voices correctly unlike the Kim's (it does not recognise background 'breee's)” “Iirc Viperx Mel Rofo doesn't struggle with instruments counted as vocals”.</p>
+<p>Also, both Mel and BS variants of viperx model struggle with saxophone and e.g. some Arabic guitars. It can still depend on a song whether these are better than even the second oldest Roformer than on MVSEP (from before viperx model got fine-tuned version). Beside problems with recognizing instruments, they're very good for vocals (although Mel-Roformer by Kim on x-minus tends to be better).</p>
+<p>Muddy instrumentals when not ensembled with other archs (but we didn’t have typically instrumental stem target models back then), maybe Mel variant less.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>MDX23 by ZFTurbo (v. <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.5/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.5</a> jarredou Colab fork)</li>
+<li>Ensembles on MVSEP.com (for premium users)</li>
+<li>Ensembles in UVR 5:</li>
+</ul>
+<p>a) 1296 + 1143 (BS-Roformer in <a href="../../uvr/roformer-patch/">beta</a> UVR) + Inst HQ4 (dopfunk)</p>
+<p>(there might be instrumental residues from HQ4 in some cases)</p>
+<p>b) 1296 + 1297 + MDX23C HQ</p>
+<p>c) Manual ensemble in UVR of models BS-Roformer 1296 + copy of the result + MDX23C HQ (jarredou) - for faster result and similar quality vs the one above</p>
+<p>More ensembles beneath</p>
+<ul class="dash">
+<li><a href="../../tools/karafan/">KaraFan</a> (preset 4, but may give worse results than Mel-Roformer)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li><strong>UVR-MDX-Net-Voc_FT</strong> (narrowband, further trained, fine-tuned version of the Kim vocal model; Roformers might be better now)</li>
+</ul>
+<p>&gt;If you still have instrumental bleeding, process the result with Kim vocal 2</p>
+<p>&gt;Alternatively use MDX23C narrowband (D1581) then Voc-FT, "great combination" (or MDX23C-InstVoc HQ instead of D1581)</p>
+<p>(so separate with the D1581 or InstVoc model first, then use the separated result as input, and separate it further with voc_ft)</p>
+<ul class="dash">
+<li>Kim Vocal 1 (can bleed less than 2, but more than voc_ft, might depend on a song)</li>
+<li>Kim Vocal 2</li>
+</ul>
+<p>&gt;MDX-Net HQ_3/4/<strong>5</strong> (HQ_4 can be sometimes not bad on vocals too, even less muddy than voc_ft, though more noisy, and e.g. HQ_3 had more vocal residues then Kim Vocal 2 in general, HQ_5 have stronger and fuller vocals than HQ_4)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>ZFTurbo’s<a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.0/model_vocals_segm_models_sdr_9.77.ckpt" target="_blank" rel="noopener"> VitLarge23</a> (<a href="https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.0/config_vocals_segm_models.yaml" target="_blank" rel="noopener">yaml</a>) e.g. on MVSEP or <a href="https://colab.research.google.com/drive/1zKLU3q4h063fglZzFo_W7t4Ti9NnAdru" target="_blank" rel="noopener">MK Colab</a> or <a href="../../tools/mdx23/">MDX23</a> 2.3/2.4 Colab (as part of an ensemble with older models there) - it's based on a new transformers arch. SDR-wise it's not better than MDX23C (9.78 vs 10.17), but works "great" for an ensemble consisting of two models with weights 2, 1. It was added in one old 4 models ensemble on MVSEP (although it could have changed since then)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Older UVR ensembles (from before Roformer models release)</p>
+<p>&gt;Voc FT + MDX23C_D1581 (avg/avg)</p>
+<p>&gt;292, 496, 406, 427, Kim Vocal 1, Kim Inst + Demucs ft (<a href="https://mvsep.com/quality_checker/entry/1449" target="_blank" rel="noopener">#1449</a>)</p>
+<p>&gt;Kim Inst, Kim Vocal 1 (or/and voc_ft), Kim Vocal 2, UVR-MDX-NET Inst HQ 2 (or 3/4), UVR-MDX-NET_Main_427, htdemucs_ft (avg/avg IRC)</p>
+<p>&gt;Kim Vocal 1+2, MDX23C-InstVoc HQ, UVR-MDX-NET-Voc_FT</p>
+<p>(jaredou)</p>
+<p>&gt; <a href="../../metrics/vocal-models-by-bleedless/#other-ensembles-for-uvr5">More ensembles</a></p>
+<p>&gt;You can also check some ensembles for <a href="../../best-models/instrumentals/">instrumentals</a></p>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<ul class="dash">
+<li><a href="../../tools/karafan/#ripplecapcutsami-bytedancevolcenginebs-roformer-2-4-stem">Ripple</a> (no longer works; since BS-Roformer models release it might be obsolete; it's very good at recognizing what is vocals and what's not and tends to not bleed instrumental into vocal stem; very good if not the best solutions for vocals)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>Other decent single UVR models</p>
+<ul class="dash">
+<li>Main (<a href="https://drive.google.com/drive/folders/1sxDUXVO9cBagfv1owuWCzLmDf-rJumeh?usp=sharing" target="_blank" rel="noopener">427</a>) or 406, 340, MDXNET_2_9682 - all available in UVR5, some appear in download center after entering <a href="https://www.buymeacoffee.com/uvr5/vip-model-download-instructions" target="_blank" rel="noopener">VIP</a> code)</li>
+<li>or also instrumental models: Kim Inst and HQ_3 (via applied inversion automatically)</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>MDX23 Colab fork <a href="https://colab.research.google.com/github/deton24/MVSEP-MDX23-Colab_v2.1/blob/main/MVSep_MDX23_Colab.ipynb" target="_blank" rel="noopener">2.1</a> / <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.2/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.2</a> (this might be slow) / <a href="https://github.com/jarredou/MVSEP-MDX23-Colab_v2/" target="_blank" rel="noopener">2.3</a> / <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.4/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.4</a> / <a href="https://colab.research.google.com/github/jarredou/MVSEP-MDX23-Colab_v2/blob/v2.5/MVSep-MDX23-Colab.ipynb" target="_blank" rel="noopener">2.5</a> (it's generally better than UVR ensembles SDR-wise, but it's not available in UVR5) (MDX23 Colab is good also for instrumentals and 4 stems, very clean, sometimes more vocal residues in specific places vs single MDX-UVR inst3/Kim inst/HQ models, but it sounds better in overall, especially the Colab modification/fork with fixes made by jarredou)</li>
+<li>HQ_3 (inverted result giving vocals from instrumental in 2nd stem) - more instrumental residues than e.g. Kim Vocal 2, but no 17.7 cutoff)</li>
+<li>Narrowband MDX23C_D1581 “Leaves too much instrumental bleeding / non-vocal sounds behind the vocals. Formants are less refined than on any of the top vocal models (Voc FT, Kim 1, Kim 2 and MDX23C-InstVoc HQ).”</li>
+</ul>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Kavas' methods for HQ vocals:</li>
+</ul>
+<p>Ensemble (Max/Max) - Low pass filter (brickwall) at 2k:</p>
+<ul class="dash">
+<li>MDX23C</li>
+<li>Voc FT</li>
+</ul>
+<p>Voc FT - High Pass Filter (brickwall) at 2k</p>
+<p>(“Sometimes it leaves some synth bleeding in the mids" then try out min/min)</p>
+<p>Or:</p>
+<p>Multiband EQ split at 2kHz with a low &amp; high pass brickwall filter with:</p>
+<p>-MDX23C-InstVoc from 0 to 2kHz and:</p>
+<p>-Voc_FT from 2kHz onwards</p>
+<p>(InstVoc gives fuller mids, but leaves transients from hats in the high end, whereas Voc ft lacks the mids, but gets rid of most transients. Combine the best of both for optimal results.)</p>
+<h2 id="from-blending-with-an-rvc-model"><a href="../../best-models/blending-with-rvc/">From: Blending with an RVC model</a></h2>
+<p><em>(Outdated)</em></p>
+<p>(old)<strong> More descriptions of models</strong></p>
+<p><strong>and AIs, with troubleshooting and tips</strong><br>(most models here are dated as it lacks Roformers)</p>
+<p>(Instruction here was moved to <a href="../../reading-advice/">Reading advice</a>)</p>
+<p><em>Older models descriptions</em></p>
+<ul class="dash">
+<li>Inst fullband (fb) HQ_3/4/5 x-minus, MVSEP, Colabs</li>
+</ul>
+<p>HQ_4 vs 3 has some problems with fadeouts when occasionally it can leave some vocal residues</p>
+<p>HQ_3 generally has problems with strings. mdx_extra from Demucs 3/4 had better result with strings here, sometimes 6s model can be good compensation in ensemble for these lost instruments, but HQ_3 gives some extra details compared to those.</p>
+<p>HQ_3/4 are generally muddy models at times, but with not much of vocal residues (near Gsep at times, but more than BS-Roformer v2).</p>
+<p>For more clarity, use MDX23C HQ model (HQ_2 can have less vocal residues at times).</p>
+<p>Another possibly problematic instruments are those wind ones (flute, trumpet etc.)</p>
+<ul class="dash">
+<li>use Kim inst or inst 3 then</li>
+</ul>
+<p>HQ3 has worse SDR vs:</p>
+<ul class="dash">
+<li>voc_ft, but given that HQ_3 is an instrumental model, the latter can leave less vocal residues at times.</li>
+</ul>
+<p><a href="https://mvsep.com/quality_checker/leaderboard2.php?id=4029" target="_blank" rel="noopener">https://mvsep.com/quality_checker/leaderboard2.php?id=4029</a></p>
+<p><a href="https://mvsep.com/quality_checker/leaderboard2.php?id=3710" target="_blank" rel="noopener">https://mvsep.com/quality_checker/leaderboard2.php?id=3710</a></p>
+<p>These are SDR results from the same patch, so the voc_ft vs HQ_3 comparison is valid.</p>
+<ul class="dash">
+<li>MDX23C_D1581 (narrowband) - usually worse results than voc_ft and probably worse SDR if evaluation for both models was made on the same patch</li>
+</ul>
+<p>Can be a bit better for instrumentals</p>
+<p>“The new model is very promising</p>
+<p>although having noise, it seems to pick vocals more accurately and the instrumentals don't have that much of the filtering effect (where entire frequencies are being muted).”</p>
+<p>While others say it’s worse than demucs_ft</p>
+<ul class="dash">
+<li><a href="../../tools/gsep/">GSEP AI</a><em> </em>an online closed source service (cannot be installed on your computer or your own site). mp3 only, 20kHz cutoff.</li>
+</ul>
+<p>Decent results in some cases, click on the link above to read more about GSEP in the specific section below. This <a href="https://mvsep.com/quality_checker/leaderboard.php" target="_blank" rel="noopener">SDR leaderboard</a> underestimates it very much, probably due to some kind of post-processing used in GSEP [probably noise gate and/or slight reverb or chunking). As a last resort, you can use 4-6 stems option and perform mixdown without vocal stem in e.g. Audacity or other DAW. 4-6 stem option has additional noise cancellation vs 2 stem.</p>
+<p>GSEP is good with some tracks with a busy mix or acoustic songs where everything else simply fails, or you’re forced to use the RX10 De-bleed feature.</p>
+<ul class="dash">
+<li>GSEP is also better than MDX-UVR instrumental models on at least tracks with <strong>flute </strong>and possibly duduk/clarinet or oriental tracks, and possibly tracks with only piano, as it has a decent dedicated piano model.</li>
+<li>To address the issue with flute using MDX-UVR, use the following ensemble: Kim_Inst, HQ1, HQ2, INST 3, Max Spec/Max Spec (Anjok).</li>
+<li>Sometimes kim inst and inst3 models are less vulnerable to the issue (not in all cases).</li>
+<li>Also, main 406 vocal model keeps most of these trumpets/saxes or other similar instruments</li>
+<li>Passing through a Karaoke model may help a bit with this issue (Mateus Contini <a href="../../metrics/mateus-contini-methods/">method</a>).</li>
+<li>inst HQ_1 (450)/HQ_2 (498)/HQ_3 MDX-UVR fullband models in the Download center of UVR5 - great high quality models to use in most cases. The latter a bit better SDR, possibly a bit less vocal residues. Not so few like inst3 or kim ft other in specific cases, but a good point to start.</li>
+</ul>
+<p>What you need to know about MDX-UVR models is that they're divided into instrumental and vocal models and that instrumental models will always leave some instrumental residues in vocals and vice versa - vocal models will more likely to leave some vocal residues in instrumentals. But you can still encounter specific cases of songs when breaking that rule will benefit you - that might depend on the specific song. Usually, instrumental model should give better instrumental if you’re fighting with vocal residues.</p>
+<p>Also, MDX-UVR models can sometimes pick up sound midi effects which won’t be recovered.</p>
+<ul class="dash">
+<li>kim inst (a.k.a. ft other) - cutoff, cleaner results and better SDR than inst3/464 but tends to be more noisy than inst3 at times. Use:</li>
+<li>inst3/464 - to get more muddy, but less noisy results, although it all depends on a song, and sometimes HQ_1/2/3 models provide generally less vocal residues (or more detestable).</li>
+<li>MDX23 by ZFTurbo v1 - the third place in the newest MDX challenge. 4 stem. Already much better SDR than Demucs ft (4) model. More vocal residues than e.g. HQ_2 or Kim inst, but very clean results, if not the cleanest among all at the time. Jarredou in his fork fixed lots of those issues and further enhanced the SDR so it’s comparable with Ensemble on MVSEP, which was also further enhanced since the first version of the code released in 2023, and also has newer models and various enhancements.</li>
+<li><a href="../../tools/demucs/#demucs-4-colab-4-6-stems">Demucs 4</a> (especially ft 4 stem model; UVR5, Colab, MVSEP, 6s available) - Demucs models don't have so aggressive noise cancellation and missing instruments issue like in GSEP. Check it out too in some cases (but it tend to have more vocal bleeding than GSEP and MDX-UVR inst3/464 and HQ_3 (not always, though), and 6 stem has more bleeding than 4 stem, but not so much like the old mdx_extra 4 stem model).</li>
+<li><a href="https://mvsep.com/quality_checker/leaderboard2.php?&amp;sort=instrum" target="_blank" rel="noopener">Models ensemble</a> in UVR5 GUI (<strong>one of the best results </strong>so far for both instrumentals and vocals SDR-wise). Decent Nvidia GPU required, or brace for 4 hours processing on 2/4 Sandy Bridge per whole ensemble of one song. How to set up ensemble <a href="https://media.discordapp.net/attachments/767947630403387393/1070004461231149077/UVR5_-_How_to_setup_a_ensemble.mp4" target="_blank" rel="noopener">video</a>.</li>
+</ul>
+<p>General video <a href="https://youtu.be/jQE3oHXfc7g" target="_blank" rel="noopener">guide</a> about UVR5.</p>
+<p>"UVR-MDX still struggles with acoustic songs (with a lot of pianos, guitars, soft drums etc.)" so in this case use e.g. GSEP instead.</p>
+<p>Description of vocal models by Erosunica</p>
+<p>"That's my list of useful MDX-NET models (vocal primary), best to worst:</p>
+<ul class="dash">
+<li>MDX23C-8KFFT-InstVoc_HQ (Attenuates some non-verbal vocalizations: short low-level and/or high-frequency sounds)</li>
+<li>Kim Vocal 2</li>
+<li>UVR-MDX-NET-Voc_FT</li>
+<li>Kim Vocal 1</li>
+<li>Main (Attenuates some low level non-verbal vocalizations)</li>
+<li>Main_340 (Attenuates some non-verbal vocalizations)</li>
+<li>Main_406 (Attenuates some non-verbal vocalizations)</li>
+<li>Kim Inst (Attenuates some non-verbal vocalizations)</li>
+<li>Inst_HQ_3 (Attenuates some non-verbal vocalizations)</li>
+<li>MDXNET_2_9682 (Attenuates some non-verbal vocalizations)"</li>
+</ul>
+<p>and it’s also worth to check HQ_4.</p>
+<h2 id="from-debleeding-and-cleaning-stems"><a href="../../best-models/debleeding/">From: Debleeding and cleaning stems</a></h2>
+<p><em>(Outdated)</em></p>
+<p><em>Older de-bleeding models</em></p>
+<ul class="dash">
+<li><a href="../../tools/karafan/#ripplecapcutsami-bytedancevolcenginebs-roformer-2-4-stem">Ripple</a> (defunct) “AWESOME to use after inverting songs with the official instrumental”</li>
+</ul>
+<p>Instrumentals can be also further cleaned with Ripple, and then with <a href="https://www.bandlab.com/splitter" target="_blank" rel="noopener">Bandlab Splitter</a></p>
+<p>(Roformer models may potentially replace Ripple models in that matter now)</p>
+<ul class="dash">
+<li><a href="../../metrics/vocal-models-by-bleedless/#other-ensembles-for-uvr5">Top</a> ensemble in UVR5 (starting from point 0d)</li>
+<li><a href="../../tools/gsep/">GSEP</a> - very minor difference between both for cleaning vocals (maybe GSEP is better by a pinch).</li>
+</ul>
+<p>You can try separating e.g. vocal result double using different settings (e.g. voc_ft&gt;kim vocal 2)</p>
+<ul class="dash">
+<li>MVSEP 11.50 Ensemble (the least amount of bleeding in inst. separations at least)</li>
+<li>MDX23 jarredou's fork Colab (maybe <a href="https://colab.research.google.com/github/deton24/MVSEP-MDX23-Colab_v2.1/blob/main/MVSep_MDX23_Colab.ipynb" target="_blank" rel="noopener">this</a> version at first)</li>
+<li>use voc_ft model on the result you got (so separate twice if you already used that model)</li>
+</ul>
+<h2 id="from-aligning-for-bad-inverts"><a href="../../best-models/aligning-inverts/">From: Aligning for bad inverts</a></h2>
+<p><em>(Outdated)</em></p>
+<p>[The previous] UVR's align tool is handy just for digital recordings… [so those] which don't suffer from that [issue] at all."</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p><em>Older models</em></p>
+<ul class="dash">
+<li><em>Kim vocal</em> first and then separate with instrumental model (e.g. <em>HQ_3 or 4</em>). You might want to perform additional separation steps to clean up the vocal from instrumental residues first, and invert it manually to get cleaner instrumental to separate with instrumental model to get rid of vocal residues</li>
+</ul>
+<h2 id="from-finding-models-links-and-repository"><a href="../../best-models/finding-models/">From: Finding models: links and repository</a></h2>
+<p><em>(Outdated)</em></p>
+<p>You cannot use VIP code on older beta UVR Roformer patches (<a href="../../uvr/roformer-patch/">updates</a>), then to use any other VIP model with Roformers (e.g. D1581), you need to install the stable 5.6 from official GH repo, download the model, and update the installation with the old Roformer patch afterwards if you need such version</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>E.g. for 16.10.23, “MVSep Ensemble of 4” consists of 1648 previous epoch (maybe later updated to 16.66), VitLarge, and Demucs 2023 Vocals and beside the first, none of these models work in UVR, even if downloaded manually (plus VitLarge arch is not supported in UVR at all). Currently, there are various ensembles to choose from on MVSEP.</li>
+</ul>
+<p>As for 4/8 models ensemble on MVSEP - they’re all only for premium users, as many resources and models are being used to output these results</p>
+<ul class="dash">
+<li>1648 on MVSEP is MDX23C HQ1 model (a.k.a. 8K FFT)</li>
+</ul>
+<hr>
+<p><em>(Dead or discontinued)</em></p>
+<p>KARAOKE-MelBand-Roformer (by aufr33 &amp; viperx)</p>
+<p>Config: <a href="https://huggingface.co/jarredou/aufr33-viperx-karaoke-melroformer-model/resolve/main/config_mel_band_roformer_karaoke.yaml" target="_blank" rel="noopener">https://huggingface.co/jarredou/aufr33-viperx-karaoke-melroformer-model/resolve/main/config_mel_band_roformer_karaoke.yaml</a> (dead)</p>
+<p>Checkpoint: <a href="https://huggingface.co/jarredou/aufr33-viperx-karaoke-melroformer-model/resolve/main/mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt" target="_blank" rel="noopener">https://huggingface.co/jarredou/aufr33-viperx-karaoke-melroformer-model/resolve/main/mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt</a> (dead)</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<p>In specific cases (can have more vocal residues in instrumentals vs HQ_3 at times - less in jarredou's Colab):</p>
+<ul class="dash">
+<li>original <a href="https://github.com/ZFTurbo/MVSEP-MDX23-music-separation-model" target="_blank" rel="noopener">MDX23</a> by ZFTurbo (only this OG version of MDX23 still works in the offline app, min. 8GB Nvidia card required [6GB with specific parameters]) - sounds very clean though, and not that muddy like inst MDX models, in this means, comparable with even VR arch or better (because of much less vocal residues).</li>
+<li><a href="../../tools/demucs/#demucs-4-colab-4-6-stems">Demucs</a>_ft model (both 3 stems to mix in e.g. Audacity for instrumental) / sometimes 6s model gives better results, or in very specific cases when vocals are easy to filter out - even the old 4 stem mdx_extra model (but SDR wise full band MDX 292 is already better than even ft model). The 6s model is worth checking with shifts 20.</li>
+</ul>
+<p>Might be still usable in some specific cases, despite the fact that MDX23 uses demucs_ft and other models combined.</p>
+<hr>
+<p><em>(Outdated)</em></p>
+<ul class="dash">
+<li>Alternatively, you can consider using narrowband Kim other ft model with fullband model settings parameters in <a href="https://colab.research.google.com/drive/1CO3KRvcFc1EuRh7YJea6DtMM6Tj8NHoB?usp=sharing" target="_blank" rel="noopener">this</a> or the new HV Colab instead. Useful in some specific parts of songs like chorus, where there are still no persistent vocal residues using this method (clearer results than even Max-Spec) or e.g. MDX23 still doesn't give you enough clarity in such places to maybe merge fragments manually of results from different models.</li>
+</ul>
+        </article>
+        <nav class="pager"><a class="prev" href="../../archive/older-reading-advice/"><small>Previous</small>Older material: General reading advice</a><a class="next" href="../../archive/older-restoration/"><small>Next</small>Older material: Restoration</a></nav>
+      </div>
+      <aside class="toc" id="toc"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#from-instrumentals-special-purpose-models">From: Instrumentals: special purpose models</a></li><li class="l2"><a href="#from-instrumental-ensembles">From: Instrumental ensembles</a></li><li class="l2"><a href="#from-instrumentals-cleaner-but-muddier-and-older-archs">From: Instrumentals: cleaner but muddier, and older archs</a></li><li class="l2"><a href="#from-vocals">From: Vocals</a></li><li class="l2"><a href="#from-vocals-tips-and-ensembles">From: Vocals: tips and ensembles</a></li><li class="l2"><a href="#from-karaoke-ensembles-and-chains">From: Karaoke ensembles and chains</a></li><li class="l2"><a href="#from-lead-vocals-harmonies-duets-and-speakers">From: Lead vocals, harmonies, duets and speakers</a></li><li class="l2"><a href="#from-phantom-center-and-mid-channel-extraction">From: Phantom center and mid channel extraction</a></li><li class="l2"><a href="#from-4-6-stems">From: 4-6 stems</a></li><li class="l2"><a href="#from-drums">From: Drums</a></li><li class="l2"><a href="#from-bass">From: Bass</a></li><li class="l2"><a href="#from-strings-guitars-and-winds">From: Strings, guitars and winds</a></li><li class="l2"><a href="#from-crowd-sfx-and-other-stems">From: Crowd, SFX and other stems</a></li><li class="l2"><a href="#from-fast-models-speech-and-other-services">From: Fast models, speech and other services</a></li><li class="l2"><a href="#from-blending-with-an-rvc-model">From: Blending with an RVC model</a></li><li class="l2"><a href="#from-debleeding-and-cleaning-stems">From: Debleeding and cleaning stems</a></li><li class="l2"><a href="#from-aligning-for-bad-inverts">From: Aligning for bad inverts</a></li><li class="l2"><a href="#from-finding-models-links-and-repository">From: Finding models: links and repository</a></li></ul></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

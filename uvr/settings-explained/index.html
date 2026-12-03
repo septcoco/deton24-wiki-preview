@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MDX settings and ensemble algorithms explained · deton24's guide (wiki preview)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function () {
+  var t = localStorage.getItem('theme');
+  if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+</head>
+<body data-root="../../" data-path="uvr/settings-explained">
+<header class="topbar">
+  <button class="icon-btn" id="nav-toggle" aria-label="Show or hide the page tree"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true">🌿</span><span class="brand-name">deton24's guide</span></a>
+  <span class="badge" title="Static preview of the LeafWiki version">wiki preview</span>
+  <span class="spacer"></span>
+  <button class="goto-btn" id="search-btn" aria-label="Search the guide"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="goto-label">Search</span><kbd>/</kbd></button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><span class="theme-icons"><svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
+  <button class="login-btn" id="login-btn">Log in</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="explorer" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg><span>Explorer</span></button>
+      <button class="tab" data-tab="search" role="tab"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span></button>
+    </div>
+    <div class="explorer" id="pane-explorer">
+      <div class="pages-label">Pages</div>
+      <nav class="tree" aria-label="Pages"><ul><li><a class="node" href="../../">Home</a></li><li><a class="node" href="../../tldr/">TL;DR: the models list in short</a></li><li><a class="node" href="../../news/">Latest news</a></li><li><a class="node" href="../../reading-advice/">General reading advice</a></li><li><details><summary class="node"><a href="../../best-models/">Best models</a></summary><ul><li><a class="node" href="../../best-models/instrumentals/">Instrumentals</a></li><li><a class="node" href="../../best-models/instrumentals-bleedless-fullness/">Instrumentals: bleedless and fullness picks</a></li><li><a class="node" href="../../best-models/instrumentals-special-purpose/">Instrumentals: special purpose models</a></li><li><a class="node" href="../../best-models/instrumental-ensembles/">Instrumental ensembles</a></li><li><a class="node" href="../../best-models/instrumentals-cleaner-and-older/">Instrumentals: cleaner but muddier, and older archs</a></li><li><a class="node" href="../../best-models/vocals/">Vocals</a></li><li><a class="node" href="../../best-models/vocals-tips-and-ensembles/">Vocals: tips and ensembles</a></li><li><a class="node" href="../../best-models/karaoke/">Karaoke: keep only backing vocals (lead vocal extractor)</a></li><li><a class="node" href="../../best-models/karaoke-ensembles/">Karaoke ensembles and chains</a></li><li><a class="node" href="../../best-models/lead-vocals-harmonies-duets/">Lead vocals, harmonies, duets and speakers</a></li><li><a class="node" href="../../best-models/separating-people/">Separating people in a recording</a></li><li><a class="node" href="../../best-models/phantom-center/">Phantom center and mid channel extraction</a></li><li><a class="node" href="../../best-models/multi-stem/">4-6 stems</a></li><li><details><summary class="node"><a href="../../best-models/instruments/">Instruments</a></summary><ul><li><a class="node" href="../../best-models/instruments/drums/">Drums</a></li><li><a class="node" href="../../best-models/instruments/bass/">Bass</a></li><li><a class="node" href="../../best-models/instruments/strings-guitars-winds/">Strings, guitars and winds</a></li><li><a class="node" href="../../best-models/instruments/piano-synths-organs/">Piano, synths, organs and idiophones</a></li><li><a class="node" href="../../best-models/instruments/crowd-sfx-other/">Crowd, SFX and other stems</a></li></ul></details></li><li><a class="node" href="../../best-models/fast-models-and-services/">Fast models, speech and other services</a></li><li><a class="node" href="../../best-models/musicalman-list/">Musicalman&#x27;s list</a></li><li><a class="node" href="../../best-models/vocals-for-rvc/">Vocals for RVC (AI Hub advice)</a></li><li><a class="node" href="../../best-models/blending-with-rvc/">Blending with an RVC model</a></li><li><a class="node" href="../../best-models/debleeding/">Debleeding and cleaning stems</a></li><li><a class="node" href="../../best-models/aligning-inverts/">Aligning for bad inverts</a></li><li><a class="node" href="../../best-models/finding-models/">Finding models: links and repository</a></li><li><a class="node" href="../../best-models/vocal-or-instrumental-model/">Is a UVR model vocal or instrumental?</a></li></ul></details></li><li><details><summary class="node"><a href="../../restoration/">Restoration</a></summary><ul><li><a class="node" href="../../restoration/de-reverb/">De-reverb</a></li><li><a class="node" href="../../restoration/de-reverb-apps-and-de-echo/">Free de-reverb apps and de-echo</a></li><li><a class="node" href="../../restoration/de-noising/">De-noising</a></li><li><a class="node" href="../../restoration/de-clipping-de-limiting/">De-clipping and de-limiting</a></li><li><a class="node" href="../../restoration/de-breath-de-plosive/">De-breath, de-plosive and de-fader</a></li><li><a class="node" href="../../restoration/transients/">Transients</a></li></ul></details></li><li><details><summary class="node"><a href="../../mixing-mastering/">Mixing and mastering</a></summary><ul><li><a class="node" href="../../mixing-mastering/tools/">Mixing and mastering tools</a></li><li><a class="node" href="../../mixing-mastering/ai-mastering-services/">AI mastering services</a></li><li><a class="node" href="../../mixing-mastering/upscalers/">AI audio upscalers</a></li></ul></details></li><li><details open><summary class="node"><a href="../../uvr/">UVR (Ultimate Vocal Remover)</a></summary><ul><li><a class="node" href="../../uvr/roformer-patch/">Roformer patch: install and GPU support</a></li><li><a class="node" href="../../uvr/custom-models/">Installing custom models</a></li><li><a class="node" href="../../uvr/common-issues/">Most common issues in UVR</a></li><li><a class="node" href="../../uvr/errors/">Error messages and fixes</a></li><li><a class="node" href="../../uvr/chunk-size/">Memory issues: chunk_size table</a></li><li><a class="node" href="../../uvr/roformer-overlap/">Overlap comparisons for Roformers</a></li><li><a class="node" href="../../uvr/faq/">GUI FAQ and troubleshooting</a></li><li><a class="node" href="../../uvr/separation-times/">Separation times and chunks</a></li><li><a class="node active" href="../../uvr/settings-explained/" aria-current="page">MDX settings and ensemble algorithms explained</a></li><li><a class="node" href="../../uvr/manual-ensemble/">Manual ensemble</a></li><li><a class="node" href="../../uvr/demudder/">Demudder</a></li><li><a class="node" href="../../uvr/phase-fixer/">Phase fixer and swapper</a></li><li><a class="node" href="../../uvr/vr-models/">VR architecture: settings and models</a></li><li><a class="node" href="../../uvr/vr-ensembles-and-colab/">VR ensembles and Colab troubleshooting</a></li><li><a class="node" href="../../uvr/mdx-net-models/">MDX-Net models by the UVR team</a></li><li><a class="node" href="../../uvr/volume-compensation-and-hashes/">MDX v2 volume compensation and model hashes</a></li></ul></details></li><li><details><summary class="node"><a href="../../tips/">Tips to enhance separation</a></summary><ul><li><a class="node" href="../../tips/tips-1-23/">Tips 1-23</a></li><li><a class="node" href="../../tips/tips-24-34/">Tips 24-34</a></li><li><a class="node" href="../../tips/tips-35-and-up/">Tips 35 and up</a></li></ul></details></li><li><details><summary class="node"><a href="../../metrics/">Metrics and leaderboards</a></summary><ul><li><a class="node" href="../../metrics/sdr-leaderboard/">SDR leaderboard and explanation</a></li><li><a class="node" href="../../metrics/bleedless-fullness/">Bleedless and fullness leaderboard</a></li><li><a class="node" href="../../metrics/vocal-models-by-bleedless/">Vocal models by bleedless, and other ensembles</a></li><li><a class="node" href="../../metrics/karaoke-backing-vocals/">Karaoke and backing vocals metrics</a></li><li><a class="node" href="../../metrics/top-50-by-sdr/">50 models sorted by SDR</a></li><li><a class="node" href="../../metrics/mateus-contini-methods/">Mateus Contini&#x27;s methods</a></li></ul></details></li><li><details><summary class="node"><a href="../../tools/">Online services, Colabs and other tools</a></summary><ul><li><a class="node" href="../../tools/free-online-sites/">Free online sites</a></li><li><a class="node" href="../../tools/colabs/">Colabs</a></li><li><a class="node" href="../../tools/msst/">MSST, MSST-GUI and pymms</a></li><li><a class="node" href="../../tools/mdx23/">MDX23 (ZFTurbo, jarredou fork)</a></li><li><a class="node" href="../../tools/demucs/">Demucs 3 and 4</a></li><li><a class="node" href="../../tools/gsep/">GSEP (GAudio)</a></li><li><a class="node" href="../../tools/karafan/">KaraFan</a></li><li><a class="node" href="../../tools/iterative-ensemble-colab/">Iterative Ensemble Colab</a></li><li><a class="node" href="../../tools/dango-and-music-ai/">dango.ai and music.ai</a></li><li><a class="node" href="../../tools/prompt-based/">Sample and prompt-based separation</a></li><li><a class="node" href="../../tools/medley-vox-and-others/">Medley Vox and other services</a></li><li><a class="node" href="../../tools/real-time/">Real-time separation</a></li><li><a class="node" href="../../tools/other-apps/">Fadr, Apple Music Sing, Ozone and other apps</a></li><li><a class="node" href="../../tools/paid-services/">Audioshake, Lalal.ai, Moises and others</a></li><li><a class="node" href="../../tools/midi-transcribers/">Music to MIDI transcribers</a></li></ul></details></li><li><details><summary class="node"><a href="../../drumsep/">Drumsep</a></summary><ul><li><a class="node" href="../../drumsep/models/">Drumsep models</a></li><li><a class="node" href="../../drumsep/other-tools/">Other drumsep tools</a></li></ul></details></li><li><details><summary class="node"><a href="../../sources/">Getting good source audio</a></summary><ul><li><a class="node" href="../../sources/lossless-and-versions/">Lossless sources and song versions</a></li><li><a class="node" href="../../sources/sites-and-rippers/">Sites and rippers</a></li><li><a class="node" href="../../sources/tidal/">Tidal subscriptions and rippers</a></li><li><a class="node" href="../../sources/dolby-atmos/">Dolby Atmos ripping</a></li><li><a class="node" href="../../sources/360-reality-audio/">360 Reality Audio FAQ</a></li><li><a class="node" href="../../sources/youtube-soundcloud/">Best quality from YouTube and SoundCloud</a></li><li><a class="node" href="../../sources/youtube-uploads/">Best quality for your YouTube uploads</a></li></ul></details></li><li><details><summary class="node"><a href="../../datasets-training/">Datasets and training</a></summary><ul><li><a class="node" href="../../datasets-training/multitrack-datasets/">Stems and multitracks for datasets</a></li><li><a class="node" href="../../datasets-training/sfx-datasets/">SFX datasets</a></li><li><a class="node" href="../../datasets-training/training/">Training guides and scripts</a></li><li><a class="node" href="../../datasets-training/voice-cloning/">Voice cloning and audio generation</a></li></ul></details></li><li><details><summary class="node"><a href="../../misc/">Miscellaneous</a></summary><ul><li><a class="node" href="../../misc/cloud-storage/">Cloud storage services (lots of space, or temporary)</a></li><li><a class="node" href="../../misc/pitch-shifting/">Pitch shifting and restoring hi-end</a></li><li><a class="node" href="../../misc/anjok-interview/">Anjok&#x27;s interview</a></li><li><a class="node" href="../../misc/miscellanies/">Miscellanies</a></li></ul></details></li><li><a class="node" href="../../support/">Support us</a></li><li><details><summary class="node"><a href="../../archive/">Archive</a></summary><ul><li><a class="node" href="../../archive/old-news-01/">Old news, part 1 (newest)</a></li><li><a class="node" href="../../archive/old-news-02/">Old news, part 2</a></li><li><a class="node" href="../../archive/old-news-03/">Old news, part 3</a></li><li><a class="node" href="../../archive/old-news-04/">Old news, part 4</a></li><li><a class="node" href="../../archive/old-news-05/">Old news, part 5</a></li><li><a class="node" href="../../archive/old-news-06/">Old news, part 6</a></li><li><a class="node" href="../../archive/old-news-07/">Old news, part 7</a></li><li><a class="node" href="../../archive/old-news-08/">Old news, part 8</a></li><li><a class="node" href="../../archive/old-news-09/">Old news, part 9</a></li><li><a class="node" href="../../archive/old-news-10/">Old news, part 10</a></li><li><a class="node" href="../../archive/old-news-11/">Old news, part 11</a></li><li><a class="node" href="../../archive/old-news-12/">Old news, part 12 (oldest)</a></li><li><a class="node" href="../../archive/older-reading-advice/">Older material: General reading advice</a></li><li><a class="node" href="../../archive/older-best-models/">Older material: Best models</a></li><li><a class="node" href="../../archive/older-restoration/">Older material: Restoration</a></li><li><a class="node" href="../../archive/older-mixing-mastering/">Older material: Mixing and mastering</a></li><li><a class="node" href="../../archive/older-uvr/">Older material: UVR (Ultimate Vocal Remover)</a></li><li><a class="node" href="../../archive/older-tips/">Older material: Tips to enhance separation</a></li><li><a class="node" href="../../archive/older-metrics/">Older material: Metrics and leaderboards</a></li><li><a class="node" href="../../archive/older-tools/">Older material: Online services, Colabs and other tools</a></li><li><a class="node" href="../../archive/older-drumsep/">Older material: Drumsep</a></li><li><a class="node" href="../../archive/older-sources/">Older material: Getting good source audio</a></li><li><a class="node" href="../../archive/older-datasets-training/">Older material: Datasets and training</a></li><li><a class="node" href="../../archive/older-misc/">Older material: Miscellaneous</a></li></ul></details></li></ul></nav>
+    </div>
+    <div class="search-pane" id="pane-search" hidden>
+      <input id="q" type="search" placeholder="Search the whole guide" autocomplete="off" spellcheck="false">
+      <div id="results" class="results"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="content" id="content">
+    <div class="subheader">
+      <div class="subheader-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14h5M7 9h9"/></svg> <span class="sep">/</span> <a href="../../uvr/">UVR (Ultimate Vocal Remover)</a> <span class="sep">/</span> <span class="cur">MDX settings and ensemble algorithms explained</span></nav>
+        <div class="meta">Read-only preview · snapshot of 3 Dec 2026</div>
+      </div>
+    </div>
+    <div class="main-row">
+      <div class="page">
+        <div class="notice">Preview of the LeafWiki version of the guide, hosted only for a look. On the real wiki, editors log in and edit pages in the browser, and every page keeps its history.</div>
+        <article class="md">
+<h1 id="mdx-settings-and-ensemble-algorithms-explained">MDX settings and ensemble algorithms explained</h1>
+<p>MDX settings &amp; ens. explanations in UVR5<br>(and also Demucs/VR/MDX v2/23C inferencing parameters)</p>
+<p><em>Note for old MDX models (like voc_ft):</em></p>
+<p><em>In one of the pre-5.6 UVR updates, the following min/avg/max features for single MDX models got replaced by a better automated alternative than choosing min/avg/max manually for single models, and</em> <em>you might still get cleaner results of e.g. voc_ft with max_mag on X-Minus or in </em><a href="https://colab.research.google.com/github/kae0-0/Colab-for-MDX_B/blob/main/MDX_Colab.ipynb" target="_blank" rel="noopener"><em>this</em></a><em> Colab still utilizing it (or downgrade your UVR version/install older version alongside).</em></p>
+<p><em>So these algos now are only applicable for regular Ensemble and Manual Ensemble in UVR’s Audio Tools.</em><br><em>Manual Ensemble is very fast, and can be used on even old dual-core CPU, as it uses already separated files and simple code - not model.</em></p>
+<h2 id="ensemble-algorithm-explanations"><em>Ensemble algorithm explanations</em></h2>
+<p>Ensemble - a way to use multiple models at the same time to get potentially better results.</p>
+<p>Rules to be broken here, but:</p>
+<p><em>Max Spec </em>is generally for vocals<br>(but not always; it is maximum result of each stem - e.g. in a vocal you'll get the heaviest weighted vocal from each model, and the same goes for instrumental, giving a bit cleaner results, but more artefacts)</p>
+<p><em>Min Spec is</em> for instrumentals in most cases<br>(it leaves the similarity from the models)</p>
+<p><em>Avg Spec </em>is something in between<br>(gets the average of vocals/instrumentals)</p>
+<p>E.g. following the above, we get the following setting in UVR:</p>
+<p><em>“Max Spec / Min Spec”</em></p>
+<p>Left side = about the Vocal stem/output</p>
+<p>Right side  = about the Instrumental stem/output</p>
+<p>Again: "Max takes the highest values between each separation to create the new one (fuller sounding, more bleed).</p>
+<p>Min takes the lowest values between each separation to create the new one (filtered sounding, less bleed).</p>
+<p>Avg is the average of each separation."</p>
+<p><em>More</em></p>
+<p><em>For ensemble, avg/avg got the highest SDR, then worse results for respectively max/max, min/max and min/min.</em></p>
+<p>TL;DR</p>
+<p><em>For vocals bleeding in instrumentals</em></p>
+<p>You can use Spectral Inversion for alleviating problems with bleeding in instrumentals.</p>
+<p>Max Spec/Min Spec is also useful in such scenario.</p>
+<p><em>You want less bleed of Vocal in Instrumental stem?</em></p>
+<p>Use Max-Min</p>
+<p><em>For bleeding instruments in vocals</em></p>
+<p>Phase Inversion enabled helps to get rid of transients of the kick which might be still hearable in vocals in some cases.</p>
+<p>Set Ensemble Algorithm: Min/Avg when you still hear bleeding.</p>
+<p>If still the same, try Min/Max instead of Avg/Avg when doing an ensemble with Vocals/Instrumental output.</p>
+<p>Also, you can resign from ensemble setting, and simply use only one clean model on the models list if the result is still not satisfactory.</p>
+<p><em>Further explanations</em></p>
+<p>Why not always go for Min-Max when you want the best acapella?</p>
+<p>Why not always go for Max-Min when you want the best Instrumental?</p>
+<p>So far, I hear Max-Min on Instrumental sounds more 'muddy/muffled' compared to Avg-Avg.</p>
+<p>I bet this will be the same for acapella, but it's less noticeable (I don't hear it).</p>
+<p>Hence, I think the best approach would be always going with Avg-Avg.</p>
+<p>Then based on the outcome - after reviewing, tweak it based on your desired outcome,</p>
+<p>and process again with either Min-Max or Max-Min.”</p>
+<p>“Ensemble is not the same as chopping/cutting off and stitching, it blends/removes frequencies. If song 1 has high vocals in the chorus, and song 2 has deep vocals in the chorus, max will mash them together, so the final song will have both high and deep vocals</p>
+<p>while min will remove both vocals”</p>
+<p>"If I ensembled with max, it would add a lot of noise and hiss, if I ensemble with min it would make the overall sound muted gsep."</p>
+<p><em>Technical explanation on min/avg/max</em></p>
+<p>Max - keeps the frequencies that are the same and adds the different ones</p>
+<p>“Max spec tends to give more artifacts as it's always selecting the loudest spectrogram frequency bins in each stft frames. So if one of the inputs have artifacts when it should be silent, and even if all other inputs are silent at the same instant, max spec will select the artifacts, as it's the max loud part of spectrogram here.” jarredou</p>
+<p>Min - keeps the frequencies that are the same and removes any different ones</p>
+<p>"if the phases of the frequencies are not similar enough min spec and max spec algorithms for ensembles will create noisy artifacts (IDK how to explain them, it just kinda sounds washy), so it's often safer to go with average"</p>
+<p><em>by Vinctekan</em></p>
+<p>"Min = Detects the common frequencies between outputs, and deletes the different ones, keeps the same ones.</p>
+<p>Max = Detects the common frequencies between outputs, and adds the difference to them.</p>
+<p>Now you would think that Max-Spec would be perfect since it should combine the all of the strengths of every model, therefore it's probably the best option</p>
+<p>That would be the case if it wasn't for the fact that the algorithms that are used are not perfect, and I posted multiples tests to confirm this.</p>
+<p>However, it still gives probably the cleanest results, however, there are a few issues with said Max_Spec:</p>
+<p>1. Lot of instrumentals are going to be left within the output</p>
+<p>2. If you are looking to measure quality by SDR, don't expect it to be better than avg/avg</p>
+<p>The average algorithm, basically, combine all the outputs and averages them. Like the average function in Excel.</p>
+<p>The reason why it works best is that it does not destroy the sound of any of the present outputs compared to Max_Spec and Min_Spec</p>
+<p>The 2 algorithms still have potential for testing, though."</p>
+<p><em>More on how the ensemble in UVR works</em></p>
+<p>“If u try avg/avg it will get quite muddy on instr result than max/max. But some song if you put kim vocal 1 will get vocal residue on the result”.</p>
+<h2 id="4-5-max-ensemble-models-rule"><em>4-5 max ensemble models rule</em></h2>
+<h2 id="q-why-i-shouldnt-use-more-than-4-5-models-for-uvr-ensemble-in-most-cases">Q: Why I shouldn’t use more than 4-5 models for UVR ensemble (in most cases)</h2>
+<p>A: It's easier to get, when you separate the same song using some models. Get the best 4-5 models out of the most recommended currently, plus make some more separations, using some random ones. Then try to reflect avg spec from UVR by importing all of these results to your DAW.</p>
+<p>You'll do it by decreasing volume by 3dB per one stem, so for a pair you need to decrease the volume of two stems by 6dB (possibly 6.02 as well). Decrease the volume by the same value further for more than a pair for all stems accordingly, so you'll get pretty much similar result like avg spec in UVR.</p>
+<p>You can also maybe apply a limiter on the master. In the second variant, manipulate the volume of all stems by your taste instead of keeping the same volume. By this process, you can observe that the more results imported above 4-5 results, the worse result you have when you don't decrease volume of worse results. When you have control over the volume of single results, you'll end up decreasing the volume of bad results (or deleting them completely). You don't have this opportunity in UVR using avg spec - so like in the first variant in your DAW when you set the same volume for all results. The only way to not deteriorate the final result further, is to delete such worse results from the bag entirely, to not worsen the final outcome when you have too many models ensembled. Without the possibility of decreasing volume of such a result when all volumes are equal, the more results you'll import to the bag of the 4-5 the best models, the worse final result you'll get. Because you cannot compensate for bad results in the bag by decreasing their volume like in avg spec - all tracks are equally loud in the bag of avg to the models with good results - hence, good models sound quieter if they are in minority and the final outcome is worse.</p>
+<p>The 4-5 max models ensemble rule is taken from long-conducted tests of SDR on MVSEP multisong leaderboard. When various ensembles were tested in UVR, most of these combinations didn't consist of more than 4-5 models, because above that, SDR was usually dropping. Usually due to all the reasons I mentioned.</p>
+<p>Even using clever methods of using only certain frequencies of specific models, like in ZFTurbo, jarredou and Captain FLAM code from MDX23 (don't confuse with MDX23C arch) and its derivations, which minimize the influence of "diminishing returns" when using too many models I think they never used more than 4-5 in their bags, and they conducted impressive amount of testing, and jarredou even focused on SDR during developing his fork (actually OG ZFTurbo code too).</p>
+<hr>
+<p><em>For vocal popping in instrumental issue, read about </em><a href="../../uvr/separation-times/"><em>chunks</em></a><em> or update UVR to use a better option used automatically (called batch mode) if you didn't update to 5.6/+ for a long time already, but the issue might still occur on GPUs with less than 11GB VRAM (and earlier patches doesn’t have Roformers support). </em></p>
+<hr>
+<h2 id="mdx-v2-parameters-eg-hq1-5-kim-inst-inst-1-3-net-crowd"><strong><em>MDX v2 parameters</em></strong><strong> </strong>(e.g. HQ_1-5, Kim inst, Inst 1-3, NET, Crowd)</h2>
+<p>(self.n_fft /  dim_f / dim_t inference parameters later below)</p>
+<p>Segments 512 had better SDR than many higher values on various occasions (while 256 has lower SDR, and has almost the same separation time).</p>
+<p>Segments 1024 and <a href="https://mvsep.com/quality_checker/entry/5129" target="_blank" rel="noopener">0.5</a> overlap are the last options before processing time increases very much.</p>
+<p>Don't exceed an overlap of 0.93 for MDX models, it's getting tremendously long with not much of a difference.</p>
+<p>Overlap 0.7-0.8 might be a good choice as well.</p>
+<p>Segments can also ditch the performance AF -</p>
+<p>segments 2560 and 2752 (for 6GB VRAM) might be still a high, but balanced value, although not fully justified SDR-wise, as 512 or 640 can be better than higher values for many songs.</p>
+<p>In UVR and Not Eddy’s Colabs you can change segment size from 512 to 32 in order to possibly get better results with some older models like e.g. 438 (it tremendously increases separation time).</p>
+<p>Overlap: 0.93-0.95 (0.7-0.8 seems to be the best compromise for ensembles, with the biggest measured SDR for 0.99)</p>
+<p>Best measured SDR on MVSEP leaderboard have currently following settings (but it was measured on 1-minute songs, so it can be potentially different for your song):</p>
+<p>Segment Size: 4096</p>
+<p>Overlap: 0.99</p>
+<p>with 512/0.95 worse by a hair (0.001 SDR) and 0.9 overlap for as long, but still not tremendously long processing time (1h30m31s vs 0h46m22s for multisong dataset on GTX 1080 Ti).</p>
+<p>Also, segments 12K performed worse than 4K SDR-wise (counterintuitively to what it is said, that higher means better result, but maybe diminishing returns at some point here, so too big values maybe cause SDR drop in some cases)</p>
+<p>It seemed to be correlated with set overlap.</p>
+<p>For overlap 0.75, segments 512 was better than 1024,</p>
+<p>but for overlap 0.5, 1024 was better, but the best SDR out of these four results has 0.75/512 setting, although it’s a bit slower than 1024, but for 0.99 overlap, 4096 segments were better than 512.</p>
+<p>SDR difference between overlap 0.95 and 0.99 for voc_ft in UVR is 0.02.</p>
+<p>Difference between segment size 512 with overlap 0.25 (<a href="https://mvsep.com/quality_checker/entry/5122" target="_blank" rel="noopener">here</a>) vs 0.95 (<a href="https://mvsep.com/quality_checker/entry/5143" target="_blank" rel="noopener">here</a>) is 0,1231 SDR for the latter.</p>
+<p>The difference between default segment size 256 with overlap 0.25 (<a href="https://mvsep.com/quality_checker/entry/5116" target="_blank" rel="noopener">here</a>) vs 512/0.95 (<a href="https://mvsep.com/quality_checker/entry/5126" target="_blank" rel="noopener">here</a>) is 0,1948 SDR for vocals, and 0,1969 with denoiser on (standard, not model), and 0.95 is longer by triple.</p>
+<p>1024/0.25 vs 256 has not much longer processing time (7 vs 6 mins) than default settings, and better SDR by 0.0865</p>
+<p>Measurement is logarithmic, meaning that 1 SDR is 10x difference.</p>
+<p>Be aware that increasing only overlap to e.g. 0.5 from default 0.25, when segments are still at default 256 will muddy the result a bit (might be more noticeable with denoise model enabled), while increasing segments (at least up to 480/512) suppose to add more clarity.</p>
+<p>At least on the second beta Roformer patch, max supported segment size on 4GB AMD/Intel GPUs is 480 (at least for 4:58 and HQ 1-3 can sometimes only work with lower 448 - higher overlap and segment size crashes).</p>
+<p>256/0.5 also works, at least with HQ 4 (but crashes with 480 segments)</p>
+<p>480/0.38 works too, but you can settle on e.g. 0.31 if it’s too muddy.</p>
+<p>Try not to keep too many opened apps during separation, as drawing their interface also eats up VRAM on the GPU.</p>
+<p>MDX-Net v2 max balanced settings:</p>
+<p>Segment Size: 2752 (1024 if it’s taking too long as it’s the last value before processing time increases really much; at least SDR-wise, 512 is better in every case than default 256 unless overlap is increased, and still gets good SDR results)</p>
+<p>Overlap: 0.7-/0.8</p>
+<p>Denoising</p>
+<p>Denoise option used to increase SDR for MDX-Net v2, but instrumentals get a bit muddier (<a href="https://mvsep.com/quality_checker/entry/5141" target="_blank" rel="noopener">result</a>).</p>
+<p>Denoise model has slightly lower SDR (<a href="https://mvsep.com/quality_checker/entry/5142" target="_blank" rel="noopener">result</a>).</p>
+<p>For MDX23C models it somehow changed and using standard denoiser doesn’t change SDR.</p>
+<p>Spectral Inversion</p>
+<p>On bigger dataset like Multisong Leaderboard decreases SDR, but sometimes you can avoid some e.g. instrumental residues using it - can be helpful when you hear instruments in silent parts of vocals.</p>
+<p>Q: I noticed <a href="https://mvsep.com/quality_checker/leaderboard2.php?id=2967" target="_blank" rel="noopener">https://mvsep.com/quality_checker/leaderboard2.php?id=2967</a></p>
+<p>has Spectral Inversion off for MDX but on for Demucs. The Spectral Inversion toggle seems to apply to both models, so should it be on or off?</p>
+<p>A: Good catch.</p>
+<p>Once u put it on for one or the other, both will be affected indeed.</p>
+<p>I've enabled it (so for both, actually) [for this result].</p>
+<hr>
+<p><strong><em>MDX v3 parameters</em></strong><em> (e.g. MDX23C-InstVoc HQ and 2 and MDX23C_D1581)</em></p>
+<p>(biggest measured SDR)</p>
+<p>Segment Size: 512</p>
+<p>Overlap: 16</p>
+<p>(default)</p>
+<p>Segment Size: 256</p>
+<p>Overlap: 8</p>
+<p>The “512/16 is slightly better for big cost of time” vs the default 256/8.</p>
+<ul class="dash">
+<li>On a GPU with lots of VRAM (e.g. 24GB), you can run two instances of UVR, so the processing will be faster. You only need to use 4096 segmentation instead of 8192.</li>
+</ul>
+<p>It might be not fully correct to evaluate segment and overlap SDR-wise based on measurements done on multisong dataset, as every single file in the dataset is shorter than average normal track, and that might potentially lead to creating more segments and different overlaps than with normal tracks, so achieved results won’t fully reflect normal separation use cases (if e.g. number of segments is dependent on input file). Potentially, the problem could be solved by increasing overlap and segments for a full length song to achieve the same SDR as with its fragment from multisong dataset.</p>
+<p><em>Recommended balanced values for various archs</em></p>
+<p>between quality and time for 6GB graphic cards:</p>
+<hr>
+<p><strong>VR</strong></p>
+<p>Window Size: 320 (best measured SDR)</p>
+<p>Faster value for slow PCs: 512</p>
+<p>Slower, might give more artefacts: 272</p>
+<p>Worse: 768, 1024</p>
+<p>Read more in <a href="../../uvr/vr-models/#vr-settings">VR settings</a></p>
+<hr>
+<p><strong>Demucs</strong></p>
+<p>Segment: Default</p>
+<p>Shifts: 2 (def)</p>
+<p>Overlap: 0.5</p>
+<p>(experimental: 0.75,</p>
+<p>default: 0.25)</p>
+<p>The best SDR for the least time for Demucs (more a compromise, as it takes much longer than default settings ofc - “best SDR is a hair more SDR and a sh*load of more time):</p>
+<p>Segments: Default</p>
+<p>Shifts: 0</p>
+<p>Overlap: 0.99 (max can be 0.999 or even more, but it’s getting tremendously long)</p>
+<p>Best results for instrumentals as input (tested in Colab):</p>
+<p>Segments: Default</p>
+<p>Shifts: 10 (20 is max possible)</p>
+<p>Overlap: 0.1</p>
+<p>"Overlap can reduce/remove artifacts at audio chunks/segments boundaries, and improve a little bit the results the same way the shift trick works (merging multiple passes with slightly different results, each with good and bad).</p>
+<p>But it can't fix the model flaws or change its characteristics"</p>
+<p>In case of Voc_FT it's more nuanced... there it seems to make a substantial difference SDR-wise.</p>
+<p>The question is: how long do you wanna wait vs. quality (SDR-based quality, tho)”</p>
+<p><em>For lack of spectrum above 14.7kHz</em></p>
+<p>E.g. in such ensemble:</p>
+<p>5_HP-Karaoke-UVR, 6_HP-Karaoke-UVR, UVR-MDX-NET Karaoke, UVR-MDX-NET Karaoke 2</p>
+<p>Set Max Spec/Max Spec instead of Min Spec/Min Spec, and also hi-end process (both need to be enabled for fuller spectrum).</p>
+<p>Karaoke models are not full band, even VR ones are 17.7kHz and MDX are 14.7kHz IRC. Setting Max Spec with hi-end process will give around 21kHz output in this case.</p>
+<p>Cutoff with min spec in narrowband models is a feature introduced at some point in UVR5 GUI for even single MDX models in general, and doesn't exist in CLI version. It's to filter out some noise in e.g. instrumental from inversion. Cutoff then matches model training frequency (in CLI MDX, vocal model after inversion with mixture gives full band instrumental). Also, similar filtering/cutoff is done in ensemble with min spec.</p>
+<p><em>More settings explanation</em></p>
+<p>Leaving both shifts and overlap default vs shifts 10 decreases SDR by only 0.01 SDR in ensemble, but processing time is much faster - 1.7x for each shift. Also, 0.75 overlap increases SDR at least for a single model when even shift is set to 1)</p>
+<p>Compensation values for MDX v2<br>(no longer necessary since MDX23C)</p>
+<p>“Volume compensation compensates the audio of the primary stems to allow for a better secondary stem.''</p>
+<p>For the last Kim's ft other instrumental model, 1.03 or auto seems to do the best job.</p>
+<p>For Kim vocal 1 and NET-X (and probably other vocal models), 1.035 was the best, while 1.05 was once calculated to be the best for inst 3/464 model, but the values might slightly differ in the same branch (and compensation value in UVR5 only changes secondary stem - changing compensation value in at least UVR GUI for inst models doesn't change SDR of instruments metric)</p>
+<p>self.n_fft /  dim_f / dim_t parameters</p>
+<p>These parameters directly correspond with how models were trained. In most cases they shouldn't be changed, and automatic parameter detection should be enabled.</p>
+<ul class="dash">
+<li>Fullband models:</li>
+</ul>
+<p>self.n_fft = 6144 dim_f = 3072 dim_t = 8</p>
+<ul class="dash">
+<li>kim vocal 1/2, kim ft other (inst), inst 1-3 (415-464), 406, 427:</li>
+</ul>
+<p>self.n_fft = 7680 dim_f = 3072 dim_t = 8</p>
+<ul class="dash">
+<li>496, Karaoke, 9.X (NET-X)</li>
+</ul>
+<p>self.n_fft = 6144 dim_f = 2048 dim_t = 8 (and 9 kuielab_a_vocals only)</p>
+<ul class="dash">
+<li>Karaoke 2</li>
+</ul>
+<p>self.n_fft = 5120 dim_f = 2048 dim_t = 8</p>
+<ul class="dash">
+<li>De-reverb by FoxyJoy</li>
+</ul>
+<p>self.n_fft = 7680 dim_f = 3072 dim_t = 9</p>
+<hr>
+<p><strong>Roformers</strong> (located in MDX-Net menu;</p>
+<p>only in UVR Roformer beta <a href="../../uvr/roformer-patch/">patches</a>)</p>
+<p><em>chunk_size</em></p>
+<p>“most of the time using higher chunk_size than the one used during training gives a bit better SDR score, until a peak value, and then quality degrades.</p>
+<p>For Roformers trained with 8 sec chunk_size, 11 sec is giving best SDR (then it degrades with higher chunk size)</p>
+<p>For MDX23C, when trained with ~6 sec chunks, iirc, peak SDR value was around 24 sec chunks (I think it was same for vit_large, you could make chunks 4 times longer)</p>
+<p>How much chunk_size can be extended during inference seems to be arch dependant.” - jarredou</p>
+<p>Be aware that increasing chunk_size consumes much more VRAM, and for 4GB VRAM AMD/Intel GPUs, the max supported will be chunk_size = 112455 (2,55s), sometimes chunk_size = 132300 (3s). CUDA has garbage collector which might make VRAM usage more efficient.</p>
+<p>Unless you turn off Segment default in Options&gt;Advanced MDX-Net&gt;Multi Network Options, chunk_size is being read from the yaml of the model.</p>
+<p><em>Inference mode</em></p>
+<p>Can be found in the menu Multi Network Options menu above. Turning it off will fix the issue of silent separations on older GTX GPUs (iirc GTX 900 and older), but it might make separation slower for other, at least Nvidia GPUs.</p>
+<p>It was implemented in one of the latest beta Roformer patches, so if you noticed any slowdowns since updating UVR, try enabling it (now it’s disabled by default).</p>
+<p><em>batch_size</em></p>
+<p>Inference Colab by jarredou forces 1 (clicks with that setting were fixed in MSST later), and using above 2 might increase VRAM usage. In newer patches, Anjok started to use MSST inference code for Roformers and MDX23C, hence it might have inherited its usage.</p>
+<p>Technical explanation of how it works near the <a href="../../uvr/phase-fixer/">end</a> of this document (scroll down a bit).</p>
+<h2 id="overlap"><em>Overlap</em></h2>
+<p>Check out also MVSep/ZFTurbo analysis on overlap <a href="https://mvsep.com/faq/11" target="_blank" rel="noopener">here</a>.</p>
+<p>Refer to UVR Roformer beta <a href="../../uvr/roformer-patch/">patch</a> section for more detailed information</p>
+        </article>
+        <nav class="pager"><a class="prev" href="../../uvr/separation-times/"><small>Previous</small>Separation times and chunks</a><a class="next" href="../../uvr/manual-ensemble/"><small>Next</small>Manual ensemble</a></nav>
+      </div>
+      <aside class="toc" id="toc"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#ensemble-algorithm-explanations">Ensemble algorithm explanations</a></li><li class="l2"><a href="#4-5-max-ensemble-models-rule">4-5 max ensemble models rule</a></li><li class="l2"><a href="#q-why-i-shouldnt-use-more-than-4-5-models-for-uvr-ensemble-in-most-cases">Q: Why I shouldn’t use more than 4-5 models for UVR ensemble (in most cases)</a></li><li class="l2"><a href="#mdx-v2-parameters-eg-hq1-5-kim-inst-inst-1-3-net-crowd">MDX v2 parameters (e.g. HQ_1-5, Kim inst, Inst 1-3, NET, Crowd)</a></li><li class="l2"><a href="#overlap">Overlap</a></li></ul></aside>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+</body>
+</html>
